@@ -74,13 +74,6 @@ class RomMarketActivity : ComponentActivity() {
     }
 }
 
-private enum class MarketSort(val label: Int) {
-    POPULARITY(R.string.market_sort_popularity),
-    NEWEST(R.string.market_sort_newest),
-    NAME(R.string.market_sort_name),
-    SIZE(R.string.market_sort_size),
-}
-
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun MarketScreen(onBack: () -> Unit) {
@@ -157,19 +150,11 @@ private fun MarketScreen(onBack: () -> Unit) {
             .entries.sortedByDescending { it.value }.map { it.key }.take(40)
     }
     val visible = remember(state.roms, query, filter, sort) {
-        val nameOrder = compareBy<MarketRom> { it.name.lowercase(Locale.ROOT) }
-        val comparator = when (sortMode) {
-            MarketSort.POPULARITY -> compareByDescending<MarketRom> { it.downloads ?: -1 }
-                .thenByDescending { it.dateMillis ?: 0L }
-            MarketSort.NEWEST -> compareByDescending<MarketRom> { it.dateMillis ?: 0L }
-            MarketSort.NAME -> nameOrder
-            MarketSort.SIZE -> compareByDescending<MarketRom> { it.sizeBytes ?: -1L }
-        }
         state.roms.asSequence()
             .filter { filter.isEmpty() || it.tags.contains(filter) || it.vendor == filter }
             .filter { query.isBlank() || it.name.contains(query, true) || it.device.contains(query, true) ||
                 it.vendor.contains(query, true) || it.tags.any { tag -> tag.contains(query, true) } }
-            .sortedWith(comparator).toList()
+            .sortedWith(sortMode.comparator()).toList()
     }
 
     BackHandler(enabled = filter.isNotEmpty() || query.isNotEmpty()) {

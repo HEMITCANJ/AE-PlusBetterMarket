@@ -1,5 +1,9 @@
 package app.aemu.market
 
+import androidx.annotation.StringRes
+import app.aemu.R
+import java.util.Locale
+
 /**
  * One ROM entry shown as a market card. Sources fill what they know: [version], [sizeBytes], [downloads] and
  * [dateMillis] may be null and the card then simply omits them.
@@ -41,6 +45,27 @@ interface MarketSource {
     val label: String
     /** The whole index of the source, fetched live. */
     suspend fun fetchIndex(): List<MarketRom>
+}
+
+/** The order the market list is shown in. */
+enum class MarketSort(@StringRes val label: Int) {
+    POPULARITY(R.string.market_sort_popularity),
+    NEWEST(R.string.market_sort_newest),
+    NAME(R.string.market_sort_name),
+    SIZE(R.string.market_sort_size),
+}
+
+/**
+ * The comparator of a sort order. Every key is a Long: a nullable Long folded with an Int default returns the
+ * common supertype of both, and the sort then compares an Integer with a Long and throws as soon as the list
+ * mixes cards that have the value with cards that do not.
+ */
+fun MarketSort.comparator(): Comparator<MarketRom> = when (this) {
+    MarketSort.POPULARITY -> compareByDescending<MarketRom> { it.downloads ?: -1L }
+        .thenByDescending { it.dateMillis ?: 0L }
+    MarketSort.NEWEST -> compareByDescending<MarketRom> { it.dateMillis ?: 0L }
+    MarketSort.NAME -> compareBy<MarketRom> { it.name.lowercase(Locale.ROOT) }
+    MarketSort.SIZE -> compareByDescending<MarketRom> { it.sizeBytes ?: -1L }
 }
 
 /** Download acceleration for sourceforge.net links: the URL is nested behind a gh-proxy prefix. */
