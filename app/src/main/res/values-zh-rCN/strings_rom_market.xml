@@ -39,4 +39,6 @@
     <string name="market_status_community">社区</string>
     <string name="market_status_discontinued">已停止维护</string>
     <string name="market_downloads">%s 次下载</string>
+    <string name="app_log_clear">清空日志</string>
+    <string name="app_log_empty">暂无日志。</string>
 </resources>

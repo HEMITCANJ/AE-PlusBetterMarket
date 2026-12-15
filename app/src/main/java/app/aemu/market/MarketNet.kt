@@ -1,6 +1,7 @@
 package app.aemu.market
 
 import app.aemu.R
+import app.aemu.core.AppLog
 import app.aemu.core.SafeUrls
 import app.aemu.core.localizedError
 import kotlinx.coroutines.Dispatchers
@@ -26,47 +27,56 @@ object MarketHttp {
     /** GET [url] and return the body as text, at most [maxBytes] of it. */
     suspend fun text(url: String, maxBytes: Int = 2 * 1024 * 1024, headers: Map<String, String> = emptyMap()): String =
         withContext(Dispatchers.IO) {
-            var target = SafeUrls.valid(url) ?: localizedError("Invalid URL", R.string.market_err_invalid_url)
-            repeat(MAX_REDIRECTS) { hop ->
-                coroutineContext.ensureActive()
-                val connection = URL(target).openConnection() as HttpURLConnection
-                try {
-                    connection.connectTimeout = 15_000
-                    connection.readTimeout = 15_000
-                    connection.instanceFollowRedirects = false
-                    connection.setRequestProperty("Accept", "application/json, text/html;q=0.9, */*;q=0.8")
-                    connection.setRequestProperty("User-Agent", "AEmulator-PlusMarket/1.0")
-                    headers.forEach { (key, value) -> connection.setRequestProperty(key, value) }
-                    val code = connection.responseCode
-                    if (code in listOf(301, 302, 303, 307, 308)) {
-                        if (hop >= MAX_REDIRECTS - 1) localizedError("Too many redirects", R.string.market_err_too_many_redirects)
-                        val location = connection.getHeaderField("Location")
-                            ?: localizedError("Redirect without location", R.string.market_err_redirect_without_location)
-                        val next = SafeUrls.valid(URL(URL(target), location).toExternalForm())
-                            ?: localizedError("Unsafe redirect", R.string.market_err_unsafe_redirect)
-                        if (target.startsWith("https:", true) && !next.startsWith("https:", true))
-                            localizedError("HTTPS downgrade rejected", R.string.market_err_https_downgrade)
-                        target = next
-                    } else {
-                        require(code == 200) { "HTTP $code" }
-                        if (connection.contentLengthLong > maxBytes) localizedError("Response too large", R.string.market_err_too_large)
-                        val bytes = ByteArrayOutputStream()
-                        connection.inputStream.use { input ->
-                            val buffer = ByteArray(8192)
-                            while (true) {
-                                coroutineContext.ensureActive()
-                                val n = input.read(buffer)
-                                if (n < 0) break
-                                if (bytes.size() + n > maxBytes) localizedError("Response too large", R.string.market_err_too_large)
-                                bytes.write(buffer, 0, n)
-                            }
-                        }
-                        return@withContext bytes.toString("UTF-8")
-                    }
-                } finally { connection.disconnect() }
+            try { fetch(url, maxBytes, headers) }
+            catch (e: kotlinx.coroutines.CancellationException) { throw e }
+            catch (e: Throwable) {
+                AppLog.e("MarketHttp", "GET $url failed", e)
+                throw e
             }
-            localizedError("Too many redirects", R.string.market_err_too_many_redirects)
         }
+
+    private suspend fun fetch(url: String, maxBytes: Int, headers: Map<String, String>): String {
+        var target = SafeUrls.valid(url) ?: localizedError("Invalid URL", R.string.market_err_invalid_url)
+        repeat(MAX_REDIRECTS) { hop ->
+            coroutineContext.ensureActive()
+            val connection = URL(target).openConnection() as HttpURLConnection
+            try {
+                connection.connectTimeout = 15_000
+                connection.readTimeout = 15_000
+                connection.instanceFollowRedirects = false
+                connection.setRequestProperty("Accept", "application/json, text/html;q=0.9, */*;q=0.8")
+                connection.setRequestProperty("User-Agent", "AEmulator-PlusMarket/1.0")
+                headers.forEach { (key, value) -> connection.setRequestProperty(key, value) }
+                val code = connection.responseCode
+                if (code in listOf(301, 302, 303, 307, 308)) {
+                    if (hop >= MAX_REDIRECTS - 1) localizedError("Too many redirects", R.string.market_err_too_many_redirects)
+                    val location = connection.getHeaderField("Location")
+                        ?: localizedError("Redirect without location", R.string.market_err_redirect_without_location)
+                    val next = SafeUrls.valid(URL(URL(target), location).toExternalForm())
+                        ?: localizedError("Unsafe redirect", R.string.market_err_unsafe_redirect)
+                    if (target.startsWith("https:", true) && !next.startsWith("https:", true))
+                        localizedError("HTTPS downgrade rejected", R.string.market_err_https_downgrade)
+                    target = next
+                } else {
+                    require(code == 200) { "HTTP $code" }
+                    if (connection.contentLengthLong > maxBytes) localizedError("Response too large", R.string.market_err_too_large)
+                    val bytes = ByteArrayOutputStream()
+                    connection.inputStream.use { input ->
+                        val buffer = ByteArray(8192)
+                        while (true) {
+                            coroutineContext.ensureActive()
+                            val n = input.read(buffer)
+                            if (n < 0) break
+                            if (bytes.size() + n > maxBytes) localizedError("Response too large", R.string.market_err_too_large)
+                            bytes.write(buffer, 0, n)
+                        }
+                    }
+                    return bytes.toString("UTF-8")
+                }
+            } finally { connection.disconnect() }
+        }
+        localizedError("Too many redirects", R.string.market_err_too_many_redirects)
+    }
 
     /** [text] for the first URL of [urls] that answers. */
     suspend fun textFallback(urls: List<String>, maxBytes: Int = 2 * 1024 * 1024): String {

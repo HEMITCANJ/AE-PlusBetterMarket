@@ -18,16 +18,21 @@ import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.ArrowDropDown
 import androidx.compose.material.icons.rounded.ChevronRight
+import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.ContentCopy
+import androidx.compose.material.icons.rounded.Delete
 import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.Layers
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.Share
+import androidx.compose.material.icons.rounded.Terminal
 import androidx.compose.material.icons.rounded.Tune
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -38,6 +43,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -50,6 +56,7 @@ import app.aemu.AppPrefs
 import app.aemu.R
 import app.aemu.catalog.DownloadStatus
 import app.aemu.catalog.RomDownloadService
+import app.aemu.core.AppLog
 import app.aemu.market.*
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.launch
@@ -62,6 +69,7 @@ class RomMarketActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
+        AppLog.i("Market", "market screen opened")
         setContent { AemuTheme { MarketScreen(::finish) } }
     }
 }
@@ -86,6 +94,7 @@ private fun MarketScreen(onBack: () -> Unit) {
     val sortMode = MarketSort.valueOf(sort)
     var detailRom by remember { mutableStateOf<MarketRom?>(null) }
     var proxyDialog by rememberSaveable { mutableStateOf(false) }
+    var showLog by rememberSaveable { mutableStateOf(false) }
 
     // the repository reports every failure in its state; nothing it throws may reach the composition
     LaunchedEffect(revision) {
@@ -99,6 +108,7 @@ private fun MarketScreen(onBack: () -> Unit) {
     var dialogHidden by rememberSaveable { mutableStateOf(false) }
     val startDownload: (String) -> Unit = start@{ url ->
         val accelerated = SfProxy.wrap(url, AppPrefs.marketSfProxy(ctx))
+        AppLog.i("Market", "download: $accelerated")
         if (!RomDownloadService.start(ctx, accelerated)) {
             android.widget.Toast.makeText(ctx, R.string.rom_dl_busy, android.widget.Toast.LENGTH_SHORT).show()
             return@start
@@ -136,6 +146,12 @@ private fun MarketScreen(onBack: () -> Unit) {
         }
     }
 
+    if (showLog) {
+        BackHandler { showLog = false }
+        AppLogView(onClose = { showLog = false })
+        return
+    }
+
     val chips = remember(state.roms) {
         state.roms.flatMap { it.tags }.groupingBy { it }.eachCount()
             .entries.sortedByDescending { it.value }.map { it.key }.take(40)
@@ -170,6 +186,7 @@ private fun MarketScreen(onBack: () -> Unit) {
         }, navigationIcon = {
             IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.back)) }
         }, actions = {
+            IconButton(onClick = { showLog = true }) { Icon(Icons.Rounded.Terminal, stringResource(R.string.log)) }
             IconButton(onClick = { proxyDialog = true }) { Icon(Icons.Rounded.Tune, stringResource(R.string.market_proxy)) }
             IconButton(onClick = { revision++ }, enabled = !state.loading) {
                 Icon(Icons.Rounded.Refresh, stringResource(R.string.market_refresh))
@@ -409,7 +426,10 @@ private fun MarketDetailSheet(rom: MarketRom, onDismiss: () -> Unit, onDownload:
         failure = null
         detail = try { MarketRepository.detail(ctx, rom) }
         catch (e: CancellationException) { throw e }
-        catch (e: Throwable) { failure = e.userMessage(ctx); null }
+        catch (e: Throwable) {
+            AppLog.e("Market", "details of ${rom.name} failed", e)
+            failure = e.userMessage(ctx); null
+        }
     }
     val d = detail
     val mirrorOptions = d?.files?.firstOrNull()?.mirrors.orEmpty()
@@ -528,4 +548,41 @@ private fun shareLink(ctx: Context, url: String, name: String) {
     try {
         ctx.startActivity(Intent.createChooser(send, null).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
     } catch (_: Exception) { }
+}
+
+/** The app log on the device itself: read, copy, clear. The newest part is what a failure is read from. */
+@Composable
+private fun AppLogView(onClose: () -> Unit) {
+    val ctx = LocalContext.current
+    var text by remember { mutableStateOf(AppLog.read().takeLast(64 * 1024)) }
+    Surface(Modifier.fillMaxSize(), color = Color(0xF0101410), contentColor = Color(0xFFE2E3DD)) {
+        Column(Modifier.statusBarsPadding().navigationBarsPadding().padding(12.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(stringResource(R.string.log), style = MaterialTheme.typography.titleLarge,
+                    modifier = Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                IconButton(onClick = { text = AppLog.read().takeLast(64 * 1024) }) {
+                    Icon(Icons.Rounded.Refresh, stringResource(R.string.market_refresh))
+                }
+                IconButton(onClick = { copyLog(ctx, text) }) {
+                    Icon(Icons.Rounded.ContentCopy, stringResource(R.string.log_copy))
+                }
+                IconButton(onClick = { AppLog.clear(); text = "" }) {
+                    Icon(Icons.Rounded.Delete, stringResource(R.string.app_log_clear))
+                }
+                FilledTonalIconButton(onClick = onClose) { Icon(Icons.Rounded.Close, stringResource(R.string.close)) }
+            }
+            Spacer(Modifier.height(8.dp))
+            SelectionContainer {
+                Text(text.ifEmpty { stringResource(R.string.app_log_empty) },
+                    style = MaterialTheme.typography.bodySmall.copy(fontFamily = FontFamily.Monospace),
+                    modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()))
+            }
+        }
+    }
+}
+
+private fun copyLog(ctx: Context, text: String) {
+    val cm = ctx.getSystemService(android.content.ClipboardManager::class.java)
+    cm.setPrimaryClip(android.content.ClipData.newPlainText("AEmulator log", text))
+    android.widget.Toast.makeText(ctx, R.string.log_copied, android.widget.Toast.LENGTH_SHORT).show()
 }

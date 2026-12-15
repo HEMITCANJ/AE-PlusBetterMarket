@@ -1,6 +1,7 @@
 package app.aemu.market
 
 import android.content.Context
+import app.aemu.core.AppLog
 import app.aemu.core.userMessage
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
@@ -34,6 +35,7 @@ object MarketRepository {
      * answers publishes its cards right away, so a slow source never holds the fast ones back.
      */
     suspend fun refresh(ctx: Context) {
+        AppLog.i("Market", "refresh: pulling ${sources.size} sources")
         _state.value = _state.value.copy(loading = true, errors = emptyList())
         // the sources answer side by side on IO threads: plain lists would be corrupted by concurrent adds
         val roms = CopyOnWriteArrayList<MarketRom>()
@@ -49,17 +51,27 @@ object MarketRepository {
                 coroutineScope {
                     sources.map { source ->
                         async {
-                            try { roms.addAll(source.fetchIndex()) }
-                            catch (e: CancellationException) { throw e }
-                            catch (e: Throwable) { errors += "${source.label}: ${e.userMessage(ctx)}" }
+                            try {
+                                val list = source.fetchIndex()
+                                roms.addAll(list)
+                                AppLog.i("Market", "${source.label}: ${list.size} ROMs")
+                            } catch (e: CancellationException) { throw e }
+                            catch (e: Throwable) {
+                                errors += "${source.label}: ${e.userMessage(ctx)}"
+                                AppLog.e("Market", "${source.label} failed", e)
+                            }
                             publish(loading = true)
                         }
                     }.forEach { it.await() }
                 }
             }
         } catch (e: CancellationException) { throw e }
-        catch (e: Throwable) { errors += e.userMessage(ctx) }
+        catch (e: Throwable) {
+            errors += e.userMessage(ctx)
+            AppLog.e("Market", "refresh failed", e)
+        }
         publish(loading = false)
+        AppLog.i("Market", "refresh done: ${roms.size} ROMs, ${errors.size} failed sources")
     }
 
     /** The next customrombay batch: more device pages pulled live, appended to the list. */
@@ -69,7 +81,8 @@ object MarketRepository {
         val more = try {
             withContext(Dispatchers.IO) { CustomrombaySource.nextBatch() }.orEmpty()
         } catch (e: CancellationException) { throw e }
-        catch (e: Throwable) { emptyList() }
+        catch (e: Throwable) { AppLog.e("Market", "load more failed", e); emptyList() }
+        AppLog.i("Market", "load more: ${more.size} ROMs")
         _state.value = _state.value.copy(loadingMore = false,
             roms = _state.value.roms + more, hasMore = CustomrombaySource.hasMore)
     }

@@ -41,4 +41,6 @@
     <string name="market_status_community">Community</string>
     <string name="market_status_discontinued">Discontinued</string>
     <string name="market_downloads">%1$s downloads</string>
+    <string name="app_log_clear">Clear log</string>
+    <string name="app_log_empty">No log yet.</string>
 </resources>
