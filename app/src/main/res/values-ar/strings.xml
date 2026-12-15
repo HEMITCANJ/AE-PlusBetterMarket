@@ -229,27 +229,6 @@
     <string name="camera_permission_denied">تم رفض إذن الكاميرا. سيُقلع الروم دون الوصول إلى كاميرا المضيف؛ امنح الإذن من إعدادات تطبيق Android وأعد تشغيل الجهاز الافتراضي بالكامل للمحاولة مجددًا.</string>
     <string name="vs_skip_setup">تخطي معالج الإعداد</string>
     <string name="vs_skip_setup_sub">يضع علامة اكتمال على الإعداد ويعطّل تطبيقات الإعداد المعروفة عند الإقلاع الكامل التالي. إيقافه لا يعيد ضبط إعداد مكتمل. قد يختلف الدعم باختلاف الشركة المصنعة.</string>
-    <string name="catalog_title">كتالوج الرومات</string>
-    <string name="catalog_open">فتح كتالوج الرومات</string>
-    <string name="catalog_roms">الرومات</string>
-    <string name="catalog_source">مصدر الكتالوج</string>
-    <string name="catalog_url">رابط rom.list</string>
-    <string name="catalog_url_hint">رابط HTTP أو HTTPS. يُنصح باستخدام HTTPS.</string>
-    <string name="catalog_reset_source">استعادة الرابط الافتراضي</string>
-    <string name="catalog_refresh">تحديث</string>
-    <string name="catalog_retry">إعادة المحاولة</string>
-    <string name="catalog_section_source">فتح مصدر القسم</string>
-    <string name="catalog_download_rom">تنزيل %1$s</string>
-    <string name="catalog_back_sections">العودة إلى الأقسام</string>
-    <string name="catalog_reported">لا يتحقق التطبيق من حالات توافق الرومات.</string>
-    <string name="catalog_no_roms">لا توجد رومات حاليًا.</string>
-    <string name="catalog_no_url">رابط تنزيل الروم غير متاح حاليًا.</string>
-    <string name="catalog_status_unknown">غير معروف</string>
-    <string name="catalog_status_no_boot">لا يُقلع</string>
-    <string name="catalog_status_issues">يُقلع لكن مع مشكلات</string>
-    <string name="catalog_status_works">يعمل</string>
-    <string name="catalog_load_failed">تعذّر تحميل الكتالوج: %1$s</string>
-    <string name="catalog_warnings">بيانات كتالوج غير صالحة أو ناقصة في الأسطر: %1$s</string>
     <string name="browser_unavailable">لا يوجد متصفح متاح لفتح هذا الرابط.</string>
     <string name="m_minimize">تصغير</string>
     <string name="open_vm">فتح</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">مصحّح أخطاء HTTP</string>
     <string name="vs_skip_perm_wait">تخطّي انتظار وحدة التحكم بالأذونات (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">لبرنامج x86 الثابت على هاتف ARM، حيث يكون تطبيق وحدة التحكم بالأذونات بطيئًا جدًا فلا يردّ خلال 60 ثانية فيُنهى system_server (\"Error granting/upgrading runtime permissions\"). يعدّل ملف services.jar في البرنامج الثابت كي لا ينتظر الإقلاع منح أذونات وقت التشغيل الافتراضية؛ وبالتالي لا تحصل التطبيقات المثبّتة مسبقًا على هذه الأذونات عند الإقلاع. يُمنع dex2oat من إعادة تجميع ملف jar المعدَّل. يؤدي إيقافه إلى استعادة ملف jar الأصلي. يسري عند الإقلاع الكامل التالي.</string>
-    <string name="catalog_download_checking">جارٍ التحقق من الرابط…</string>
-    <string name="catalog_download_title">جارٍ تنزيل ROM</string>
-    <string name="catalog_download_failed">فشل التنزيل: %1$s</string>
+    <string name="market_download_checking">جارٍ التحقق من الرابط…</string>
+    <string name="market_download_title">جارٍ تنزيل ROM</string>
+    <string name="market_download_failed">فشل التنزيل: %1$s</string>
     <string name="al_title">مشغّل النشاطات</string>
     <string name="m_activities">مشغّل النشاطات</string>
     <string name="al_search_packages">البحث في الحزم</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">لم يتم العثور على نشاطات</string>
     <string name="al_not_exported">غير مُصدَّر</string>
     <string name="al_starting">جارٍ بدء %1$s…</string>
-    <string name="catalog_share_rom">مشاركة رابط تنزيل %1$s</string>
     <string name="m_battery_old_note">يقرأ إصدار أندرويد هذا البطارية فقط أثناء الإقلاع. ويُحفَظ مستوى البطارية وحالة الشحن التي تضبطها ويُستخدمان عند إقلاع الجهاز الافتراضي في المرة القادمة.</string>
     <string name="vs_no_dex2oat">تعطيل dex2oat (أندرويد 5.0+)</string>
     <string name="vs_no_dex2oat_sub">لا تُترجَم التطبيقات وشفرة النظام داخل النظام الضيف أبدًا: كل تشغيل لـ dex2oat يفشل فورًا. تحذير: قد يسبب هذا انهيارات وأعطالًا وسلوكيات غير مقصودة أخرى (تعمل التطبيقات ببطء، وبعض البرامج الثابتة لا تُقلع بدون الترجمة). متوقف افتراضيًا. يُطبَّق عند التشغيل الكامل القادم.</string>
@@ -788,15 +766,10 @@
 
     <string name="m_install_abi_hint">مكتبات التطبيق الأصلية (%1$s) لا تطابق هذا النظام، لذا قد لا يعمل.</string>
 
-    <string name="catalog_search">ابحث عن ROM</string>
 
-    <string name="catalog_search_hint">الاسم، الإصدار، المؤلف، الوصف</string>
 
-    <string name="catalog_search_close">إغلاق البحث</string>
 
-    <string name="catalog_search_clear">مسح البحث</string>
 
-    <string name="catalog_search_empty">لا توجد ROM تطابق بحثك.</string>
 
     <string name="vmf_add_from_device">إضافة ملف من الجهاز</string>
 
@@ -825,15 +798,7 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d نتيجة</item>
-        <item quantity="other">%d نتيجة</item>
-    </plurals>
 
     <string name="sk_help_4">من قائمة ⋮ اختر "إضافة مفتاح عتادي": Back أو Home أو مفتاح لوحة مفاتيح أو لوحة أرقام أو ذراع تحكم أو مفتاح S-Pen. يظهر مربع أصفر تحت الشاشة: اسحبه إلى الزر في الصورة وغيّر حجمه. لمس ذلك الموضع في الآلة يضغط المفتاح، ولا تظهر نافذته العائمة. اضغط مربعًا لتحديده، ثم "إزالة المفتاح المحدد" لحذفه.</string>
 

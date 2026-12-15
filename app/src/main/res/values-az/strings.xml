@@ -278,31 +278,6 @@
     <string name="camera_permission_denied">Kamera icazəsi rədd edildi. ROM host kamerasına girişsiz yüklənəcək; Android tətbiq parametrlərində icazə verin və yenidən cəhd üçün virtual maşını tam yenidən başladın.</string>
     <string name="vs_skip_setup">Quraşdırma sehrbazını keç</string>
     <string name="vs_skip_setup_sub">Növbəti tam yükləmədə quraşdırmanı tamamlanmış kimi qeyd edir və tanınan quraşdırma tətbiqlərini söndürür. Söndürmək tamamlanmış quraşdırmanı sıfırlamır. OEM dəstəyi fərqli ola bilər.</string>
-    <string name="catalog_title">ROM kataloqu</string>
-    <string name="catalog_open">ROM kataloqunu aç</string>
-    <string name="catalog_roms">ROM-lar</string>
-    <string name="catalog_source">Kataloq mənbəyi</string>
-    <string name="catalog_url">rom.list URL-i</string>
-    <string name="catalog_url_hint">HTTP və ya HTTPS URL. HTTPS tövsiyə olunur.</string>
-    <string name="catalog_reset_source">Defolt URL-i bərpa et</string>
-    <string name="catalog_refresh">Yenilə</string>
-    <string name="catalog_retry">Yenidən cəhd et</string>
-    <string name="catalog_section_source">Bölmə mənbəyini aç</string>
-    <string name="catalog_download_rom">%1$s endir</string>
-    <string name="catalog_back_sections">Bölmələrə qayıt</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">Tətbiq ROM uyğunluq statuslarını yoxlamır.</string>
-    <string name="catalog_no_roms">Hazırda ROM yoxdur.</string>
-    <string name="catalog_no_url">ROM endirmə URL-i hazırda əlçatan deyil.</string>
-    <string name="catalog_status_unknown">Naməlum</string>
-    <string name="catalog_status_no_boot">Yüklənmir</string>
-    <string name="catalog_status_issues">Yüklənir, amma problemlərlə</string>
-    <string name="catalog_status_works">İşləyir</string>
-    <string name="catalog_load_failed">Kataloqu yükləmək mümkün olmadı: %1$s</string>
-    <string name="catalog_warnings">Bu sətirlərdə yanlış və ya natamam kataloq məlumatı: %1$s</string>
     <string name="browser_unavailable">Bu keçidi açmaq üçün əlçatan brauzer yoxdur.</string>
     <string name="m_minimize">Kiçilt</string>
     <string name="boot_minimize">Yükləmə ekranını kiçilt (yenidən göstərmək üçün həbə toxunun)</string>
@@ -528,9 +503,9 @@
     <string name="m_netdebug">HTTP sazlayıcısı</string>
     <string name="vs_skip_perm_wait">İcazə nəzarətçisini gözləməyi ötür (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">ARM telefonda x86 proqram təminatı üçün: icazə nəzarətçisi tətbiqi 60 s ərzində cavab verə bilməyəcək qədər yavaş olduqda və system_server dayandırıldıqda (“Error granting/upgrading runtime permissions”). Proqram təminatının services.jar faylını yamaqlayır ki, yükləmə defolt icra vaxtı icazələrinin verilməsini gözləməsin; əvvəlcədən quraşdırılmış tətbiqlər bu zaman həmin icazələri yükləmə zamanı almır. dex2oat yamaqlanmış jar-ı yenidən tərtib etməkdən saxlanılır. Söndürmək orijinal jar-ı bərpa edir. Növbəti tam yükləmədə qüvvəyə minir.</string>
-    <string name="catalog_download_checking">Keçid yoxlanılır…</string>
-    <string name="catalog_download_title">ROM endirilir</string>
-    <string name="catalog_download_failed">Endirmə uğursuz oldu: %1$s</string>
+    <string name="market_download_checking">Keçid yoxlanılır…</string>
+    <string name="market_download_title">ROM endirilir</string>
+    <string name="market_download_failed">Endirmə uğursuz oldu: %1$s</string>
     <string name="al_title">Activity başladıcısı</string>
     <string name="m_activities">Activity başladıcısı</string>
     <string name="al_search_packages">Paketləri axtar</string>
@@ -539,7 +514,6 @@
     <string name="al_no_activities">Activity tapılmadı</string>
     <string name="al_not_exported">ixrac edilməyib</string>
     <string name="al_starting">%1$s başladılır…</string>
-    <string name="catalog_share_rom">%1$s üçün yükləmə bağlantısını paylaş</string>
     <string name="m_battery_old_note">Bu Android versiyası batareyanı yalnız başlanğıc zamanı oxuyur. Təyin etdiyiniz səviyyə və dolma vəziyyəti yadda saxlanılır və VM-nin növbəti başlanışında istifadə olunur.</string>
     <string name="vs_no_dex2oat">dex2oat-ı deaktiv et (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Tətbiqlər və sistem kodu qonaqda heç vaxt tərcümə olunmur: hər dex2oat işləməsi dərhal uğursuz olur. Xəbərdarlıq: bu, çökmələrə, pozuntulara və digər istənməyən davranışlara səbəb ola bilər (tətbiqlər yavaş işləyir, bəzi proqram təminatı tərcümə olmadan başlamır). Susdurulmuş halda deaktivdir. Növbəti tam başlanışda tətbiq olunur.</string>
@@ -795,15 +769,10 @@
 
     <string name="m_install_abi_hint">Tətbiqin doğma kitabxanaları (%1$s) bu sistemə uyğun gəlmir, buna görə işləməyə bilər.</string>
 
-    <string name="catalog_search">ROM-lar axtar</string>
 
-    <string name="catalog_search_hint">Ad, versiya, müəllif, təsvir</string>
 
-    <string name="catalog_search_close">Axtarışı bağla</string>
 
-    <string name="catalog_search_clear">Axtarışı təmizlə</string>
 
-    <string name="catalog_search_empty">Axtarışınıza uyğun ROM yoxdur.</string>
 
     <string name="vmf_add_from_device">Cihazdan fayl əlavə et</string>
 
@@ -827,10 +796,6 @@
 
     <string name="vi_xperia_play_sub">Xperia Play-in sürüşən açarını qonaqda qeydiyyatdan keçirir və naviqasiya panelinə düymə əlavə edir; bu düymə düymə dəstini çıxarır və geri çəkir. Çıxarılıb olduqda üzən oyun pultu (D-pad, Xaç, Dairə, Kvadrat, Üçbucaq, L, R, Start, Select, Menu, Play) düymələrini qonağa göndərir və proqram təminatı sürüşən hissənin açıq olduğunu görür (ekran kilidi keçilir). Analoq sensor panelləri emulyasiya olunmur. Yalnız R800 maşını üçün (R800i, R800a, R800at, R800x); virtual maşının tam yenidən başladılması tələb olunur.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d nəticə</item>
-        <item quantity="other">%d nəticə</item>
-    </plurals>
 
     <string name="sk_help_4">⋮ menyusu › „Aparat düyməsi əlavə et“: Geri, Ana ekran, klaviatura, düymə dəsti və ya oyun pultu düyməsini, yaxud S-Pen açarını seçin. Ekranın altında sarı qutu görünür: onu şəkildəki düymənin üzərinə sürüşdürün və ölçüsünü dəyişin. Virtual maşında həmin nöqtəyə toxunmaq düyməni basır və onun üzən pəncərəsi artıq göstərilmir. Qutunu seçmək üçün ona toxunun, silmək üçün „Seçilmiş düyməni sil“ istifadə edin.</string>
 

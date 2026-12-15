@@ -278,33 +278,6 @@
     <string name="camera_permission_denied">Dovoljenje za kamero zavrnjeno. ROM se bo zagnal brez dostopa do kamere gostitelja; dovolite dostop v nastavitvah aplikacij Androida in za ponoven poskus popolnoma znova zaženite navidezni stroj.</string>
     <string name="vs_skip_setup">Preskoči čarovnika za nastavitev</string>
     <string name="vs_skip_setup_sub">Ob naslednjem popolnem zagonu označi nastavitev kot dokončano in onemogoči prepoznane aplikacije čarovnika. Izklop ne razveljavi že dokončane nastavitve. Podpora proizvajalcev se lahko razlikuje.</string>
-    <string name="catalog_title">Katalog ROM-ov</string>
-    <string name="catalog_open">Odpri katalog ROM-ov</string>
-    <string name="catalog_roms">ROM-i</string>
-    <string name="catalog_source">Vir kataloga</string>
-    <string name="catalog_url">URL rom.list</string>
-    <string name="catalog_url_hint">URL HTTP ali HTTPS. Priporočen je HTTPS.</string>
-    <string name="catalog_reset_source">Obnovi privzeti URL</string>
-    <string name="catalog_refresh">Osveži</string>
-    <string name="catalog_retry">Poskusi znova</string>
-    <string name="catalog_section_source">Odpri vir razdelka</string>
-    <string name="catalog_download_rom">Prenesi %1$s</string>
-    <string name="catalog_back_sections">Nazaj na razdelke</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="two">%1$d ROM-a</item>
-        <item quantity="few">%1$d ROM-i</item>
-        <item quantity="other">%1$d ROM-ov</item>
-    </plurals>
-    <string name="catalog_reported">Stanj združljivosti ROM-ov aplikacija ne preverja.</string>
-    <string name="catalog_no_roms">Trenutno ni ROM-ov.</string>
-    <string name="catalog_no_url">URL za prenos ROM-a trenutno ni na voljo.</string>
-    <string name="catalog_status_unknown">Neznano</string>
-    <string name="catalog_status_no_boot">Se ne zažene</string>
-    <string name="catalog_status_issues">Zažene se, a s težavami</string>
-    <string name="catalog_status_works">Deluje</string>
-    <string name="catalog_load_failed">Kataloga ni bilo mogoče naložiti: %1$s</string>
-    <string name="catalog_warnings">Neveljavni ali nepopolni podatki kataloga v vrsticah: %1$s</string>
     <string name="browser_unavailable">Za odpiranje te povezave ni na voljo nobenega brskalnika.</string>
     <string name="m_minimize">Minimiraj</string>
     <string name="open_vm">Odpri</string>
@@ -533,9 +506,9 @@
     <string name="m_netdebug">Razhroščevalnik HTTP</string>
     <string name="vs_skip_perm_wait">Preskoči čakanje na nadzornik dovoljenj (Android 10–13)</string>
     <string name="vs_skip_perm_wait_sub">Za vdelano programsko opremo x86 na telefonu ARM, kjer je aplikacija nadzornika dovoljenj prepočasna, da bi odgovorila v 60 s, in se system_server konča (»Error granting/upgrading runtime permissions«). Popravi services.jar vdelane programske opreme, da zagon ne čaka na privzeta dovoljenja med izvajanjem; vnaprej nameščene aplikacije teh dovoljenj ob zagonu nato ne dobijo. dex2oat se prepreči, da bi popravljeni jar znova prevedel. Z izklopom se obnovi izvirni jar. Velja ob naslednjem popolnem zagonu.</string>
-    <string name="catalog_download_checking">Preverjanje povezave …</string>
-    <string name="catalog_download_title">Prenašanje ROM-a</string>
-    <string name="catalog_download_failed">Prenos ni uspel: %1$s</string>
+    <string name="market_download_checking">Preverjanje povezave …</string>
+    <string name="market_download_title">Prenašanje ROM-a</string>
+    <string name="market_download_failed">Prenos ni uspel: %1$s</string>
     <string name="al_title">Zaganjalnik Activity</string>
     <string name="m_activities">Zaganjalnik Activity</string>
     <string name="al_search_packages">Iskanje paketov</string>
@@ -544,7 +517,6 @@
     <string name="al_no_activities">Activity-jev ni bilo najdenih</string>
     <string name="al_not_exported">ni izvožen</string>
     <string name="al_starting">Zaganjanje %1$s…</string>
-    <string name="catalog_share_rom">Deli povezavo za prenos %1$s</string>
     <string name="m_battery_old_note">Ta različica Androida baterijo prebere le med zagonom. Raven in stanje polnjenja, ki ju nastavite, se shranita in uporabita ob naslednjem zagonu VM.</string>
     <string name="vs_no_dex2oat">Onemogoči dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Aplikacije in sistemska koda se v gostujočem sistemu nikoli ne kompilirajo: vsak zagon dex2oata takoj spodleti. Opozorilo: to lahko povzroči sesutja, napake in drugo nepredvidljivo vedenje (aplikacije delujejo počasneje, nekatere firmware se brez kompiliranja ne zaženejo). Privzeto onemogočeno. Uveljavi se ob naslednjem popolnem zagonu.</string>
@@ -800,15 +772,10 @@
 
     <string name="m_install_abi_hint">Izvorne knjižnice aplikacije (%1$s) se ne ujemajo s tem sistemom, zato morda ne bo delovala.</string>
 
-    <string name="catalog_search">Iskanje ROM-ov</string>
 
-    <string name="catalog_search_hint">Ime, različica, avtor, opis</string>
 
-    <string name="catalog_search_close">Zapri iskanje</string>
 
-    <string name="catalog_search_clear">Počisti iskanje</string>
 
-    <string name="catalog_search_empty">Nobena ROM se ne ujema z iskanjem.</string>
 
     <string name="vmf_add_from_device">Dodaj datoteko iz naprave</string>
 
@@ -832,10 +799,6 @@
 
     <string name="vi_xperia_play_sub">Registrira stikalo drsnika Xperia Play v gostu in doda gumb v navigacijsko vrstico, ki izvleče in potisne številčno tipkovnico. Dokler je izvlečena, plavajoči igralni plošček pošilja svoje tipke gostu in strojna programska oprema vidi drsnik odprt (zaklep se obide). Analognih sledilnih ploščic ne emulira. Samo za R800; zahteva poln zagon VM.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d zadetek</item>
-        <item quantity="other">%d zadetkov</item>
-    </plurals>
 
     <string name="sk_help_4">V meniju ⋮ izberite »Dodaj strojno tipko«: Back, Home, tipkovnico, številčno tipkovnico, igralni plošček ali stikalo S-Pen. Pod zaslonom se pojavi rumen okvir: povlecite ga na gumb na sliki in spremenite velikost. Dotik tega mesta v VM pritisne tipko in njeno plavajoče okno se ne prikaže. Dotaknite se okvira, da ga izberete, nato »Odstrani izbrano tipko«.</string>
 

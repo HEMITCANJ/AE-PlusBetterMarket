@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">Αγορά ROM</string>
+    <string name="market_subtitle">Ανακαλύψτε το επόμενο σύστημά σας</string>
+    <string name="market_open">Άνοιγμα αγοράς ROM</string>
+    <string name="market_search_hint">Αναζήτηση ονόματος συστήματος</string>
+    <string name="market_all">Όλα</string>
+    <string name="market_all_systems">Όλα τα συστήματα</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Δημοτικότητα</string>
+    <string name="market_sort_newest">Νεότερα</string>
+    <string name="market_sort_name">Όνομα</string>
+    <string name="market_sort_size">Μέγεθος</string>
+    <string name="market_refresh">Ανανέωση</string>
+    <string name="market_download">Λήψη</string>
+    <string name="market_download_rom">Λήψη %1$s</string>
+    <string name="market_share_rom">Κοινοποίηση συνδέσμου λήψης %1$s</string>
+    <string name="market_details">Δείτε την εισαγωγή και τις οδηγίες εγκατάστασης</string>
+    <string name="market_details_title">Λεπτομέρειες ROM</string>
+    <string name="market_version">Έκδοση %1$s</string>
+    <string name="market_device">Συσκευή: %1$s</string>
+    <string name="market_source">Πηγή: %1$s</string>
+    <string name="market_open_source">Άνοιγμα σελίδας πηγής</string>
+    <string name="market_install_notes">Οδηγίες εγκατάστασης</string>
+    <string name="market_install_generic">Κατεβάστε πρώτα το πακέτο ROM και μετά εισαγάγετέ το ως υλικολογισμικό στην αρχική οθόνη.</string>
+    <string name="market_files">Αρχεία</string>
+    <string name="market_mirror">Καθρέφτης λήψης</string>
+    <string name="market_load_more">Φόρτωση περισσότερων</string>
+    <string name="market_load_failed">Ορισμένες πηγές δεν φορτώθηκαν: %1$s</string>
+    <string name="market_retry">Δοκιμή ξανά</string>
+    <string name="market_no_roms">Δεν υπάρχουν διαθέσιμα ROM αυτή τη στιγμή.</string>
+    <string name="market_proxy">Επιτάχυνση SourceForge</string>
+    <string name="market_proxy_direct">Άμεσα</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Επίσημο</string>
+    <string name="market_status_community">Κοινότητα</string>
+    <string name="market_status_discontinued">Διακοπή</string>
+    <string name="market_downloads">%1$s λήψεις</string>
+</resources>

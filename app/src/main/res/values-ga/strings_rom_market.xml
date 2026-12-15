@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">Margadh ROM</string>
+    <string name="market_subtitle">Faigh amach do chéad chóras eile</string>
+    <string name="market_open">Oscail an margadh ROM</string>
+    <string name="market_search_hint">Cuardaigh ainm córais</string>
+    <string name="market_all">Uile</string>
+    <string name="market_all_systems">Gach córas</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Cáil</string>
+    <string name="market_sort_newest">Is nuaí</string>
+    <string name="market_sort_name">Ainm</string>
+    <string name="market_sort_size">Méid</string>
+    <string name="market_refresh">Athnuaigh</string>
+    <string name="market_download">Íosluchtaigh</string>
+    <string name="market_download_rom">Íosluchtaigh %1$s</string>
+    <string name="market_share_rom">Comhroinn an nasc íosluchtaithe %1$s</string>
+    <string name="market_details">Féach ar an réamhrá agus ar na nótaí suiteála</string>
+    <string name="market_details_title">Sonraí ROM</string>
+    <string name="market_version">Leagan %1$s</string>
+    <string name="market_device">Gléas: %1$s</string>
+    <string name="market_source">Foinse: %1$s</string>
+    <string name="market_open_source">Oscail leathanach na foinse</string>
+    <string name="market_install_notes">Nótaí suiteála</string>
+    <string name="market_install_generic">Íosluchtaigh an pacáiste ROM ar dtús, ansin iompórtáil é mar threalamh crua ar an scran baile.</string>
+    <string name="market_files">Comhaid</string>
+    <string name="market_mirror">Scáthán íosluchtaithe</string>
+    <string name="market_load_more">Lódáil tuilleadh</string>
+    <string name="market_load_failed">Theip ar roinnt foinse a lódáil: %1$s</string>
+    <string name="market_retry">Bain triail eile as</string>
+    <string name="market_no_roms">Níl aon ROM ar fáil faoi láthair.</string>
+    <string name="market_proxy">Luasghéarú SourceForge</string>
+    <string name="market_proxy_direct">Díreach</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Oifigiúil</string>
+    <string name="market_status_community">Pobal</string>
+    <string name="market_status_discontinued">Scoite</string>
+    <string name="market_downloads">%1$s íosluchtuithe</string>
+</resources>

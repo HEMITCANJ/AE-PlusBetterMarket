@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "AEmulator-Plus"
+rootProject.name = "AEmulator-PlusMarket"
 include(":app")

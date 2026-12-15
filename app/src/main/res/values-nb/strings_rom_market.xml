@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM-marked</string>
+    <string name="market_subtitle">Finn ditt neste system</string>
+    <string name="market_open">Åpne ROM-markedet</string>
+    <string name="market_search_hint">Søk etter systemnavn</string>
+    <string name="market_all">Alle</string>
+    <string name="market_all_systems">Alle systemer</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Popularitet</string>
+    <string name="market_sort_newest">Nyeste</string>
+    <string name="market_sort_name">Navn</string>
+    <string name="market_sort_size">Størrelse</string>
+    <string name="market_refresh">Oppdater</string>
+    <string name="market_download">Last ned</string>
+    <string name="market_download_rom">Last ned %1$s</string>
+    <string name="market_share_rom">Del nedlastingslenken for %1$s</string>
+    <string name="market_details">Se introduksjon og installasjonsnotater</string>
+    <string name="market_details_title">ROM-detaljer</string>
+    <string name="market_version">Versjon %1$s</string>
+    <string name="market_device">Enhet: %1$s</string>
+    <string name="market_source">Kilde: %1$s</string>
+    <string name="market_open_source">Åpne kildesiden</string>
+    <string name="market_install_notes">Installasjonsnotater</string>
+    <string name="market_install_generic">Last ned ROM-pakken først, og importer den deretter som fastvare på startskjermen.</string>
+    <string name="market_files">Filer</string>
+    <string name="market_mirror">Nedlastingsspeil</string>
+    <string name="market_load_more">Last inn flere</string>
+    <string name="market_load_failed">Noen kilder kunne ikke lastes inn: %1$s</string>
+    <string name="market_retry">Prøv igjen</string>
+    <string name="market_no_roms">Ingen ROM-er er tilgjengelige nå.</string>
+    <string name="market_proxy">SourceForge-akselerasjon</string>
+    <string name="market_proxy_direct">Direkte</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Offisiell</string>
+    <string name="market_status_community">Fellesskap</string>
+    <string name="market_status_discontinued">Nedlagt</string>
+    <string name="market_downloads">%1$s nedlastinger</string>
+</resources>

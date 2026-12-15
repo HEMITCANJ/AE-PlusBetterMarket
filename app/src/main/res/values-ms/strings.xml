@@ -268,27 +268,6 @@
     <string name="camera_permission_denied">Kebenaran kamera ditolak. ROM akan but tanpa akses kamera hos; berikan kebenaran dalam tetapan aplikasi Android dan mulakan semula VM sepenuhnya untuk mencuba lagi.</string>
     <string name="vs_skip_setup">Langkau wizard persediaan</string>
     <string name="vs_skip_setup_sub">Tandakan persediaan sebagai selesai dan lumpuhkan aplikasi persediaan yang dikenali pada but penuh seterusnya. Mematikannya tidak menetapkan semula persediaan yang telah selesai. Sokongan OEM mungkin berbeza.</string>
-    <string name="catalog_title">Katalog ROM</string>
-    <string name="catalog_open">Buka katalog ROM</string>
-    <string name="catalog_roms">ROM</string>
-    <string name="catalog_source">Sumber katalog</string>
-    <string name="catalog_url">URL rom.list</string>
-    <string name="catalog_url_hint">URL HTTP atau HTTPS. HTTPS disyorkan.</string>
-    <string name="catalog_reset_source">Pulihkan URL lalai</string>
-    <string name="catalog_refresh">Muat semula</string>
-    <string name="catalog_retry">Cuba lagi</string>
-    <string name="catalog_section_source">Buka sumber bahagian</string>
-    <string name="catalog_download_rom">Muat turun %1$s</string>
-    <string name="catalog_back_sections">Kembali ke bahagian</string>
-    <string name="catalog_reported">Status keserasian ROM tidak disahkan oleh aplikasi.</string>
-    <string name="catalog_no_roms">Tiada ROM buat masa ini.</string>
-    <string name="catalog_no_url">URL muat turun ROM tidak tersedia sekarang.</string>
-    <string name="catalog_status_unknown">Tidak diketahui</string>
-    <string name="catalog_status_no_boot">Tidak dapat but</string>
-    <string name="catalog_status_issues">Boleh but tetapi bermasalah</string>
-    <string name="catalog_status_works">Berfungsi</string>
-    <string name="catalog_load_failed">Tidak dapat memuatkan katalog: %1$s</string>
-    <string name="catalog_warnings">Data katalog tidak sah atau tidak lengkap pada baris: %1$s</string>
     <string name="browser_unavailable">Tiada pelayar tersedia untuk membuka pautan ini.</string>
     <string name="m_minimize">Kecilkan</string>
     <string name="open_vm">Buka</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">Penyahpepijat HTTP</string>
     <string name="vs_skip_perm_wait">Langkau menunggu pengawal kebenaran (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">Untuk perisian tegar x86 pada telefon ARM, apabila aplikasi pengawal kebenaran terlalu perlahan untuk menjawab dalam 60 s dan system_server ditamatkan (\"Error granting/upgrading runtime permissions\"). Menampal services.jar perisian tegar supaya but tidak menunggu pemberian kebenaran masa jalan lalai; aplikasi pasang siap kemudian tidak mendapat kebenaran tersebut semasa but. dex2oat dihalang daripada mengompil semula jar yang ditampal. Mematikannya memulihkan jar asal. Berkuat kuasa pada but penuh seterusnya.</string>
-    <string name="catalog_download_checking">Menyemak pautan…</string>
-    <string name="catalog_download_title">Memuat turun ROM</string>
-    <string name="catalog_download_failed">Muat turun gagal: %1$s</string>
+    <string name="market_download_checking">Menyemak pautan…</string>
+    <string name="market_download_title">Memuat turun ROM</string>
+    <string name="market_download_failed">Muat turun gagal: %1$s</string>
     <string name="al_title">Pelancar Activity</string>
     <string name="m_activities">Pelancar Activity</string>
     <string name="al_search_packages">Cari pakej</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">Tiada Activity ditemui</string>
     <string name="al_not_exported">tidak dieksport</string>
     <string name="al_starting">Memulakan %1$s…</string>
-    <string name="catalog_share_rom">Kongsi pautan muat turun %1$s</string>
     <string name="m_battery_old_note">Versi Android ini membaca bateri hanya semasa ia dimulakan. Tahap dan keadaan pengecasan yang anda tetapkan disimpan dan digunakan pada pelancaran VM seterusnya.</string>
     <string name="vs_no_dex2oat">Nyahaktifkan dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Aplikasi dan kod sistem tidak pernah dikompil dalam sistem tetamu: setiap jalanan dex2oat terus gagal. Amaran: ini boleh menyebabkan ranap, kelicauan dan tingkah laku tidak diingini yang lain (aplikasi berjalan lebih perlahan, sesetengah firmware tidak dapat but tanpa kompilasi). Dinyahaktifkan secara lalai. Berkuat kuasa pada pelancaran penuh seterusnya.</string>
@@ -788,15 +766,10 @@
 
     <string name="m_install_abi_hint">Pustaka asli aplikasi (%1$s) tidak sepadan dengan sistem ini, jadi ia mungkin tidak berjalan.</string>
 
-    <string name="catalog_search">Cari ROM</string>
 
-    <string name="catalog_search_hint">Nama, versi, pengarang, keterangan</string>
 
-    <string name="catalog_search_close">Tutup carian</string>
 
-    <string name="catalog_search_clear">Kosongkan carian</string>
 
-    <string name="catalog_search_empty">Tiada ROM sepadan dengan carian anda.</string>
 
     <string name="vmf_add_from_device">Tambah fail daripada peranti</string>
 
@@ -825,15 +798,7 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d hasil</item>
-        <item quantity="other">%d hasil</item>
-    </plurals>
 
     <string name="sk_help_4">Dari menu ⋮ pilih "Tambah kekunci perkakasan": Back, Home, papan kekunci, pad nombor, gamepad atau suis S-Pen. Kotak kuning muncul di bawah skrin: seret ke butang dalam gambar dan ubah saiznya. Menyentuh tempat itu dalam VM menekan kekunci, dan tetingkap terapungnya tidak dipaparkan. Ketik kotak untuk memilih, kemudian "Buang kekunci dipilih".</string>
 

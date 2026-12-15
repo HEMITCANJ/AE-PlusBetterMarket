@@ -229,27 +229,6 @@
     <string name="camera_permission_denied">カメラの権限が拒否されました。ROMはホストのカメラにアクセスできない状態で起動します。Androidのアプリ設定で権限を許可し、仮想マシンを完全に再起動してもう一度お試しください。</string>
     <string name="vs_skip_setup">セットアップウィザードをスキップ</string>
     <string name="vs_skip_setup_sub">次回の完全起動時に、セットアップを完了済みにし、認識されたセットアップアプリを無効にします。オフにしても、完了済みのセットアップは元に戻りません。OEMへの対応状況は異なる場合があります。</string>
-    <string name="catalog_title">ROMカタログ</string>
-    <string name="catalog_open">ROMカタログを開く</string>
-    <string name="catalog_roms">ROM</string>
-    <string name="catalog_source">カタログのソース</string>
-    <string name="catalog_url">rom.list のURL</string>
-    <string name="catalog_url_hint">HTTPまたはHTTPSのURL。HTTPSを推奨します。</string>
-    <string name="catalog_reset_source">デフォルトのURLに戻す</string>
-    <string name="catalog_refresh">更新</string>
-    <string name="catalog_retry">再試行</string>
-    <string name="catalog_section_source">セクションのソースを開く</string>
-    <string name="catalog_download_rom">%1$s をダウンロード</string>
-    <string name="catalog_back_sections">セクションに戻る</string>
-    <string name="catalog_reported">ROMの互換性ステータスはアプリでは検証されていません。</string>
-    <string name="catalog_no_roms">現在、ROMはありません。</string>
-    <string name="catalog_no_url">ROMのダウンロードURLは現在利用できません。</string>
-    <string name="catalog_status_unknown">不明</string>
-    <string name="catalog_status_no_boot">起動しない</string>
-    <string name="catalog_status_issues">起動するが問題あり</string>
-    <string name="catalog_status_works">動作する</string>
-    <string name="catalog_load_failed">カタログを読み込めませんでした：%1$s</string>
-    <string name="catalog_warnings">次の行にカタログデータの不正または不足があります：%1$s</string>
     <string name="browser_unavailable">このリンクを開けるブラウザがありません。</string>
     <string name="m_minimize">最小化</string>
     <string name="open_vm">開く</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">HTTPデバッガー</string>
     <string name="vs_skip_perm_wait">権限コントローラーの待機をスキップ（Android 10〜13）</string>
     <string name="vs_skip_perm_wait_sub">ARMスマートフォン上のx86ファームウェア向けです。権限コントローラーアプリの応答が60秒以内に間に合わず、system_serverが強制終了される場合（「Error granting/upgrading runtime permissions」）に使います。ファームウェアのservices.jarにパッチを当て、起動時に既定のランタイム権限の付与を待たないようにします。この場合、プリインストールアプリは起動時にそれらの権限を受け取りません。パッチ済みjarはdex2oatによる再コンパイルが行われません。オフにすると元のjarに戻ります。次回の完全起動時に有効になります。</string>
-    <string name="catalog_download_checking">リンクを確認中…</string>
-    <string name="catalog_download_title">ROMをダウンロード中</string>
-    <string name="catalog_download_failed">ダウンロードに失敗しました: %1$s</string>
+    <string name="market_download_checking">リンクを確認中…</string>
+    <string name="market_download_title">ROMをダウンロード中</string>
+    <string name="market_download_failed">ダウンロードに失敗しました: %1$s</string>
     <string name="al_title">Activityランチャー</string>
     <string name="m_activities">Activityランチャー</string>
     <string name="al_search_packages">パッケージを検索</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">Activityが見つかりません</string>
     <string name="al_not_exported">非エクスポート</string>
     <string name="al_starting">%1$s を起動中…</string>
-    <string name="catalog_share_rom">%1$s のダウンロードリンクを共有</string>
     <string name="m_battery_old_note">このAndroidバージョンは起動中にのみバッテリーを読み取ります。設定した電池残量と充電状態は保存され、仮想マシンの次回起動時に使用されます。</string>
     <string name="vs_no_dex2oat">dex2oatを無効化（Android 5.0以降）</string>
     <string name="vs_no_dex2oat_sub">アプリとシステムコードはゲスト内で一切コンパイルされません：dex2oatの実行は即座に失敗します。警告：クラッシュ、画面の乱れその他の意図しない動作を引き起こす可能性があります（アプリの動作が遅くなる、コンパイルなしでは起動できないファームウェアもあります）。デフォルトはオフです。次回の完全起動時に適用されます。</string>
@@ -737,10 +715,6 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
 
 

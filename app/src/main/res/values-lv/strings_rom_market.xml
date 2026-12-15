@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM tirgus</string>
+    <string name="market_subtitle">Atklājiet savu nākamo sistēmu</string>
+    <string name="market_open">Atvērt ROM tirgu</string>
+    <string name="market_search_hint">Meklēt sistēmas nosaukumu</string>
+    <string name="market_all">Visi</string>
+    <string name="market_all_systems">Visas sistēmas</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Popularitāte</string>
+    <string name="market_sort_newest">Jaunākie</string>
+    <string name="market_sort_name">Nosaukums</string>
+    <string name="market_sort_size">Izmērs</string>
+    <string name="market_refresh">Atjaunot</string>
+    <string name="market_download">Lejupielādēt</string>
+    <string name="market_download_rom">Lejupielādēt %1$s</string>
+    <string name="market_share_rom">Kopīgot %1$s lejupielādes saiti</string>
+    <string name="market_details">Skatīt ievadu un instalēšanas norādījumus</string>
+    <string name="market_details_title">ROM informācija</string>
+    <string name="market_version">Versija %1$s</string>
+    <string name="market_device">Ierīce: %1$s</string>
+    <string name="market_source">Avots: %1$s</string>
+    <string name="market_open_source">Atvērt avota lapu</string>
+    <string name="market_install_notes">Instalēšanas norādījumi</string>
+    <string name="market_install_generic">Vispirms lejupielādējiet ROM pakotni un pēc tam importējiet to kā programmaparatūru sākuma ekrānā.</string>
+    <string name="market_files">Faili</string>
+    <string name="market_mirror">Lejupielādes spogulis</string>
+    <string name="market_load_more">Ielādēt vairāk</string>
+    <string name="market_load_failed">Dažus avotus neizdevās ielādēt: %1$s</string>
+    <string name="market_retry">Mēģināt vēlreiz</string>
+    <string name="market_no_roms">Pašlaik nav pieejamu ROM.</string>
+    <string name="market_proxy">SourceForge paātrināšana</string>
+    <string name="market_proxy_direct">Tieši</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Oficiāls</string>
+    <string name="market_status_community">Kopiena</string>
+    <string name="market_status_discontinued">Pārtraukts</string>
+    <string name="market_downloads">%1$s lejupielādes</string>
+</resources>

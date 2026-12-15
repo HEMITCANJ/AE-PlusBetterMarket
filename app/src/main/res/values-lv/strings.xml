@@ -278,32 +278,6 @@
     <string name="camera_permission_denied">Kameras atļauja liegta. ROM tiks palaists bez piekļuves saimnieka kamerai; piešķiriet atļauju Android lietotņu iestatījumos un pilnībā restartējiet virtuālo mašīnu, lai mēģinātu vēlreiz.</string>
     <string name="vs_skip_setup">Izlaist iestatīšanas vedni</string>
     <string name="vs_skip_setup_sub">Atzīmē iestatīšanu kā pabeigtu un nākamajā pilnajā palaišanā atspējo atpazītās iestatīšanas lietotnes. Izslēgšana neatiestata pabeigto iestatīšanu. Dažādu ražotāju atbalsts var atšķirties.</string>
-    <string name="catalog_title">ROM katalogs</string>
-    <string name="catalog_open">Atvērt ROM katalogu</string>
-    <string name="catalog_roms">ROM</string>
-    <string name="catalog_source">Kataloga avots</string>
-    <string name="catalog_url">rom.list URL</string>
-    <string name="catalog_url_hint">HTTP vai HTTPS URL. Ieteicams HTTPS.</string>
-    <string name="catalog_reset_source">Atjaunot noklusējuma URL</string>
-    <string name="catalog_refresh">Atsvaidzināt</string>
-    <string name="catalog_retry">Mēģināt vēlreiz</string>
-    <string name="catalog_section_source">Atvērt sadaļas avotu</string>
-    <string name="catalog_download_rom">Lejupielādēt %1$s</string>
-    <string name="catalog_back_sections">Atpakaļ uz sadaļām</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="zero">%1$d ROM</item>
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">Lietotne nepārbauda ROM saderības statusus.</string>
-    <string name="catalog_no_roms">Pašlaik ROM nav.</string>
-    <string name="catalog_no_url">ROM lejupielādes URL šobrīd nav pieejams.</string>
-    <string name="catalog_status_unknown">Nezināms</string>
-    <string name="catalog_status_no_boot">Nepalaižas</string>
-    <string name="catalog_status_issues">Palaižas, bet ar problēmām</string>
-    <string name="catalog_status_works">Darbojas</string>
-    <string name="catalog_load_failed">Neizdevās ielādēt katalogu: %1$s</string>
-    <string name="catalog_warnings">Nederīgi vai nepilnīgi kataloga dati rindās: %1$s</string>
     <string name="browser_unavailable">Nav pārlūkprogrammas, ar ko atvērt šo saiti.</string>
     <string name="m_minimize">Sakļaut</string>
     <string name="boot_minimize">Sakļaut palaišanas ekrānu (pieskarieties tabletei, lai to parādītu vēlreiz)</string>
@@ -531,9 +505,9 @@
     <string name="m_netdebug">HTTP atkļūdotājs</string>
     <string name="vs_skip_perm_wait">Izlaist gaidīšanu uz atļauju kontrolieri (Android 10–13)</string>
     <string name="vs_skip_perm_wait_sub">x86 programmaparatūrai ARM tālrunī, kad atļauju kontroliera lietotne ir pārāk lēna, lai atbildētu 60 s laikā, un system_server tiek apturēts (“Error granting/upgrading runtime permissions”). Ielāpo programmaparatūras services.jar, lai sāknēšana negaidītu noklusējuma izpildlaika atļauju piešķiršanu; iepriekš instalētās lietotnes šīs atļaujas sāknēšanas laikā tad nesaņem. dex2oat tiek liegts atkārtoti kompilēt ielāpoto jar. Izslēdzot tiek atjaunots oriģinālais jar. Stājas spēkā nākamajā pilnajā sāknēšanā.</string>
-    <string name="catalog_download_checking">Pārbauda saiti…</string>
-    <string name="catalog_download_title">Lejupielādē ROM</string>
-    <string name="catalog_download_failed">Lejupielāde neizdevās: %1$s</string>
+    <string name="market_download_checking">Pārbauda saiti…</string>
+    <string name="market_download_title">Lejupielādē ROM</string>
+    <string name="market_download_failed">Lejupielāde neizdevās: %1$s</string>
     <string name="al_title">Activity palaidējs</string>
     <string name="m_activities">Activity palaidējs</string>
     <string name="al_search_packages">Meklēt pakotnes</string>
@@ -542,7 +516,6 @@
     <string name="al_no_activities">Activity nav atrasti</string>
     <string name="al_not_exported">nav eksportēts</string>
     <string name="al_starting">Palaiž %1$s…</string>
-    <string name="catalog_share_rom">Dalīties ar %1$s lejupielādes saiti</string>
     <string name="m_battery_old_note">Šī Android versija akumulatoru nolasa tikai ieslēgšanas laikā. Iestatītais līmenis un uzlādes stāvoklis tiek saglabāts un izmantots VM nākamajā palaišanas reizē.</string>
     <string name="vs_no_dex2oat">Izslēgt dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Lietotnes un sistēmas kods viesos nekad netiek kompilēts: katrs dex2oat izpildes mēģinājums uzreiz izgāžas. Brīdinājums: tas var izraisīt avārijas, kļūdas un citu neparedzētu uzvedību (lietotnes darbojas lēnāk, daži firmware bez kompilēšanas nedarbojas). Pēc noklusējuma izslēgts. Stājas spēkā nākamajā pilnajā palaišanas reizē.</string>
@@ -798,15 +771,10 @@
 
     <string name="m_install_abi_hint">Lietotnes vietējās bibliotēkas (%1$s) neatbilst šai sistēmai, tāpēc tā var nepalaiſt.</string>
 
-    <string name="catalog_search">Meklēt ROM</string>
 
-    <string name="catalog_search_hint">Nosaukums, versija, autors, apraksts</string>
 
-    <string name="catalog_search_close">Aizvērt meklēšanu</string>
 
-    <string name="catalog_search_clear">Notīrīt meklēšanu</string>
 
-    <string name="catalog_search_empty">Neviens ROM neatbilst meklēšanai.</string>
 
     <string name="vmf_add_from_device">Pievienot failu no ierīces</string>
 
@@ -830,10 +798,6 @@
 
     <string name="vi_xperia_play_sub">Reģistrē Xperia Play slīdņa slēdzi viesī un pievieno navigācijas joslā pogu, kas izbīda un ievilk ciparu tastatūru. Kamēr tā ir izbīdīta, peldošā spēļu pults sūta savus taustiņus viesim un aparatūras programmatūra redz slīdni atvērtu (slēdzene tiek apieta). Analogās skārienpaneles netiek emulētas. Tikai R800; nepieciešama pilna VM pārstartēšana.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d rezultāts</item>
-        <item quantity="other">%d rezultāti</item>
-    </plurals>
 
     <string name="sk_help_4">⋮ izvēlnē atlasiet "Pievienot aparatūras taustiņu": Back, Home, tastatūru, ciparu tastatūru, spēļu pulti vai S-Pen slēdzi. Zem ekrāna parādās dzeltena kaste: velciet to uz pogu attēlā un mainiet izmēru. Pieskaroties šai vietai VM, taustiņš tiek nospiests, un tā peldošais logs netiek rādīts. Pieskarieties kastei, lai to atlasītu, tad "Noņemt atlasīto taustiņu".</string>
 

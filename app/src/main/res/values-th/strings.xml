@@ -268,27 +268,6 @@
     <string name="camera_permission_denied">ไม่ได้รับสิทธิ์กล้อง รอมจะบูตโดยไม่มีสิทธิ์เข้าถึงกล้องของโฮสต์; ให้สิทธิ์ในการตั้งค่าแอปของ Android แล้วรีสตาร์ท VM ทั้งหมดเพื่อลองอีกครั้ง</string>
     <string name="vs_skip_setup">ข้ามตัวช่วยตั้งค่า</string>
     <string name="vs_skip_setup_sub">ทำเครื่องหมายว่าตั้งค่าเสร็จแล้วและปิดใช้งานแอปตั้งค่าที่รู้จักเมื่อบูตเต็มรูปแบบครั้งถัดไป การปิดตัวเลือกนี้จะไม่รีเซ็ตการตั้งค่าที่เสร็จแล้ว การรองรับอาจแตกต่างกันไปตามผู้ผลิต</string>
-    <string name="catalog_title">แคตตาล็อกรอม</string>
-    <string name="catalog_open">เปิดแคตตาล็อกรอม</string>
-    <string name="catalog_roms">รอม</string>
-    <string name="catalog_source">แหล่งที่มาของแคตตาล็อก</string>
-    <string name="catalog_url">URL ของ rom.list</string>
-    <string name="catalog_url_hint">URL แบบ HTTP หรือ HTTPS แนะนำให้ใช้ HTTPS</string>
-    <string name="catalog_reset_source">คืนค่า URL เริ่มต้น</string>
-    <string name="catalog_refresh">รีเฟรช</string>
-    <string name="catalog_retry">ลองใหม่</string>
-    <string name="catalog_section_source">เปิดแหล่งที่มาของหมวด</string>
-    <string name="catalog_download_rom">ดาวน์โหลด %1$s</string>
-    <string name="catalog_back_sections">กลับไปที่หมวด</string>
-    <string name="catalog_reported">แอปไม่ได้ตรวจสอบสถานะความเข้ากันได้ของรอม</string>
-    <string name="catalog_no_roms">ขณะนี้ไม่มีรอม</string>
-    <string name="catalog_no_url">ขณะนี้ไม่มี URL สำหรับดาวน์โหลดรอม</string>
-    <string name="catalog_status_unknown">ไม่ทราบ</string>
-    <string name="catalog_status_no_boot">บูตไม่ได้</string>
-    <string name="catalog_status_issues">บูตได้แต่มีปัญหา</string>
-    <string name="catalog_status_works">ใช้งานได้</string>
-    <string name="catalog_load_failed">โหลดแคตตาล็อกไม่ได้: %1$s</string>
-    <string name="catalog_warnings">ข้อมูลแคตตาล็อกไม่ถูกต้องหรือไม่ครบถ้วนในบรรทัด: %1$s</string>
     <string name="browser_unavailable">ไม่มีเบราว์เซอร์สำหรับเปิดลิงก์นี้</string>
     <string name="m_minimize">ย่อ</string>
     <string name="open_vm">เปิด</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">ตัวดีบัก HTTP</string>
     <string name="vs_skip_perm_wait">ข้ามการรอตัวควบคุมสิทธิ์ (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">สำหรับเฟิร์มแวร์ x86 บนโทรศัพท์ ARM ที่แอปตัวควบคุมสิทธิ์ช้าเกินไปจนตอบกลับไม่ทันใน 60 วินาที และ system_server ถูกปิด (\"Error granting/upgrading runtime permissions\") แพตช์ services.jar ของเฟิร์มแวร์เพื่อไม่ให้การบูตรอการให้สิทธิ์รันไทม์เริ่มต้น แอปที่ติดตั้งมาล่วงหน้าจึงไม่ได้รับสิทธิ์เหล่านั้นตอนบูต dex2oat จะไม่คอมไพล์ jar ที่แพตช์แล้วใหม่ การปิดตัวเลือกนี้จะคืนค่า jar เดิม มีผลเมื่อบูตเต็มรูปแบบครั้งถัดไป</string>
-    <string name="catalog_download_checking">กำลังตรวจสอบลิงก์…</string>
-    <string name="catalog_download_title">กำลังดาวน์โหลด ROM</string>
-    <string name="catalog_download_failed">ดาวน์โหลดไม่สำเร็จ: %1$s</string>
+    <string name="market_download_checking">กำลังตรวจสอบลิงก์…</string>
+    <string name="market_download_title">กำลังดาวน์โหลด ROM</string>
+    <string name="market_download_failed">ดาวน์โหลดไม่สำเร็จ: %1$s</string>
     <string name="al_title">ตัวเรียกใช้ Activity</string>
     <string name="m_activities">ตัวเรียกใช้ Activity</string>
     <string name="al_search_packages">ค้นหาแพ็กเกจ</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">ไม่พบ Activity</string>
     <string name="al_not_exported">ไม่ได้ส่งออก</string>
     <string name="al_starting">กำลังเริ่ม %1$s…</string>
-    <string name="catalog_share_rom">แชร์ลิงก์ดาวน์โหลดของ %1$s</string>
     <string name="m_battery_old_note">Android เวอร์ชันนี้อ่านแบตเตอรี่เฉพาะตอนเริ่มระบบ ระดับแบตเตอรี่และสถานะการชาร์จที่คุณตั้งไว้จะถูกบันทึกไว้และนำไปใช้เมื่อ VM เริ่มทำงานครั้งถัดไป</string>
     <string name="vs_no_dex2oat">ปิดใช้งาน dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">แอปและโค้ดของระบบจะไม่ถูกคอมไพล์ในเกสต์เลย การรัน dex2oat ทุกครั้งจะล้มเหลวทันที คำเตือน: อาจทำให้แอปพัง จอกระตุก หรือทำงานผิดปกติอย่างอื่นได้ (แอปทำงานช้าลง บางเฟิร์มแวร์บูตไม่ได้ถ้าไม่คอมไพล์) ปิดอยู่โดยค่าเริ่มต้น มีผลตั้งแต่การเริ่มระบบแบบเต็มครั้งถัดไป</string>
@@ -788,15 +766,10 @@
 
     <string name="m_install_abi_hint">ไลบรารีเนทีฟของแอป (%1$s) ไม่ตรงกับระบบนี้ จึงอาจไม่ทำงาน</string>
 
-    <string name="catalog_search">ค้นหา ROM</string>
 
-    <string name="catalog_search_hint">ชื่อ เวอร์ชัน ผู้เขียน คำอธิบาย</string>
 
-    <string name="catalog_search_close">ปิดการค้นหา</string>
 
-    <string name="catalog_search_clear">ล้างการค้นหา</string>
 
-    <string name="catalog_search_empty">ไม่มี ROM ที่ตรงกับการค้นหาของคุณ</string>
 
     <string name="vmf_add_from_device">เพิ่มไฟล์จากอุปกรณ์</string>
 
@@ -825,15 +798,7 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d ผลลัพธ์</item>
-        <item quantity="other">%d ผลลัพธ์</item>
-    </plurals>
 
     <string name="sk_help_4">จากเมนู ⋮ เลือก "เพิ่มปุ่มฮาร์ดแวร์": Back, Home, คีย์บอร์ด, แป้นตัวเลข, เกมแพด หรือสวิตช์ S-Pen จะมีกรอบสีเหลืองใต้หน้าจอ ลากไปทับปุ่มในรูปและปรับขนาด การแตะจุดนั้นใน VM จะกดปุ่ม และหน้าต่างลอยของมันจะไม่แสดง แตะกรอบเพื่อเลือก แล้ว "ลบปุ่มที่เลือก"</string>
 

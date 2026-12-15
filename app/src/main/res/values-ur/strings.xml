@@ -268,27 +268,6 @@
     <string name="camera_permission_denied">کیمرہ کی اجازت مسترد کر دی گئی۔ ROM ہوسٹ کیمرہ تک رسائی کے بغیر بوٹ ہوگا؛ Android ایپ کی ترتیبات میں اجازت دیں اور دوبارہ کوشش کے لیے VM کو مکمل طور پر ری اسٹارٹ کریں۔</string>
     <string name="vs_skip_setup">سیٹ اپ وزرڈ چھوڑ دیں</string>
     <string name="vs_skip_setup_sub">اگلے مکمل بوٹ پر سیٹ اپ کو مکمل کے طور پر نشان زد کریں اور پہچانی گئی سیٹ اپ ایپس کو غیر فعال کریں۔ بند کرنے سے مکمل ہو چکا سیٹ اپ ری سیٹ نہیں ہوتا۔ OEM کی معاونت مختلف ہو سکتی ہے۔</string>
-    <string name="catalog_title">ROM کیٹلاگ</string>
-    <string name="catalog_open">ROM کیٹلاگ کھولیں</string>
-    <string name="catalog_roms">رومز</string>
-    <string name="catalog_source">کیٹلاگ کا ماخذ</string>
-    <string name="catalog_url">rom.list کا URL</string>
-    <string name="catalog_url_hint">HTTP یا HTTPS URL۔ HTTPS تجویز کیا جاتا ہے۔</string>
-    <string name="catalog_reset_source">ڈیفالٹ URL بحال کریں</string>
-    <string name="catalog_refresh">ریفریش کریں</string>
-    <string name="catalog_retry">دوبارہ کوشش کریں</string>
-    <string name="catalog_section_source">سیکشن کا ماخذ کھولیں</string>
-    <string name="catalog_download_rom">%1$s ڈاؤن لوڈ کریں</string>
-    <string name="catalog_back_sections">سیکشنز پر واپس جائیں</string>
-    <string name="catalog_reported">ROM کی مطابقت کی حالتوں کی ایپ تصدیق نہیں کرتی۔</string>
-    <string name="catalog_no_roms">اس وقت کوئی ROM موجود نہیں۔</string>
-    <string name="catalog_no_url">ROM ڈاؤن لوڈ URL اس وقت دستیاب نہیں۔</string>
-    <string name="catalog_status_unknown">نامعلوم</string>
-    <string name="catalog_status_no_boot">بوٹ نہیں ہوتا</string>
-    <string name="catalog_status_issues">بوٹ ہوتا ہے مگر مسائل کے ساتھ</string>
-    <string name="catalog_status_works">کام کرتا ہے</string>
-    <string name="catalog_load_failed">کیٹلاگ لوڈ نہیں ہو سکا: %1$s</string>
-    <string name="catalog_warnings">ان لائنوں میں کیٹلاگ ڈیٹا غلط یا نامکمل ہے: %1$s</string>
     <string name="browser_unavailable">یہ لنک کھولنے کے لیے کوئی براؤزر دستیاب نہیں۔</string>
     <string name="m_minimize">چھوٹا کریں</string>
     <string name="open_vm">کھولیں</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">HTTP ڈیبگر</string>
     <string name="vs_skip_perm_wait">اجازتوں کے کنٹرولر کا انتظار چھوڑیں (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">ARM فون پر x86 فرم ویئر کے لیے، جہاں اجازتوں کے کنٹرولر کی ایپ 60 سیکنڈ میں جواب دینے کے لیے بہت سست ہے اور system_server بند ہو جاتا ہے (\"Error granting/upgrading runtime permissions\")۔ فرم ویئر کی services.jar کو پیچ کرتا ہے تاکہ بوٹ ڈیفالٹ رن ٹائم اجازتوں کا انتظار نہ کرے؛ اس صورت میں پہلے سے انسٹال شدہ ایپس کو بوٹ پر وہ اجازتیں نہیں ملتیں۔ dex2oat کو پیچ شدہ jar دوبارہ کمپائل کرنے سے روکا جاتا ہے۔ بند کرنے پر اصل jar بحال ہو جاتی ہے۔ اگلے مکمل بوٹ پر لاگو ہوتا ہے۔</string>
-    <string name="catalog_download_checking">لنک چیک کیا جا رہا ہے…</string>
-    <string name="catalog_download_title">ROM ڈاؤن لوڈ ہو رہا ہے</string>
-    <string name="catalog_download_failed">ڈاؤن لوڈ ناکام: %1$s</string>
+    <string name="market_download_checking">لنک چیک کیا جا رہا ہے…</string>
+    <string name="market_download_title">ROM ڈاؤن لوڈ ہو رہا ہے</string>
+    <string name="market_download_failed">ڈاؤن لوڈ ناکام: %1$s</string>
     <string name="al_title">Activity لانچر</string>
     <string name="m_activities">Activity لانچر</string>
     <string name="al_search_packages">پیکجوں کی تلاش</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">کوئی Activity نہیں ملی</string>
     <string name="al_not_exported">برآمد نہیں</string>
     <string name="al_starting">%1$s شروع ہو رہا ہے…</string>
-    <string name="catalog_share_rom">%1$s کا ڈاؤن لوڈ لنک شیئر کریں</string>
     <string name="m_battery_old_note">یہ Android ورژن بیٹری صرف چلنے کے وقت پڑھتا ہے۔ جو سطح اور چارج کی حالت آپ سیٹ کرتے ہیں وہ محفوظ ہو جاتی ہے اور VM کی اگلی شروعات پر استعمال ہوتی ہے۔</string>
     <string name="vs_no_dex2oat">dex2oat کو غیر فعال کریں (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">ایپس اور سسٹم کوڈ مہمان سسٹم میں کبھی کمپائل نہیں ہوتے: dex2oat کا ہر چلنا فوراً ناکام ہوتا ہے۔ وارننگ: اس سے کریشز، گلچز اور دیگر غیر متوقع رویے ہو سکتے ہیں (ایپس سست چلتی ہیں، کچھ فرم ویئر کمپائل کے بغیر بوٹ نہیں ہوتے)۔ بطور ڈیفالٹ بند ہے۔ اگلی مکمل شروعات پر لاگو ہوتا ہے۔</string>
@@ -788,15 +766,10 @@
 
     <string name="m_install_abi_hint">ایپ کی نیٹو لائبریریاں (%1$s) اس سسٹم سے میل نہیں کھاتیں، اس لیے یہ شاید نہ چلے۔</string>
 
-    <string name="catalog_search">ROM تلاش کریں</string>
 
-    <string name="catalog_search_hint">نام، ورژن، مصنف، تفصیل</string>
 
-    <string name="catalog_search_close">تلاش بند کریں</string>
 
-    <string name="catalog_search_clear">تلاش صاف کریں</string>
 
-    <string name="catalog_search_empty">آپ کی تلاش سے کوئی ROM نہیں ملتا۔</string>
 
     <string name="vmf_add_from_device">ڈیوائس سے فائل شامل کریں</string>
 
@@ -825,15 +798,7 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d نتیجہ</item>
-        <item quantity="other">%d نتائج</item>
-    </plurals>
 
     <string name="sk_help_4">⋮ مینو میں "ہارڈویئر کلید شامل کریں" منتخب کریں: Back، Home، کی بورڈ، کی پیڈ، گیم پیڈ یا S-Pen سوئچ۔ اسکرین کے نیچے پیلا باکس آتا ہے: اسے تصویر میں بٹن پر کھینچیں اور سائز بدلیں۔ VM میں اُس جگہ کو چھونے سے کلید دبتی ہے اور اس کی فلوٹنگ ونڈو نظر نہیں آتی۔ منتخب کرنے کے لیے باکس پر ٹیپ کریں، پھر "منتخب کلید ہٹائیں"۔</string>
 

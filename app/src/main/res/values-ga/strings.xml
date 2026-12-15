@@ -278,34 +278,6 @@
     <string name="camera_permission_denied">Diúltaíodh cead an cheamara. Tosóidh an ROM gan rochtain ar cheamara an óstríomhaire; tabhair cead i socruithe aip Android agus atosaigh an meaisín fíorúil go hiomlán le triail eile a bhaint as.</string>
     <string name="vs_skip_setup">Léim thar an draoi socraithe</string>
     <string name="vs_skip_setup_sub">Marcáil an socrú mar chomhlánaithe agus díchumasaigh aipeanna socraithe aitheanta ag an gcéad tosú iomlán eile. Ní chealaítear socrú comhlánaithe má mhúchtar é. D’fhéadfadh tacaíocht OEM a bheith éagsúil.</string>
-    <string name="catalog_title">Catalóg ROM</string>
-    <string name="catalog_open">Oscail catalóg ROM</string>
-    <string name="catalog_roms">ROManna</string>
-    <string name="catalog_source">Foinse na catalóige</string>
-    <string name="catalog_url">URL rom.list</string>
-    <string name="catalog_url_hint">URL HTTP nó HTTPS. Moltar HTTPS.</string>
-    <string name="catalog_reset_source">Athchóirigh an URL réamhshocraithe</string>
-    <string name="catalog_refresh">Athnuaigh</string>
-    <string name="catalog_retry">Bain triail eile as</string>
-    <string name="catalog_section_source">Oscail foinse na rannóige</string>
-    <string name="catalog_download_rom">Íoslódáil %1$s</string>
-    <string name="catalog_back_sections">Ar ais chuig na rannóga</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="two">%1$d ROM</item>
-        <item quantity="few">%1$d ROM</item>
-        <item quantity="many">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">Ní fhíoraíonn an aip stádais chomhoiriúnachta ROM.</string>
-    <string name="catalog_no_roms">Gan aon ROM i láthair na huaire.</string>
-    <string name="catalog_no_url">Níl URL íoslódála an ROM ar fáil faoi láthair.</string>
-    <string name="catalog_status_unknown">Anaithnid</string>
-    <string name="catalog_status_no_boot">Ní thosaíonn sé</string>
-    <string name="catalog_status_issues">Tosaíonn sé ach le fadhbanna</string>
-    <string name="catalog_status_works">Oibríonn sé</string>
-    <string name="catalog_load_failed">Níorbh fhéidir an chatalóg a luchtú: %1$s</string>
-    <string name="catalog_warnings">Sonraí catalóige neamhbhailí nó neamhiomlána ar na línte: %1$s</string>
     <string name="browser_unavailable">Níl aon bhrabhsálaí ar fáil leis an nasc seo a oscailt.</string>
     <string name="m_minimize">Íosmhéadaigh</string>
     <string name="boot_minimize">Íosmhéadaigh scáileán an tosaithe (tapáil an phiolla chun é a thaispeáint arís)</string>
@@ -534,9 +506,9 @@
     <string name="m_netdebug">Dífhabhsálaí HTTP</string>
     <string name="vs_skip_perm_wait">Scipeáil fanacht leis an rialaitheoir ceadanna (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">Do dhatháin x86 ar fhón ARM, nuair a bhíonn aip an rialaitheora ceadanna rómhall le freagra a thabhairt laistigh de 60 s agus go gcuirtear deireadh le system_server (“Error granting/upgrading runtime permissions”). Paitseálann sé services.jar an dathábhair ionas nach bhfanann an tosú leis na ceadanna réamhshocraithe rite; ní fhaigheann aipeanna réamhshuiteáilte na ceadanna sin ag an tosú ansin. Cuirtear cosc ar dex2oat an jar paitseáilte a athchomhdhlú. Athchuireann sé an jar bunaidh nuair a mhúchtar é. Feidhmíonn sé ag an gcéad tosú iomlán eile.</string>
-    <string name="catalog_download_checking">Ag seiceáil an naisc…</string>
-    <string name="catalog_download_title">ROM á íoslódáil</string>
-    <string name="catalog_download_failed">Theip ar an íoslódáil: %1$s</string>
+    <string name="market_download_checking">Ag seiceáil an naisc…</string>
+    <string name="market_download_title">ROM á íoslódáil</string>
+    <string name="market_download_failed">Theip ar an íoslódáil: %1$s</string>
     <string name="al_title">Seoltóir Activity</string>
     <string name="m_activities">Seoltóir Activity</string>
     <string name="al_search_packages">Cuardaigh pacáistí</string>
@@ -545,7 +517,6 @@
     <string name="al_no_activities">Níor aimsíodh aon Activity</string>
     <string name="al_not_exported">gan onnmhairiú</string>
     <string name="al_starting">%1$s á thosú…</string>
-    <string name="catalog_share_rom">Comhroinn nasc íoslódála %1$s</string>
     <string name="m_battery_old_note">Ní léann an leagan Android seo an batáire ach agus é ag tosú. Sábháiltear an leibhéal agus staid na muirir a shocraíonn tú agus úsáidtear iad ag an gcéad tosú eile den VM.</string>
     <string name="vs_no_dex2oat">Díchumasaigh dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Ní chuirtear aipeanna agus córaschód i gcrích sa chóras aíochta riamh: theipeann ar gach rith dex2oat láithreach bonn. Rabhadh: d’fhéadfadh seo tuairteanna, botúin agus iompar gan choinne eile a chruthú (riteann aipeanna níos moille, ní féidir le roinnt firmware tosú gan tiomsú). Díchumasaithe de réir réamhshocraithe. Cuirfear i bhfeidhm ag an gcéad tosú iomlán eile.</string>
@@ -801,15 +772,10 @@
 
     <string name="m_install_abi_hint">Ní réitíonn leabharlanna dúchasacha na haipe (%1$s) leis an gcóras seo, mar sin b\'fhéidir nach rithfidh sí.</string>
 
-    <string name="catalog_search">Cuardaigh ROManna</string>
 
-    <string name="catalog_search_hint">Ainm, leagan, údar, cur síos</string>
 
-    <string name="catalog_search_close">Dún an cuardach</string>
 
-    <string name="catalog_search_clear">Glan an cuardach</string>
 
-    <string name="catalog_search_empty">Ní thagann aon ROM le do chuardach.</string>
 
     <string name="vmf_add_from_device">Cuir comhad ón ngléas leis</string>
 
@@ -833,10 +799,6 @@
 
     <string name="vi_xperia_play_sub">Cláraíonn sé lasc sleamhnáin Xperia Play san aoi agus cuireann sé cnaipe sa bharra nascleanúna a tharraingíonn an t-eochairchlár amach is isteach. Fad atá sé amuigh, seolann gléasra cluiche snámhach a eochracha chuig an aoi, agus feiceann an firmware an sleamhnán oscailte (seachnaítear an glas). Ní dhéantar aithris ar na touchpads analógacha. Do R800 amháin; teastaíonn atosú iomlán VM.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d toradh</item>
-        <item quantity="other">%d toradh</item>
-    </plurals>
 
     <string name="sk_help_4">Sa roghchlár ⋮ roghnaigh "Cuir eochair chrua-earraí leis": Back, Home, méarchlár, eochairchlár, gléasra cluiche nó lasc S-Pen. Taispeántar bosca buí faoin scáileán: tarraing é ar an gcnaipe san íomhá agus athraigh a mhéid. Nuair a théann tú ar an láthair sin san VM, brúitear an eochair agus ní thaispeántar a fuinneog shnámhach. Tapáil bosca chun é a roghnú, ansin "Bain an eochair roghnaithe".</string>
 

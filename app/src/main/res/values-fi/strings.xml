@@ -268,31 +268,6 @@
     <string name="camera_permission_denied">Kameralupa evätty. ROM käynnistyy ilman isännän kameran käyttöä; anna lupa Androidin sovellusasetuksissa ja käynnistä järjestelmä kokonaan uudelleen yrittääksesi uudestaan.</string>
     <string name="vs_skip_setup">Ohita käyttöönottoavustaja</string>
     <string name="vs_skip_setup_sub">Merkitsee käyttöönoton valmiiksi ja poistaa tunnistetut käyttöönottosovellukset käytöstä seuraavalla täydellä käynnistyksellä. Pois kytkeminen ei nollaa valmistunutta käyttöönottoa. Valmistajakohtainen tuki voi vaihdella.</string>
-    <string name="catalog_title">ROM-luettelo</string>
-    <string name="catalog_open">Avaa ROM-luettelo</string>
-    <string name="catalog_roms">ROMit</string>
-    <string name="catalog_source">Luettelon lähde</string>
-    <string name="catalog_url">rom.list-URL</string>
-    <string name="catalog_url_hint">HTTP- tai HTTPS-URL. HTTPS suositellaan.</string>
-    <string name="catalog_reset_source">Palauta oletus-URL</string>
-    <string name="catalog_refresh">Päivitä</string>
-    <string name="catalog_retry">Yritä uudelleen</string>
-    <string name="catalog_section_source">Avaa osion lähde</string>
-    <string name="catalog_download_rom">Lataa %1$s</string>
-    <string name="catalog_back_sections">Takaisin osioihin</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROMia</item>
-    </plurals>
-    <string name="catalog_reported">Sovellus ei tarkista ROMien yhteensopivuustilojen paikkansapitävyyttä.</string>
-    <string name="catalog_no_roms">Ei ROMeja tällä hetkellä.</string>
-    <string name="catalog_no_url">ROMin latauksen URL ei ole juuri nyt saatavilla.</string>
-    <string name="catalog_status_unknown">Tuntematon</string>
-    <string name="catalog_status_no_boot">Ei käynnisty</string>
-    <string name="catalog_status_issues">Käynnistyy, mutta ongelmia</string>
-    <string name="catalog_status_works">Toimii</string>
-    <string name="catalog_load_failed">Luetteloa ei voitu ladata: %1$s</string>
-    <string name="catalog_warnings">Virheellisiä tai puutteellisia luettelotietoja riveillä: %1$s</string>
     <string name="browser_unavailable">Selainta tämän linkin avaamiseen ei ole saatavilla.</string>
     <string name="m_minimize">Pienennä</string>
     <string name="open_vm">Avaa</string>
@@ -530,9 +505,9 @@
     <string name="m_netdebug">HTTP-vianetsintä</string>
     <string name="vs_skip_perm_wait">Ohita odotus käyttöoikeuksien ohjaimelle (Android 10–13)</string>
     <string name="vs_skip_perm_wait_sub">x86-laiteohjelmistolle ARM-puhelimessa, kun käyttöoikeuksien ohjaimen sovellus on liian hidas vastaamaan 60 sekunnissa ja system_server lopetetaan (”Error granting/upgrading runtime permissions”). Korjaa laiteohjelmiston services.jar-tiedoston niin, ettei käynnistys odota oletusarvoisia ajonaikaisia käyttöoikeuksia; esiasennetut sovellukset eivät silloin saa niitä käynnistyksessä. dex2oat estetään kääntämästä korjattua jar-tiedostoa uudelleen. Pois kytkeminen palauttaa alkuperäisen jar-tiedoston. Tulee voimaan seuraavalla täydellä käynnistyksellä.</string>
-    <string name="catalog_download_checking">Tarkistetaan linkkiä…</string>
-    <string name="catalog_download_title">Ladataan ROMia</string>
-    <string name="catalog_download_failed">Lataus epäonnistui: %1$s</string>
+    <string name="market_download_checking">Tarkistetaan linkkiä…</string>
+    <string name="market_download_title">Ladataan ROMia</string>
+    <string name="market_download_failed">Lataus epäonnistui: %1$s</string>
     <string name="al_title">Activity-käynnistin</string>
     <string name="m_activities">Activity-käynnistin</string>
     <string name="al_search_packages">Etsi paketteja</string>
@@ -541,7 +516,6 @@
     <string name="al_no_activities">Activityjä ei löytynyt</string>
     <string name="al_not_exported">ei viedy</string>
     <string name="al_starting">Käynnistetään %1$s…</string>
-    <string name="catalog_share_rom">Jaa %1$s:n latauslinkki</string>
     <string name="m_battery_old_note">Tämä Android-versio lukee akun vain käynnistyksen aikana. Asettamasi taso ja lataustila tallennetaan ja käytetään VM:n seuraavalla käynnistyksellä.</string>
     <string name="vs_no_dex2oat">Poista dex2oat käytöstä (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Sovelluksia ja järjestelmäkoodia ei koskaan käännetä asiakasjärjestelmässä: jokainen dex2oat-ajo epäonnistuu heti. Varoitus: tämä voi aiheuttaa kaatumisia, toimintahäiriöitä ja muuta odottamatonta käyttäytymistä (sovellukset toimivat hitaammin, jokin firmware ei käynnisty ilman kääntämistä). Pois päältä oletuksena. Tulee voimaan seuraavalla täydellisellä käynnistyksellä.</string>
@@ -797,15 +771,10 @@
 
     <string name="m_install_abi_hint">Sovelluksen natiivikirjastot (%1$s) eivät vastaa tätä järjestelmää, joten se ei välttämättä toimi.</string>
 
-    <string name="catalog_search">Hae ROM-eja</string>
 
-    <string name="catalog_search_hint">Nimi, versio, tekijä, kuvaus</string>
 
-    <string name="catalog_search_close">Sulje haku</string>
 
-    <string name="catalog_search_clear">Tyhjennä haku</string>
 
-    <string name="catalog_search_empty">Mikään ROM ei vastaa hakuasi.</string>
 
     <string name="vmf_add_from_device">Lisää tiedosto laitteelta</string>
 
@@ -829,10 +798,6 @@
 
     <string name="vi_xperia_play_sub">Rekisteröi Xperia Playn liukukytkimen vieraaseen ja lisää navigointipalkkiin painikkeen, joka työntää numeronäppäimistön ulos ja sisään. Kun se on ulkona, kelluva peliohjain (D-pad, Risti, Ympyrä, Neliö, Kolmio, L, R, Start, Select, Menu, Play) lähettää näppäimensä vieraalle, ja laiteohjelmisto näkee liukukannen auki (näytönlukitus ohitetaan). Analogisia kosketuslevyjä ei emuloida. Vain R800-koneelle (R800i, R800a, R800at, R800x); vaatii virtuaalikoneen täyden uudelleenkäynnistyksen.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d tulos</item>
-        <item quantity="other">%d tulosta</item>
-    </plurals>
 
     <string name="sk_help_4">⋮-valikko › ”Lisää laitteistonäppäin”: valitse Takaisin, Koti, näppäimistön, numeronäppäimistön tai peliohjaimen näppäin tai S-Pen-kytkin. Näytön alle ilmestyy keltainen ruutu: vedä se kuvan painikkeen päälle ja muuta sen kokoa. Kyseisen kohdan koskettaminen virtuaalikoneessa painaa näppäintä, eikä sen kelluvaa ikkunaa enää näytetä. Valitse ruutu napauttamalla sitä ja poista se sitten ”Poista valittu näppäin” -toiminnolla.</string>
 

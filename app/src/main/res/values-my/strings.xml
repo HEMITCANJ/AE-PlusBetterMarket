@@ -268,30 +268,6 @@
     <string name="camera_permission_denied">ကင်မရာခွင့်ပြုချက်ကို ငြင်းပယ်ထားသည်။ ROM သည် ဟို့စ်ကင်မရာသို့ ဝင်ခွင့်မရဘဲ စတင်မည်၊ Android အက်ပ်ဆက်တင်များတွင် ခွင့်ပြုပြီး ထပ်စမ်းရန် VM ကို အပြည့်အဝ ပြန်စတင်ပါ။</string>
     <string name="vs_skip_setup">စတင်သတ်မှတ်ခြင်းဝိဇ်ဇတ်ကို ကျော်ရန်</string>
     <string name="vs_skip_setup_sub">နောက်တစ်ကြိမ် အပြည့်အဝစတင်ချိန်တွင် စတင်သတ်မှတ်ခြင်းကို ပြီးစီးသည်ဟု မှတ်ပြီး သိရှိထားသော setup အက်ပ်များကို ပိတ်သည်။ ပိတ်လိုက်ခြင်းက ပြီးစီးပြီးသော setup ကို ပြန်မသတ်မှတ်ပါ။ OEM ပံ့ပိုးမှု ကွဲပြားနိုင်သည်။</string>
-    <string name="catalog_title">ROM ကတ်တလော့ခ်</string>
-    <string name="catalog_open">ROM ကတ်တလော့ခ်ကို ဖွင့်ရန်</string>
-    <string name="catalog_roms">ROM များ</string>
-    <string name="catalog_source">ကတ်တလော့ခ်ရင်းမြစ်</string>
-    <string name="catalog_url">rom.list URL</string>
-    <string name="catalog_url_hint">HTTP သို့မဟုတ် HTTPS URL။ HTTPS ကို အကြံပြုသည်။</string>
-    <string name="catalog_reset_source">မူလ URL ကို ပြန်ထားရန်</string>
-    <string name="catalog_refresh">ပြန်လည်ရယူရန်</string>
-    <string name="catalog_retry">ထပ်ကြိုးစားရန်</string>
-    <string name="catalog_section_source">ပိုင်း၏ ရင်းမြစ်ကို ဖွင့်ရန်</string>
-    <string name="catalog_download_rom">%1$s ကို ဒေါင်းလုဒ်လုပ်ရန်</string>
-    <string name="catalog_back_sections">ပိုင်းများသို့ ပြန်သွားရန်</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="other">ROM %1$d ခု</item>
-    </plurals>
-    <string name="catalog_reported">ROM ကိုက်ညီမှုအခြေအနေများကို အက်ပ်က အတည်မပြုပါ။</string>
-    <string name="catalog_no_roms">ယခုအချိန်တွင် ROM မရှိပါ။</string>
-    <string name="catalog_no_url">ROM ဒေါင်းလုဒ် URL ကို ယခု မရနိုင်ပါ။</string>
-    <string name="catalog_status_unknown">မသိရ</string>
-    <string name="catalog_status_no_boot">မစတင်ပါ</string>
-    <string name="catalog_status_issues">စတင်သော်လည်း ပြဿနာများရှိသည်</string>
-    <string name="catalog_status_works">အလုပ်လုပ်သည်</string>
-    <string name="catalog_load_failed">ကတ်တလော့ခ်ကို ဖွင့်၍ မရပါ- %1$s</string>
-    <string name="catalog_warnings">ကတ်တလော့ခ်ဒေတာ မမှန်ကန်ခြင်း သို့မဟုတ် မပြည့်စုံခြင်း၊ စာကြောင်းများ- %1$s</string>
     <string name="browser_unavailable">ဤလင့်ခ်ကို ဖွင့်ရန် ဘရောက်ဇာ မရှိပါ။</string>
     <string name="m_minimize">ချုံ့ရန်</string>
     <string name="open_vm">ဖွင့်ရန်</string>
@@ -531,10 +507,9 @@
     <string name="al_no_activities">Activity ရှာမတွေ့ပါ</string>
     <string name="al_not_exported">တင်ပို့မထားပါ</string>
     <string name="al_starting">%1$s ကို စတင်နေသည်…</string>
-    <string name="catalog_share_rom">%1$s အတွက် ဒေါင်းလုပ်လင့်ခ် မျှဝေရန်</string>
-    <string name="catalog_download_checking">လင့်ခ်ကို စစ်ဆေးနေသည်…</string>
-    <string name="catalog_download_title">ROM ဒေါင်းလုပ်လုပ်နေသည်</string>
-    <string name="catalog_download_failed">ဒေါင်းလုပ် မအောင်မမင်း- %1$s</string>
+    <string name="market_download_checking">လင့်ခ်ကို စစ်ဆေးနေသည်…</string>
+    <string name="market_download_title">ROM ဒေါင်းလုပ်လုပ်နေသည်</string>
+    <string name="market_download_failed">ဒေါင်းလုပ် မအောင်မမင်း- %1$s</string>
     <string name="m_battery_old_note">Android ဤဗားရှင်းသည် စတင်နေချိန်တွင်သာ ဘက်ထရီကို ဖတ်သည်။ သင်ချမ်းဆည်းထားသော အဆင့်နှင့် အားသွင်းမှုအခြေအနေကို သိမ်းဆည်းပြီး VM နောက်တစ်ကြိမ် စတင်သောအခါ အသုံးပြုသည်။</string>
     <string name="m_netdebug">HTTP ဒီဘဂါ</string>
     <string name="vs_netdebug">HTTP ဒီဘဂါ</string>
@@ -795,15 +770,10 @@
 
     <string name="m_install_abi_hint">အက်ပ်၏ native စာကြည့်တိုက်များ (%1$s) သည် ဤစနစ်နှင့် မကိုက်ညီသောကြောင့် အလုပ်မလုပ်နိုင်ပါ။</string>
 
-    <string name="catalog_search">ROM ရှာဖွေရန်</string>
 
-    <string name="catalog_search_hint">အမည်၊ ဗားရှင်း၊ ရေးသူ၊ ဖော်ပြချက်</string>
 
-    <string name="catalog_search_close">ရှာဖွေမှု ပိတ်ရန်</string>
 
-    <string name="catalog_search_clear">ရှာဖွေမှု ရှင်းရန်</string>
 
-    <string name="catalog_search_empty">သင့်ရှာဖွေမှုနှင့် ကိုက်ညီသော ROM မရှိပါ။</string>
 
     <string name="vmf_add_from_device">စက်မှ ဖိုင် ထည့်ရန်</string>
 
@@ -827,10 +797,6 @@
 
     <string name="vi_xperia_play_sub">Xperia Play ၏ ဆလိုက်ဒါ ခလုတ်ကို ဧည့်သည်တွင် မှတ်ပုံတင်ပြီး နံပါတ်ကီးပက်ကို ထုတ်/သွင်း လုပ်သော ခလုတ်ကို လမ်းညွှန် ဘားတွင် ထည့်သည်။ ထုတ်ထားစဉ် လွင့်နေသော ဂိမ်းပက်က ၎င်း၏ ကီးများကို ဧည့်သည်ထံ ပေးပို့ပြီး ဖာမ်းဝဲက ဆလိုက်ဒါကို ဖွင့်ထားသည်ဟု မြင်သည် (ကီးဂါ့ဒ် ကျော်သွားသည်)။ အနalogue touchpad များကို ပုံတူမခံပါ။ R800 အတွက်သာ; VM ကို အပြည့်အဝ ပြန်စရန် လိုသည်။</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">ရလဒ် %d ခု</item>
-        <item quantity="other">ရလဒ် %d ခု</item>
-    </plurals>
 
     <string name="sk_help_4">⋮ မီနူးမှ "ဟာ့ဒ်ဝဲ ကီး ထည့်ရန်" ရွေးပါ: Back၊ Home၊ ကီးဘုတ်၊ နံပါတ်ကီး၊ ဂိမ်းပက် သို့မဟုတ် S-Pen ခလုတ်။ မျက်နှာပြင် အောက်တွင် အဝါရောင် အကွက် ပေါ်လာသည်။ ပုံရှိ ခလုတ်ပေါ်သို့ ဆွဲယူပြီး အရွယ်ညှိပါ။ VM တွင် ထိုနေရာကို ထိတွေ့ခြင်းက ကီးကို နှိပ်စေပြီး ၎င်း၏ လွင့်နေသော ဝင်းဒိုး မပြပါ။ အကွက်ကို နှိပ်ပြီး ရွေးပါ၊ ထို့နောက် "ရွေးထားသော ကီးကို ဖယ်ရှားရန်"။</string>
 

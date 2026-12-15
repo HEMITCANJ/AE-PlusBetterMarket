@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM Mağazası</string>
+    <string name="market_subtitle">Sonraki sisteminizi keşfedin</string>
+    <string name="market_open">ROM mağazasını aç</string>
+    <string name="market_search_hint">Sistem adı ara</string>
+    <string name="market_all">Tümü</string>
+    <string name="market_all_systems">Tüm sistemler</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Popülerlik</string>
+    <string name="market_sort_newest">En yeni</string>
+    <string name="market_sort_name">Ad</string>
+    <string name="market_sort_size">Boyut</string>
+    <string name="market_refresh">Yenile</string>
+    <string name="market_download">İndir</string>
+    <string name="market_download_rom">%1$s indir</string>
+    <string name="market_share_rom">%1$s indirme bağlantısını paylaş</string>
+    <string name="market_details">Tanıtımı ve kurulum notlarını görüntüle</string>
+    <string name="market_details_title">ROM ayrıntıları</string>
+    <string name="market_version">Sürüm %1$s</string>
+    <string name="market_device">Cihaz: %1$s</string>
+    <string name="market_source">Kaynak: %1$s</string>
+    <string name="market_open_source">Kaynak sayfasını aç</string>
+    <string name="market_install_notes">Kurulum notları</string>
+    <string name="market_install_generic">Önce ROM paketini indirin, ardından ana ekranda ürün yazılımı olarak içe aktarın.</string>
+    <string name="market_files">Dosyalar</string>
+    <string name="market_mirror">İndirme aynası</string>
+    <string name="market_load_more">Daha fazla yükle</string>
+    <string name="market_load_failed">Bazı kaynaklar yüklenemedi: %1$s</string>
+    <string name="market_retry">Yeniden dene</string>
+    <string name="market_no_roms">Şu anda kullanılabilir ROM yok.</string>
+    <string name="market_proxy">SourceForge hızlandırma</string>
+    <string name="market_proxy_direct">Doğrudan</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Resmi</string>
+    <string name="market_status_community">Topluluk</string>
+    <string name="market_status_discontinued">Durduruldu</string>
+    <string name="market_downloads">%1$s indirme</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM စျေးကွက်</string>
+    <string name="market_subtitle">သင့်နောက်ထွက်စနစ်ကို ရှာဖွေပါ</string>
+    <string name="market_open">ROM စျေးကွက် ဖွင့်ရန်</string>
+    <string name="market_search_hint">စနစ်အမည် ရှာရန်</string>
+    <string name="market_all">အားလုံး</string>
+    <string name="market_all_systems">စနစ်အားလုံး</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">ရေပန်းစားမှု</string>
+    <string name="market_sort_newest">နောက်ဆုံးထွက်</string>
+    <string name="market_sort_name">အမည်</string>
+    <string name="market_sort_size">အရွယ်အစား</string>
+    <string name="market_refresh">ပြန်လည်စတင်ရန်</string>
+    <string name="market_download">ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="market_download_rom">%1$s ဒေါင်းလုဒ်လုပ်ရန်</string>
+    <string name="market_share_rom">%1$s ဒေါင်းလုဒ်လင့် မျှဝေရန်</string>
+    <string name="market_details">မိတ်ဆက်နှင့် ထည့်သွင်းနည်း မှတ်စုများ ကြည့်ရန်</string>
+    <string name="market_details_title">ROM အသေးစိတ်</string>
+    <string name="market_version">ဗားရှင်း %1$s</string>
+    <string name="market_device">စက်ပစ္စည်း：%1$s</string>
+    <string name="market_source">အရင်းအမြစ်：%1$s</string>
+    <string name="market_open_source">အရင်းအမြစ် စာမျက်နှာ ဖွင့်ရန်</string>
+    <string name="market_install_notes">ထည့်သွင်းနည်း မှတ်စုများ</string>
+    <string name="market_install_generic">ဦးစွာ ROM 패키지 ကို ဒေါင်းလုဒ်လုပ်ပြီး ပင်မစခရင်တွင် firmware အဖြစ် သွင်းပါ။</string>
+    <string name="market_files">ဖိုင်များ</string>
+    <string name="market_mirror">ဒေါင်းလုဒ်မှန်</string>
+    <string name="market_load_more">နောက်ထပ် တင်ရန်</string>
+    <string name="market_load_failed">အချို့အရင်းအမြစ်များ တင်၍မရပါ：%1$s</string>
+    <string name="market_retry">ထပ်စမ်းကြည့်ရန်</string>
+    <string name="market_no_roms">လက်ရှိတွင် ရရှိနိုင်သော ROM မရှိပါ။</string>
+    <string name="market_proxy">SourceForge အရှိန်မြှင့်ခြင်း</string>
+    <string name="market_proxy_direct">တိုက်ရိုက်</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">တရားဝင်</string>
+    <string name="market_status_community">အသိုင်းအဝိုင်း</string>
+    <string name="market_status_discontinued">ရပ်ဆိုင်းပြီး</string>
+    <string name="market_downloads">%1$s ဒေါင်းလုဒ်များ</string>
+</resources>

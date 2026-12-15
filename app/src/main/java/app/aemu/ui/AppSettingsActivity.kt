@@ -40,7 +40,7 @@ import androidx.compose.material.icons.rounded.Language
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.SystemUpdate
 import androidx.compose.material.icons.rounded.Translate
-import androidx.compose.material.icons.rounded.List
+import androidx.compose.material.icons.rounded.Storefront
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ButtonGroupDefaults
 import androidx.compose.material3.Card
@@ -208,9 +208,9 @@ private fun AppSettings(onBack: () -> Unit, onRestyle: () -> Unit) {
             item { AboutCard() }
 
             item {
-                Section(stringResource(R.string.catalog_title)) {
-                    Row_(Icons.Rounded.List, stringResource(R.string.catalog_open), "") {
-                        ctx.startActivity(Intent(ctx, RomCatalogActivity::class.java))
+                Section(stringResource(R.string.market_title)) {
+                    Row_(Icons.Rounded.Storefront, stringResource(R.string.market_open), "") {
+                        ctx.startActivity(Intent(ctx, RomMarketActivity::class.java))
                     }
                 }
             }

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM-i turg</string>
+    <string name="market_subtitle">Avasta oma järgmine süsteem</string>
+    <string name="market_open">Ava ROM-i turg</string>
+    <string name="market_search_hint">Otsi süsteemi nime</string>
+    <string name="market_all">Kõik</string>
+    <string name="market_all_systems">Kõik süsteemid</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Populaarsus</string>
+    <string name="market_sort_newest">Uusimad</string>
+    <string name="market_sort_name">Nimi</string>
+    <string name="market_sort_size">Suurus</string>
+    <string name="market_refresh">Värskenda</string>
+    <string name="market_download">Laadi alla</string>
+    <string name="market_download_rom">Laadi alla %1$s</string>
+    <string name="market_share_rom">Jaga allalaadimislinki %1$s</string>
+    <string name="market_details">Vaata sissejuhatust ja paigaldusjuhiseid</string>
+    <string name="market_details_title">ROM-i üksikasjad</string>
+    <string name="market_version">Versioon %1$s</string>
+    <string name="market_device">Seade: %1$s</string>
+    <string name="market_source">Allikas: %1$s</string>
+    <string name="market_open_source">Ava allika leht</string>
+    <string name="market_install_notes">Paigaldusjuhised</string>
+    <string name="market_install_generic">Laadi esmalt ROM-i pakett alla ja impordi see seejärel põhiekraanil püsivarana.</string>
+    <string name="market_files">Failid</string>
+    <string name="market_mirror">Allalaadimise peegel</string>
+    <string name="market_load_more">Laadi rohkem</string>
+    <string name="market_load_failed">Mõnda allikat ei õnnestunud laadida: %1$s</string>
+    <string name="market_retry">Proovi uuesti</string>
+    <string name="market_no_roms">Praegu pole saadaolevaid ROM-e.</string>
+    <string name="market_proxy">SourceForge kiirendus</string>
+    <string name="market_proxy_direct">Otse</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Ametlik</string>
+    <string name="market_status_community">Kogukond</string>
+    <string name="market_status_discontinued">Lõpetatud</string>
+    <string name="market_downloads">%1$s allalaadimist</string>
+</resources>

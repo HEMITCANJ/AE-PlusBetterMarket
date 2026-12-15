@@ -149,6 +149,10 @@ object AppPrefs {
     fun dynamicColor(ctx: Context): Boolean = sp(ctx).getBoolean("dynamic", true)
     fun setDynamicColor(ctx: Context, v: Boolean) = sp(ctx).edit().putBoolean("dynamic", v).apply()
 
+    /** ROM market: how sourceforge.net downloads are fetched (see app.aemu.market.SfProxy). */
+    fun marketSfProxy(ctx: Context): Int = sp(ctx).getInt("market_sf_proxy", app.aemu.market.SfProxy.V6)
+    fun setMarketSfProxy(ctx: Context, v: Int) = sp(ctx).edit().putInt("market_sf_proxy", v).apply()
+
     /** "Never remind again" for the Android phantom process killer warning. */
     fun phantomWarningDisabled(ctx: Context): Boolean = sp(ctx).getBoolean("phantom_warning_never", false)
     fun setPhantomWarningDisabled(ctx: Context, v: Boolean) = sp(ctx).edit().putBoolean("phantom_warning_never", v).apply()

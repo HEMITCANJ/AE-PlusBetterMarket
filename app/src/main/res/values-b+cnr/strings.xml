@@ -278,32 +278,6 @@
     <string name="camera_permission_denied">Dozvola za kameru je odbijena. ROM će se pokrenuti bez pristupa kameri domaćina; dajte dozvolu u podešavanjima Android aplikacije i potpuno ponovo pokrenite virtuelnu mašinu da pokušate opet.</string>
     <string name="vs_skip_setup">Preskoči čarobnjak za podešavanje</string>
     <string name="vs_skip_setup_sub">Označi podešavanje završenim i onemogući prepoznate aplikacije za podešavanje pri sljedećem potpunom pokretanju. Isključivanje ne poništava završeno podešavanje. Podrška za OEM-ove može varirati.</string>
-    <string name="catalog_title">Katalog ROM-ova</string>
-    <string name="catalog_open">Otvori katalog ROM-ova</string>
-    <string name="catalog_roms">ROM-ovi</string>
-    <string name="catalog_source">Izvor kataloga</string>
-    <string name="catalog_url">rom.list URL</string>
-    <string name="catalog_url_hint">HTTP ili HTTPS URL. Preporučuje se HTTPS.</string>
-    <string name="catalog_reset_source">Vrati podrazumijevani URL</string>
-    <string name="catalog_refresh">Osvježi</string>
-    <string name="catalog_retry">Pokušaj ponovo</string>
-    <string name="catalog_section_source">Otvori izvor odjeljka</string>
-    <string name="catalog_download_rom">Preuzmi %1$s</string>
-    <string name="catalog_back_sections">Nazad na odjeljke</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="few">%1$d ROM-a</item>
-        <item quantity="other">%1$d ROM-ova</item>
-    </plurals>
-    <string name="catalog_reported">Aplikacija ne provjerava statuse kompatibilnosti ROM-ova.</string>
-    <string name="catalog_no_roms">Trenutno nema ROM-ova.</string>
-    <string name="catalog_no_url">URL za preuzimanje ROM-a trenutno nije dostupan.</string>
-    <string name="catalog_status_unknown">Nepoznato</string>
-    <string name="catalog_status_no_boot">Ne pokreće se</string>
-    <string name="catalog_status_issues">Pokreće se, ali s problemima</string>
-    <string name="catalog_status_works">Radi</string>
-    <string name="catalog_load_failed">Katalog nije moguće učitati: %1$s</string>
-    <string name="catalog_warnings">Neispravni ili nepotpuni podaci kataloga u redovima: %1$s</string>
     <string name="browser_unavailable">Nema dostupnog preglednika za otvaranje ove veze.</string>
     <string name="m_minimize">Umanji</string>
     <string name="boot_minimize">Umanji ekran pokretanja (dodirnite pilulu da ga ponovo prikažete)</string>
@@ -530,9 +504,9 @@
     <string name="m_netdebug">HTTP debager</string>
     <string name="vs_skip_perm_wait">Preskoči čekanje kontrolera dozvola (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">Za x86 firmver na ARM telefonu, gdje je aplikacija kontrolera dozvola prespora da odgovori u roku od 60 s pa se system_server prekida („Error granting/upgrading runtime permissions“). Patčuje services.jar firmvera tako da pokretanje ne čeka podrazumijevane dozvole za vrijeme izvršavanja; unaprijed instalirane aplikacije tada ne dobijaju te dozvole pri pokretanju. dex2oat se sprječava da ponovo kompajlira izmijenjeni jar. Isključivanje vraća originalni jar. Stupa na snagu pri sljedećem potpunom pokretanju.</string>
-    <string name="catalog_download_checking">Provjera linka…</string>
-    <string name="catalog_download_title">Preuzimanje ROM-a</string>
-    <string name="catalog_download_failed">Preuzimanje nije uspjelo: %1$s</string>
+    <string name="market_download_checking">Provjera linka…</string>
+    <string name="market_download_title">Preuzimanje ROM-a</string>
+    <string name="market_download_failed">Preuzimanje nije uspjelo: %1$s</string>
     <string name="al_title">Pokretač Activity-ja</string>
     <string name="m_activities">Pokretač Activity-ja</string>
     <string name="al_search_packages">Pretraga paketa</string>
@@ -541,7 +515,6 @@
     <string name="al_no_activities">Nema pronađenih Activity-ja</string>
     <string name="al_not_exported">nije izvezen</string>
     <string name="al_starting">Pokretanje %1$s…</string>
-    <string name="catalog_share_rom">Podijeli link za skidanje %1$s</string>
     <string name="m_battery_old_note">Ova verzija Androida čita bateriju samo dok se pokreće. Nivo i stanje punjenja koje postavite se sačuvaju i koriste se sljedeći put kada se VM pokrene.</string>
     <string name="vs_no_dex2oat">Isključi dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Aplikacije i sistemski kod se nikad ne kompajliraju u gostujućem sistemu: svaki dex2oat odmah propadne. Upozorenje: ovo može prouzrokovati padove, greške i neočekivano ponašanje (aplikacije rade sporije, neki firmware se ne pokreće bez kompajliranja). Podrazumijevano isključeno. Primjenjuje se pri sljedećem potpunom pokretanju.</string>
@@ -797,15 +770,10 @@
 
     <string name="m_install_abi_hint">Izvorne biblioteke aplikacije (%1$s) ne odgovaraju ovom sistemu, pa možda neće raditi.</string>
 
-    <string name="catalog_search">Traži ROM-ove</string>
 
-    <string name="catalog_search_hint">Naziv, verzija, autor, opis</string>
 
-    <string name="catalog_search_close">Zatvori pretragu</string>
 
-    <string name="catalog_search_clear">Očisti pretragu</string>
 
-    <string name="catalog_search_empty">Nijedan ROM ne odgovara vašoj pretrazi.</string>
 
     <string name="vmf_add_from_device">Dodaj datoteku s uređaja</string>
 
@@ -829,11 +797,6 @@
 
     <string name="vi_xperia_play_sub">Registruje klizač Xperia Playa u gostu i dodaje dugme u navigacijsku traku koje izvlači i uvlači tastaturu. Dok je izvučena, plutajući gejmped (D-pad, Križić, Krug, Kvadrat, Trougao, L, R, Start, Select, Menu, Play) šalje svoje tipke gostu, a firmver vidi otvoren klizač (zaključani ekran se zaobilazi). Analogni touchpadovi nisu emulirani. Samo za R800 mašinu (R800i, R800a, R800at, R800x); potrebno je puno ponovno pokretanje virtuelne mašine.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d rezultat</item>
-        <item quantity="few">%d rezultata</item>
-        <item quantity="other">%d rezultata</item>
-    </plurals>
 
     <string name="sk_help_4">Meni ⋮ › „Dodaj hardversku tipku”: odaberite Nazad, Početna, tipku tastature, numeričke tastature ili gejmpeda ili S-Pen prekidač. Ispod ekrana se pojavljuje žuta kutija: povucite je na dugme na slici i promijenite joj veličinu. Dodir te tačke u virtuelnoj mašini pritišće tipku, a njen plutajući prozor se više ne prikazuje. Dodirnite kutiju da je odaberete, a zatim „Ukloni odabranu tipku” da je izbrišete.</string>
 

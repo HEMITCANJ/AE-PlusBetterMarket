@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM базары</string>
+    <string name="market_subtitle">Кийинки системаңызды табыңыз</string>
+    <string name="market_open">ROM базарын ачуу</string>
+    <string name="market_search_hint">Система атын издөө</string>
+    <string name="market_all">Баары</string>
+    <string name="market_all_systems">Бардык системалар</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Популярдуулук</string>
+    <string name="market_sort_newest">Эң жаңы</string>
+    <string name="market_sort_name">Аты</string>
+    <string name="market_sort_size">Өлчөмү</string>
+    <string name="market_refresh">Жаңыртуу</string>
+    <string name="market_download">Жүктөө</string>
+    <string name="market_download_rom">%1$s жүктөө</string>
+    <string name="market_share_rom">%1$s жүктөө шилтемесин бөлүшүү</string>
+    <string name="market_details">Киришүү жана орнотуу эскертмелерин көрүү</string>
+    <string name="market_details_title">ROM чоо-жайы</string>
+    <string name="market_version">Версия %1$s</string>
+    <string name="market_device">Түзмөк: %1$s</string>
+    <string name="market_source">Булак: %1$s</string>
+    <string name="market_open_source">Булак баракчасын ачуу</string>
+    <string name="market_install_notes">Орнотуу эскертмелери</string>
+    <string name="market_install_generic">Адегенде ROM топтомун жүктөп алыңыз, андан кийин аны башкы экранда микропрограмма катары импорттоңуз.</string>
+    <string name="market_files">Файлдар</string>
+    <string name="market_mirror">Жүктөө күзгүсү</string>
+    <string name="market_load_more">Көбүрөөк жүктөө</string>
+    <string name="market_load_failed">Кээ бир булактарды жүктөө мүмкүн болгон жок: %1$s</string>
+    <string name="market_retry">Кайра аракет</string>
+    <string name="market_no_roms">Учурда жеткиликтүү ROM жок.</string>
+    <string name="market_proxy">SourceForge тездетүү</string>
+    <string name="market_proxy_direct">Түз</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Расмий</string>
+    <string name="market_status_community">Коомчулук</string>
+    <string name="market_status_discontinued">Токтотулган</string>
+    <string name="market_downloads">%1$s жүктөө</string>
+</resources>

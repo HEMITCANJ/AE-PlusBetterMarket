@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AEmulator-PlusMarket: the ROM market screen (RomMarketActivity.kt). Translated copies live in the values-xx folders. -->
+<resources>
+    <string name="market_title">ROM Market</string>
+    <string name="market_subtitle">Discover your next system</string>
+    <string name="market_open">Open the ROM market</string>
+    <string name="market_search_hint">Search system name</string>
+    <string name="market_all">All</string>
+    <string name="market_all_systems">All systems</string>
+    <plurals name="market_rom_count">
+        <item quantity="one">%1$d ROM</item>
+        <item quantity="other">%1$d ROMs</item>
+    </plurals>
+    <string name="market_sort_popularity">Popularity</string>
+    <string name="market_sort_newest">Newest</string>
+    <string name="market_sort_name">Name</string>
+    <string name="market_sort_size">Size</string>
+    <string name="market_refresh">Refresh</string>
+    <string name="market_download">Download</string>
+    <string name="market_download_rom">Download %1$s</string>
+    <string name="market_share_rom">Share download link for %1$s</string>
+    <string name="market_details">View introduction and install notes</string>
+    <string name="market_details_title">ROM details</string>
+    <string name="market_version">Version %1$s</string>
+    <string name="market_device">Device: %1$s</string>
+    <string name="market_source">Source: %1$s</string>
+    <string name="market_open_source">Open source page</string>
+    <string name="market_install_notes">Install notes</string>
+    <string name="market_install_generic">Download the ROM package first, then import it as firmware on the home screen.</string>
+    <string name="market_files">Files</string>
+    <string name="market_mirror">Download mirror</string>
+    <string name="market_load_more">Load more</string>
+    <string name="market_load_failed">Some sources failed to load: %1$s</string>
+    <string name="market_retry">Retry</string>
+    <string name="market_no_roms">No ROMs available right now.</string>
+    <string name="market_proxy">SourceForge acceleration</string>
+    <string name="market_proxy_direct">Direct</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Official</string>
+    <string name="market_status_community">Community</string>
+    <string name="market_status_discontinued">Discontinued</string>
+    <string name="market_downloads">%1$s downloads</string>
+</resources>

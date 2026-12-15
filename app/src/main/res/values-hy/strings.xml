@@ -278,31 +278,6 @@
     <string name="camera_permission_denied">Տեսախցիկի թույլտվությունը մերժվել է։ ROM-ը կբեռնվի առանց հոսթի տեսախցիկին մուտքի. տվեք թույլտվություն Android-ի հավելվածի կարգավորումներում և VM-ը լրիվ վերագործարկեք՝ կրկին փորձելու համար։</string>
     <string name="vs_skip_setup">Բաց թողնել սկզբնական կարգավորումը</string>
     <string name="vs_skip_setup_sub">Կարգավորումը նշում է որպես ավարտված և հաջորդ լրիվ բեռնման ժամանակ անջատում է ճանաչված կարգավորման հավելվածները։ Անջատելը չի չեղարկում ավարտված կարգավորումը։ OEM աջակցությունը կարող է տարբերվել։</string>
-    <string name="catalog_title">ROM-երի կատալոգ</string>
-    <string name="catalog_open">Բացել ROM-երի կատալոգը</string>
-    <string name="catalog_roms">ROM-եր</string>
-    <string name="catalog_source">Կատալոգի աղբյուր</string>
-    <string name="catalog_url">rom.list-ի URL</string>
-    <string name="catalog_url_hint">HTTP կամ HTTPS URL։ Խորհուրդ է տրվում HTTPS։</string>
-    <string name="catalog_reset_source">Վերականգնել լռելյայն URL-ը</string>
-    <string name="catalog_refresh">Թարմացնել</string>
-    <string name="catalog_retry">Կրկին փորձել</string>
-    <string name="catalog_section_source">Բացել բաժնի աղբյուրը</string>
-    <string name="catalog_download_rom">Ներբեռնել %1$s</string>
-    <string name="catalog_back_sections">Հետ՝ բաժիններին</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">ROM-երի համատեղելիության կարգավիճակները հավելվածը չի ստուգում։</string>
-    <string name="catalog_no_roms">Այս պահին ROM-եր չկան։</string>
-    <string name="catalog_no_url">ROM-ի ներբեռնման URL-ը այս պահին հասանելի չէ։</string>
-    <string name="catalog_status_unknown">Անհայտ</string>
-    <string name="catalog_status_no_boot">Չի բեռնվում</string>
-    <string name="catalog_status_issues">Բեռնվում է, բայց խնդիրներով</string>
-    <string name="catalog_status_works">Աշխատում է</string>
-    <string name="catalog_load_failed">Չհաջողվեց բեռնել կատալոգը՝ %1$s</string>
-    <string name="catalog_warnings">Սխալ կամ թերի տվյալներ կատալոգի հետևյալ տողերում՝ %1$s</string>
     <string name="browser_unavailable">Այս հղումը բացելու համար զննիչ հասանելի չէ։</string>
     <string name="m_minimize">Ծալել</string>
     <string name="boot_minimize">Ծալել բեռնման էկրանը (կրկին ցույց տալու համար հպեք պիլյուլին)</string>
@@ -532,10 +507,9 @@
     <string name="al_no_activities">Activity-ներ չեն գտնվել</string>
     <string name="al_not_exported">արտահանված չէ</string>
     <string name="al_starting">Գործարկվում է %1$s…</string>
-    <string name="catalog_share_rom">Կիսվել %1$s-ի ներբեռնման հղումով</string>
-    <string name="catalog_download_checking">Ստուգվում է հղումը…</string>
-    <string name="catalog_download_title">Ներբեռնվում է ROM-ը</string>
-    <string name="catalog_download_failed">Ներբեռնումը ձախողվեց․ %1$s</string>
+    <string name="market_download_checking">Ստուգվում է հղումը…</string>
+    <string name="market_download_title">Ներբեռնվում է ROM-ը</string>
+    <string name="market_download_failed">Ներբեռնումը ձախողվեց․ %1$s</string>
     <string name="m_battery_old_note">Android-ի այս տարբերակը մարտկոցը կարդում է միայն գործարկման ժամանակ։ Ձեր կողմից կարգված մակարդակը և լիցքավորման վիճակը պահպանվում են և օգտագործվում VM-ի հաջորդ գործարկման ժամանակ։</string>
     <string name="m_netdebug">HTTP կարգաբերիչ</string>
     <string name="vs_netdebug">HTTP կարգաբերիչ</string>
@@ -796,15 +770,10 @@
 
     <string name="m_install_abi_hint">Հավելվածի նատիվ գրադարանները (%1$s) չեն համապատասխանում այս համակարգին, ուստի այն կարող է չաշխատել։</string>
 
-    <string name="catalog_search">Փնտրել ROM-ներ</string>
 
-    <string name="catalog_search_hint">Անվանում, տարբերակ, հեղինակ, նկարագրություն</string>
 
-    <string name="catalog_search_close">Փակել որոնումը</string>
 
-    <string name="catalog_search_clear">Մաքրել որոնումը</string>
 
-    <string name="catalog_search_empty">Ոչ մի ROM չի համապատասխանում որոնմանը։</string>
 
     <string name="vmf_add_from_device">Ավելացնել ֆայլ սարքից</string>
 
@@ -828,10 +797,6 @@
 
     <string name="vi_xperia_play_sub">Գրանցում է Xperia Play-ի սահիչի անջատիչը հյուրի մեջ և ավելացնում կոճակ նավիգացիոն շերտում, որը դուրս և ներս է հանում թվային ստեղնաշարը։ Քանի դեռ այն դուրս է, լողացող խաղային վահանակը ուղարկում է իր ստեղները հյուրին, և պրոշիվկան սահիչը տեսնում է բաց (էկրանի կողպեքը շրջանցվում է)։ Անալոգային touchpad-ները չեն էմուլացվում։ Միայն R800-ի համար. պահանջվում է VM-ի լրիվ վերագործարկում։</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d արդյունք</item>
-        <item quantity="other">%d արդյունք</item>
-    </plurals>
 
     <string name="sk_help_4">⋮ ընտրացանկից ընտրեք «Ավելացնել ապարատային ստեղն»՝ Back, Home, ստեղնաշար, թվային ստեղնաշար, խաղային վահանակ կամ S-Pen անջատիչ։ Էկրանի տակ հայտնվում է դեղին շրջանակ. քաշեք այն նկարի կոճակի վրա և փոխեք չափը։ Այդ տեղը VM-ում հպելը սեղմում է ստեղնը, և նրա լողացող պատուհանը չի ցուցադրվում։ Հպեք շրջանակին ընտրելու համար, ապա «Հեռացնել ընտրված ստեղնը»։</string>
 

@@ -279,31 +279,6 @@
     <string name="camera_permission_denied">Камерага уруксат четке кагылды. ROM хост камерасына жетүүсүз жүктөлөт; Android колдонмо жөндөөлөрүндө уруксат берип, кайра аракет кылуу үчүн VMди толугу менен кайра иштетиңиз.</string>
     <string name="vs_skip_setup">Орнотуу устасын өткөрүп жиберүү</string>
     <string name="vs_skip_setup_sub">Кийинки толук жүктөөдө орнотууну аяктады деп белгилейт жана аныкталган орнотуу колдонмолорун өчүрөт. Өчүрүү аяктаган орнотууну баштапкы абалга келтирбейт. OEM колдоосу ар кандай болушу мүмкүн.</string>
-    <string name="catalog_title">ROM каталогу</string>
-    <string name="catalog_open">ROM каталогун ачуу</string>
-    <string name="catalog_roms">ROMдор</string>
-    <string name="catalog_source">Каталог булагы</string>
-    <string name="catalog_url">rom.list URL</string>
-    <string name="catalog_url_hint">HTTP же HTTPS URL. HTTPS сунушталат.</string>
-    <string name="catalog_reset_source">Демейки URLди калыбына келтирүү</string>
-    <string name="catalog_refresh">Жаңыртуу</string>
-    <string name="catalog_retry">Кайра аракет кылуу</string>
-    <string name="catalog_section_source">Бөлүм булагын ачуу</string>
-    <string name="catalog_download_rom">%1$s жүктөп алуу</string>
-    <string name="catalog_back_sections">Бөлүмдөргө кайтуу</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">ROM шайкештик абалдарын колдонмо текшербейт.</string>
-    <string name="catalog_no_roms">Азырынча ROMдор жок.</string>
-    <string name="catalog_no_url">ROM жүктөп алуу URLи азыр жеткиликсиз.</string>
-    <string name="catalog_status_unknown">Белгисиз</string>
-    <string name="catalog_status_no_boot">Жүктөлбөйт</string>
-    <string name="catalog_status_issues">Жүктөлөт, бирок көйгөйлөр бар</string>
-    <string name="catalog_status_works">Иштейт</string>
-    <string name="catalog_load_failed">Каталогду жүктөө мүмкүн болбоду: %1$s</string>
-    <string name="catalog_warnings">Каталог маалыматтары жараксыз же толук эмес, саптар: %1$s</string>
     <string name="browser_unavailable">Бул шилтемени ачуу үчүн браузер жеткиликтүү эмес.</string>
     <string name="m_minimize">Кичирейтүү</string>
     <string name="boot_minimize">Жүктөө экранын кичирейтүү (кайра көрсөтүү үчүн таблеткаңызды басыңыз)</string>
@@ -532,9 +507,9 @@
     <string name="m_netdebug">HTTP мүчүлүштүк оңдогуч</string>
     <string name="vs_skip_perm_wait">Уруксат контроллерин күтүүнү өткөрүп жиберүү (Android 10–13)</string>
     <string name="vs_skip_perm_wait_sub">ARM телефонундагы x86 микропрограммасы үчүн: уруксат контроллеринин колдонмосу 60 с ичинде жооп бере албай тың жай иштеп, system_server токтотулганда («Error granting/upgrading runtime permissions»). Микропрограммадагы services.jar файлын оңдойт, ошондо жүктөө демейки аткаруу убактысындагы уруксаттарды күтпөйт; алдын ала орнотулган колдонмолор бул уруксаттарды жүктөөдө албайт. dex2oat оңдолгон jar файлын кайра компиляциялай албайт. Өчүрүү баштапкы jar файлын калыбына келтирет. Кийинки толук жүктөөдө күчүнө кирет.</string>
-    <string name="catalog_download_checking">Шилтеме текшерилүүдө…</string>
-    <string name="catalog_download_title">ROM жүктөлүүдө</string>
-    <string name="catalog_download_failed">Жүктөө ишке ашкан жок: %1$s</string>
+    <string name="market_download_checking">Шилтеме текшерилүүдө…</string>
+    <string name="market_download_title">ROM жүктөлүүдө</string>
+    <string name="market_download_failed">Жүктөө ишке ашкан жок: %1$s</string>
     <string name="al_title">Activity жүктөгүч</string>
     <string name="m_activities">Activity жүктөгүч</string>
     <string name="al_search_packages">Пакеттерди издөө</string>
@@ -543,7 +518,6 @@
     <string name="al_no_activities">Activity-лер табылган жок</string>
     <string name="al_not_exported">экспорттолгон эмес</string>
     <string name="al_starting">%1$s жүктөлүүдө…</string>
-    <string name="catalog_share_rom">%1$s жүктөп алуу шилтемеси менен бөлүшүү</string>
     <string name="m_battery_old_note">Android-дүн бул версиясы батареяны жүктөлүү учурунда гана окуйт. Сиз орноткон деңгээл жана заряддоо абалы сакталып калат жана VM кийинки жүктөлүүсүндө колдонулат.</string>
     <string name="vs_no_dex2oat">dex2oat-ты өчүрүү (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Колдонмолор жана системалык код конок системасында эч качан компиляцияланбайт: dex2oat-тын ар бир ишке киргизиши дароо эле ишке ашпай калат. Эскертүү: бул кыйроолорду, катачылыктарды жана башка болжолсоон жүрүм-турумду жаратуусу мүмкүн (колдонмолор жай иштейт, айрым прошивкалар компиляциясыз жүктөлбөйт). Демейки боюнча өчүрүлгөн. Кийинки толук ишке киргизүүдө колдонулат.</string>
@@ -799,15 +773,10 @@
 
     <string name="m_install_abi_hint">Колдонмонун нативдик китепканалары (%1$s) бул системага туура келбейт, ошондуктан иштебеши мүмкүн.</string>
 
-    <string name="catalog_search">ROM издөө</string>
 
-    <string name="catalog_search_hint">Аты, версиясы, автору, сүрөттөмөсү</string>
 
-    <string name="catalog_search_close">Издөөнү жабуу</string>
 
-    <string name="catalog_search_clear">Издөөнү тазалоо</string>
 
-    <string name="catalog_search_empty">Издөөгө туура келген ROM жок.</string>
 
     <string name="vmf_add_from_device">Түзмөктөн файл кошуу</string>
 
@@ -831,10 +800,6 @@
 
     <string name="vi_xperia_play_sub">Xperia Play сыргыч которгучун конокко каттайт жана навигация тилкесине сандык клавиатураны чыгарып-киргизүүчү баскыч кошот. Чыгарылган абалда калкыган оюн пульту баскычтарын конокко жөнөтөт жана прошивка сыргычты ачык көрөт (экран кулпу скипиет). Аналогдук тачпаддар эмуляцияланбайт. R800 үчүн гана; VMди толук кайра иштетүү керек.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d натыйжа</item>
-        <item quantity="other">%d натыйжа</item>
-    </plurals>
 
     <string name="sk_help_4">⋮ менюсунен "Аппараттык баскыч кошуу" тандаңыз: Back, Home, клавиатура, сандык клавиатура, оюн пульту же S-Pen которгуч. Экрандын астында сары куту чыгат: аны сүрөттөгү баскычка сүйрөп, өлчөмүн өзгөртүңүз. VMде ошол жерди тийүү баскычты басат жана анын калкыган терезеси көрүнбөйт. Тандоо үчүн кутуну таптаңыз, анан "Тандалган баскычты өчүрүү".</string>
 

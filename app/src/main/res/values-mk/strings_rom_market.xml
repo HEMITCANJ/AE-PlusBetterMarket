@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM пазар</string>
+    <string name="market_subtitle">Откријте го вашиот следен систем</string>
+    <string name="market_open">Отвори ROM пазар</string>
+    <string name="market_search_hint">Пребарај име на систем</string>
+    <string name="market_all">Сите</string>
+    <string name="market_all_systems">Сите системи</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Популарност</string>
+    <string name="market_sort_newest">Најнови</string>
+    <string name="market_sort_name">Име</string>
+    <string name="market_sort_size">Големина</string>
+    <string name="market_refresh">Освежи</string>
+    <string name="market_download">Преземи</string>
+    <string name="market_download_rom">Преземи %1$s</string>
+    <string name="market_share_rom">Сподели ја врската за %1$s</string>
+    <string name="market_details">Погледнете го воведот и упатствата за инсталација</string>
+    <string name="market_details_title">Детали за ROM</string>
+    <string name="market_version">Верзија %1$s</string>
+    <string name="market_device">Уред: %1$s</string>
+    <string name="market_source">Извор: %1$s</string>
+    <string name="market_open_source">Отвори ја страницата на изворот</string>
+    <string name="market_install_notes">Упатства за инсталација</string>
+    <string name="market_install_generic">Прво преземете го ROM пакетот, потоа увезете го како фирмвер на почетниот екран.</string>
+    <string name="market_files">Датотеки</string>
+    <string name="market_mirror">Огледало за преземање</string>
+    <string name="market_load_more">Вчитај повеќе</string>
+    <string name="market_load_failed">Некои извори не можеа да се вчитаат: %1$s</string>
+    <string name="market_retry">Обиди се повторно</string>
+    <string name="market_no_roms">Моментално нема достапни ROM.</string>
+    <string name="market_proxy">Забрзување на SourceForge</string>
+    <string name="market_proxy_direct">Директно</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Официјално</string>
+    <string name="market_status_community">Заедница</string>
+    <string name="market_status_discontinued">Прекинато</string>
+    <string name="market_downloads">%1$s преземања</string>
+</resources>

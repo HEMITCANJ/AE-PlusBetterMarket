@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">بازار ROM</string>
+    <string name="market_subtitle">سیستم بعدی خود را کشف کنید</string>
+    <string name="market_open">باز کردن بازار ROM</string>
+    <string name="market_search_hint">جستجوی نام سیستم</string>
+    <string name="market_all">همه</string>
+    <string name="market_all_systems">همه سیستم‌ها</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">محبوبیت</string>
+    <string name="market_sort_newest">جدیدترین</string>
+    <string name="market_sort_name">نام</string>
+    <string name="market_sort_size">اندازه</string>
+    <string name="market_refresh">تازه‌سازی</string>
+    <string name="market_download">دانلود</string>
+    <string name="market_download_rom">دانلود %1$s</string>
+    <string name="market_share_rom">اشتراک‌گذاری پیوند دانلود %1$s</string>
+    <string name="market_details">مشاهده معرفی و دستورالعمل نصب</string>
+    <string name="market_details_title">جزئیات ROM</string>
+    <string name="market_version">نسخه %1$s</string>
+    <string name="market_device">دستگاه: %1$s</string>
+    <string name="market_source">منبع: %1$s</string>
+    <string name="market_open_source">باز کردن صفحه منبع</string>
+    <string name="market_install_notes">دستورالعمل نصب</string>
+    <string name="market_install_generic">ابتدا بسته ROM را دانلود کنید، سپس آن را به‌عنوان سفت‌افزار در صفحه اصلی وارد کنید.</string>
+    <string name="market_files">پرونده‌ها</string>
+    <string name="market_mirror">آینه دانلود</string>
+    <string name="market_load_more">بارگیری بیشتر</string>
+    <string name="market_load_failed">بارگیری برخی منابع ناموفق بود: %1$s</string>
+    <string name="market_retry">تلاش دوباره</string>
+    <string name="market_no_roms">در حال حاضر ROM موجود نیست.</string>
+    <string name="market_proxy">شتاب SourceForge</string>
+    <string name="market_proxy_direct">مستقیم</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">رسمی</string>
+    <string name="market_status_community">انجمن</string>
+    <string name="market_status_discontinued">متوقف‌شده</string>
+    <string name="market_downloads">%1$s دانلود</string>
+</resources>

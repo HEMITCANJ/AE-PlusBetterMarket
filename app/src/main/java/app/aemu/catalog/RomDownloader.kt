@@ -1,6 +1,7 @@
 package app.aemu.catalog
 
 import android.content.Context
+import app.aemu.core.SafeUrls
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.awaitCancellation
 import kotlinx.coroutines.coroutineScope
@@ -176,7 +177,7 @@ object RomDownloader {
      */
     suspend fun fetch(ctx: Context, startUrl: String, onFile: (String, Long) -> Unit, onProgress: (Long, Long) -> Unit): Outcome =
         withContext(Dispatchers.IO) {
-            var url = CatalogUrls.valid(startUrl) ?: return@withContext Outcome.Page
+            var url = SafeUrls.valid(startUrl) ?: return@withContext Outcome.Page
             val conns: MutableSet<HttpURLConnection> = ConcurrentHashMap.newKeySet()
             coroutineScope {
                 // reads on HttpURLConnection ignore coroutine cancellation: closing the socket is what stops them
@@ -197,7 +198,7 @@ object RomDownloader {
                             val location = conn.getHeaderField("Location")
                             conn.disconnect()
                             if (location == null || ++hop > 6) return@coroutineScope Outcome.Page
-                            val next = CatalogUrls.valid(URL(URL(url), location).toExternalForm()) ?: return@coroutineScope Outcome.Page
+                            val next = SafeUrls.valid(URL(URL(url), location).toExternalForm()) ?: return@coroutineScope Outcome.Page
                             if (url.startsWith("https:", true) && !next.startsWith("https:", true)) return@coroutineScope Outcome.Page
                             url = next
                             continue

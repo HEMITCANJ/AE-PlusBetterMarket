@@ -229,27 +229,6 @@
     <string name="camera_permission_denied">Izin kamera ditolak. ROM akan boot tanpa akses ke kamera host; berikan izin di pengaturan aplikasi Android dan restart VM sepenuhnya untuk mencoba lagi.</string>
     <string name="vs_skip_setup">Lewati wizard penyiapan</string>
     <string name="vs_skip_setup_sub">Menandai penyiapan selesai dan menonaktifkan aplikasi penyiapan yang dikenali pada boot penuh berikutnya. Mematikannya tidak mengatur ulang penyiapan yang sudah selesai. Dukungan OEM dapat berbeda-beda.</string>
-    <string name="catalog_title">Katalog ROM</string>
-    <string name="catalog_open">Buka katalog ROM</string>
-    <string name="catalog_roms">ROM</string>
-    <string name="catalog_source">Sumber katalog</string>
-    <string name="catalog_url">URL rom.list</string>
-    <string name="catalog_url_hint">URL HTTP atau HTTPS. HTTPS direkomendasikan.</string>
-    <string name="catalog_reset_source">Pulihkan URL default</string>
-    <string name="catalog_refresh">Segarkan</string>
-    <string name="catalog_retry">Coba lagi</string>
-    <string name="catalog_section_source">Buka sumber bagian</string>
-    <string name="catalog_download_rom">Unduh %1$s</string>
-    <string name="catalog_back_sections">Kembali ke bagian</string>
-    <string name="catalog_reported">Status kompatibilitas ROM tidak diverifikasi oleh aplikasi.</string>
-    <string name="catalog_no_roms">Belum ada ROM saat ini.</string>
-    <string name="catalog_no_url">URL unduhan ROM tidak tersedia saat ini.</string>
-    <string name="catalog_status_unknown">Tidak diketahui</string>
-    <string name="catalog_status_no_boot">Tidak bisa boot</string>
-    <string name="catalog_status_issues">Bisa boot tetapi bermasalah</string>
-    <string name="catalog_status_works">Berfungsi</string>
-    <string name="catalog_load_failed">Tidak dapat memuat katalog: %1$s</string>
-    <string name="catalog_warnings">Data katalog tidak valid atau tidak lengkap pada baris: %1$s</string>
     <string name="browser_unavailable">Tidak ada browser untuk membuka tautan ini.</string>
     <string name="m_minimize">Ciutkan</string>
     <string name="open_vm">Buka</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">Debugger HTTP</string>
     <string name="vs_skip_perm_wait">Lewati penantian pengontrol izin (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">Untuk firmware x86 di ponsel ARM, saat aplikasi pengontrol izin terlalu lambat menjawab dalam 60 d dan system_server dimatikan (\"Error granting/upgrading runtime permissions\"). Mem-patch services.jar firmware agar booting tidak menunggu pemberian izin runtime default; aplikasi bawaan lalu tidak mendapat izin tersebut saat boot. dex2oat dicegah mengompilasi ulang jar yang sudah di-patch. Menonaktifkannya memulihkan jar asli. Berlaku pada boot penuh berikutnya.</string>
-    <string name="catalog_download_checking">Memeriksa tautan…</string>
-    <string name="catalog_download_title">Mengunduh ROM</string>
-    <string name="catalog_download_failed">Unduhan gagal: %1$s</string>
+    <string name="market_download_checking">Memeriksa tautan…</string>
+    <string name="market_download_title">Mengunduh ROM</string>
+    <string name="market_download_failed">Unduhan gagal: %1$s</string>
     <string name="al_title">Peluncur Activity</string>
     <string name="m_activities">Peluncur Activity</string>
     <string name="al_search_packages">Cari paket</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">Tidak ada Activity yang ditemukan</string>
     <string name="al_not_exported">tidak diekspor</string>
     <string name="al_starting">Memulai %1$s…</string>
-    <string name="catalog_share_rom">Bagikan tautan unduhan %1$s</string>
     <string name="m_battery_old_note">Versi Android ini membaca baterai hanya saat dinyalakan. Tingkat dan status pengisian daya yang kamu atur disimpan dan digunakan saat VM menyala berikutnya.</string>
     <string name="vs_no_dex2oat">Nonaktifkan dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Aplikasi dan kode sistem tidak pernah dikompilasi di guest: setiap eksekusi dex2oat langsung gagal. Peringatan: ini dapat menyebabkan crash, glitch, dan perilaku tak diinginkan lainnya (aplikasi berjalan lebih lambat, sebagian firmware tidak bisa boot tanpa kompilasi). Nonaktif secara bawaan. Berlaku pada mulai penuh berikutnya.</string>
@@ -788,15 +766,10 @@
 
     <string name="m_install_abi_hint">Library native aplikasi (%1$s) tidak cocok dengan sistem ini, jadi mungkin tidak berjalan.</string>
 
-    <string name="catalog_search">Cari ROM</string>
 
-    <string name="catalog_search_hint">Nama, versi, pembuat, deskripsi</string>
 
-    <string name="catalog_search_close">Tutup pencarian</string>
 
-    <string name="catalog_search_clear">Hapus pencarian</string>
 
-    <string name="catalog_search_empty">Tidak ada ROM yang cocok dengan pencarian Anda.</string>
 
     <string name="vmf_add_from_device">Tambah file dari perangkat</string>
 
@@ -825,15 +798,7 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d hasil</item>
-        <item quantity="other">%d hasil</item>
-    </plurals>
 
     <string name="sk_help_4">Dari menu ⋮ pilih "Tambah tombol perangkat keras": Back, Home, keyboard, keypad, gamepad, atau sakelar S-Pen. Muncul kotak kuning di bawah layar: seret ke tombol pada gambar dan ubah ukurannya. Menyentuh titik itu di VM menekan tombolnya, dan jendela melayangnya tidak muncul. Ketuk kotak untuk memilihnya, lalu "Hapus tombol terpilih".</string>
 

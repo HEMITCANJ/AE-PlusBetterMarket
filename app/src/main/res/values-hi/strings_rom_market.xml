@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM बाज़ार</string>
+    <string name="market_subtitle">अपना अगला सिस्टम खोजें</string>
+    <string name="market_open">ROM बाज़ार खोलें</string>
+    <string name="market_search_hint">सिस्टम का नाम खोजें</string>
+    <string name="market_all">सभी</string>
+    <string name="market_all_systems">सभी सिस्टम</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">लोकप्रियता</string>
+    <string name="market_sort_newest">नवीनतम</string>
+    <string name="market_sort_name">नाम</string>
+    <string name="market_sort_size">आकार</string>
+    <string name="market_refresh">रीफ़्रेश करें</string>
+    <string name="market_download">डाउनलोड करें</string>
+    <string name="market_download_rom">%1$s डाउनलोड करें</string>
+    <string name="market_share_rom">%1$s का डाउनलोड लिंक साझा करें</string>
+    <string name="market_details">परिचय और इंस्टॉल नोट देखें</string>
+    <string name="market_details_title">ROM विवरण</string>
+    <string name="market_version">संस्करण %1$s</string>
+    <string name="market_device">डिवाइस: %1$s</string>
+    <string name="market_source">स्रोत: %1$s</string>
+    <string name="market_open_source">स्रोत पृष्ठ खोलें</string>
+    <string name="market_install_notes">इंस्टॉल नोट</string>
+    <string name="market_install_generic">पहले ROM पैकेज डाउनलोड करें, फिर होम स्क्रीन पर फ़र्मवेयर के रूप में आयात करें।</string>
+    <string name="market_files">फ़ाइलें</string>
+    <string name="market_mirror">डाउनलोड मिरर</string>
+    <string name="market_load_more">और लोड करें</string>
+    <string name="market_load_failed">कुछ स्रोत लोड नहीं हो सके: %1$s</string>
+    <string name="market_retry">फिर से कोशिश करें</string>
+    <string name="market_no_roms">अभी कोई ROM उपलब्ध नहीं है।</string>
+    <string name="market_proxy">SourceForge त्वरण</string>
+    <string name="market_proxy_direct">सीधा</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">आधिकारिक</string>
+    <string name="market_status_community">समुदाय</string>
+    <string name="market_status_discontinued">बंद कर दिया गया</string>
+    <string name="market_downloads">%1$s डाउनलोड</string>
+</resources>

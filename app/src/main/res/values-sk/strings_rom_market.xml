@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM trh</string>
+    <string name="market_subtitle">Objavte svoj ďalší systém</string>
+    <string name="market_open">Otvoriť ROM trh</string>
+    <string name="market_search_hint">Hľadať názov systému</string>
+    <string name="market_all">Všetky</string>
+    <string name="market_all_systems">Všetky systémy</string>
+    <plurals name="market_rom_count">
+        <item quantity="one">%1$d ROM</item>
+        <item quantity="few">%1$d ROM</item>
+        <item quantity="many">%1$d ROM</item>
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Obľúbenosť</string>
+    <string name="market_sort_newest">Najnovšie</string>
+    <string name="market_sort_name">Názov</string>
+    <string name="market_sort_size">Veľkosť</string>
+    <string name="market_refresh">Obnoviť</string>
+    <string name="market_download">Stiahnuť</string>
+    <string name="market_download_rom">Stiahnuť %1$s</string>
+    <string name="market_share_rom">Zdieľať odkaz na %1$s</string>
+    <string name="market_details">Zobraziť úvod a pokyny na inštaláciu</string>
+    <string name="market_details_title">Podrobnosti ROM</string>
+    <string name="market_version">Verzia %1$s</string>
+    <string name="market_device">Zariadenie: %1$s</string>
+    <string name="market_source">Zdroj: %1$s</string>
+    <string name="market_open_source">Otvoriť stránku zdroja</string>
+    <string name="market_install_notes">Pokyny na inštaláciu</string>
+    <string name="market_install_generic">Najprv stiahnite balík ROM a potom ho importujte ako firmvér na domovskej obrazovke.</string>
+    <string name="market_files">Súbory</string>
+    <string name="market_mirror">Zrkadlo na stiahnutie</string>
+    <string name="market_load_more">Načítať ďalšie</string>
+    <string name="market_load_failed">Niektoré zdroje sa nepodarilo načítať: %1$s</string>
+    <string name="market_retry">Skúsiť znova</string>
+    <string name="market_no_roms">Momentálne nie sú k dispozícii žiadne ROM.</string>
+    <string name="market_proxy">Zrýchlenie SourceForge</string>
+    <string name="market_proxy_direct">Priamo</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Oficiálny</string>
+    <string name="market_status_community">Komunita</string>
+    <string name="market_status_discontinued">Ukončené</string>
+    <string name="market_downloads">%1$s stiahnutí</string>
+</resources>

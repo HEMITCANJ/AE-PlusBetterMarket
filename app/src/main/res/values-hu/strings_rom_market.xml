@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM piactér</string>
+    <string name="market_subtitle">Fedezze fel a következő rendszerét</string>
+    <string name="market_open">ROM piactér megnyitása</string>
+    <string name="market_search_hint">Rendszernév keresése</string>
+    <string name="market_all">Összes</string>
+    <string name="market_all_systems">Minden rendszer</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Népszerűség</string>
+    <string name="market_sort_newest">Legújabb</string>
+    <string name="market_sort_name">Név</string>
+    <string name="market_sort_size">Méret</string>
+    <string name="market_refresh">Frissítés</string>
+    <string name="market_download">Letöltés</string>
+    <string name="market_download_rom">%1$s letöltése</string>
+    <string name="market_share_rom">%1$s letöltési hivatkozásának megosztása</string>
+    <string name="market_details">Bemutató és telepítési útmutató megtekintése</string>
+    <string name="market_details_title">ROM részletei</string>
+    <string name="market_version">Verzió: %1$s</string>
+    <string name="market_device">Eszköz: %1$s</string>
+    <string name="market_source">Forrás: %1$s</string>
+    <string name="market_open_source">Forráslap megnyitása</string>
+    <string name="market_install_notes">Telepítési útmutató</string>
+    <string name="market_install_generic">Először töltse le a ROM-csomagot, majd importálja firmware-ként a kezdőképernyőn.</string>
+    <string name="market_files">Fájlok</string>
+    <string name="market_mirror">Letöltési tükör</string>
+    <string name="market_load_more">Továbbiak betöltése</string>
+    <string name="market_load_failed">Néhány forrást nem sikerült betölteni: %1$s</string>
+    <string name="market_retry">Újra</string>
+    <string name="market_no_roms">Jelenleg nincs elérhető ROM.</string>
+    <string name="market_proxy">SourceForge gyorsítás</string>
+    <string name="market_proxy_direct">Közvetlen</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Hivatalos</string>
+    <string name="market_status_community">Közösség</string>
+    <string name="market_status_discontinued">Megszüntetve</string>
+    <string name="market_downloads">%1$s letöltés</string>
+</resources>

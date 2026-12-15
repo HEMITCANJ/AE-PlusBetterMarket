@@ -229,27 +229,6 @@
     <string name="camera_permission_denied">कैमरा अनुमति अस्वीकार कर दी गई। ROM होस्ट कैमरा की पहुँच के बिना बूट होगा; दोबारा कोशिश करने के लिए Android ऐप सेटिंग में अनुमति दें और VM को पूरी तरह रीस्टार्ट करें।</string>
     <string name="vs_skip_setup">सेटअप विज़ार्ड छोड़ें</string>
     <string name="vs_skip_setup_sub">अगले पूर्ण बूट पर सेटअप को पूरा चिह्नित करता है और पहचाने गए सेटअप ऐप्स को अक्षम करता है। इसे बंद करने से पूरा हो चुका सेटअप रीसेट नहीं होता। OEM सपोर्ट अलग-अलग हो सकता है।</string>
-    <string name="catalog_title">ROM कैटलॉग</string>
-    <string name="catalog_open">ROM कैटलॉग खोलें</string>
-    <string name="catalog_roms">ROM</string>
-    <string name="catalog_source">कैटलॉग स्रोत</string>
-    <string name="catalog_url">rom.list URL</string>
-    <string name="catalog_url_hint">HTTP या HTTPS URL। HTTPS की सलाह दी जाती है।</string>
-    <string name="catalog_reset_source">डिफ़ॉल्ट URL बहाल करें</string>
-    <string name="catalog_refresh">रीफ़्रेश करें</string>
-    <string name="catalog_retry">फिर कोशिश करें</string>
-    <string name="catalog_section_source">सेक्शन का स्रोत खोलें</string>
-    <string name="catalog_download_rom">%1$s डाउनलोड करें</string>
-    <string name="catalog_back_sections">सेक्शन पर वापस जाएँ</string>
-    <string name="catalog_reported">ऐप ROM की संगतता स्थितियों को सत्यापित नहीं करता।</string>
-    <string name="catalog_no_roms">फ़िलहाल कोई ROM नहीं है।</string>
-    <string name="catalog_no_url">ROM डाउनलोड URL अभी उपलब्ध नहीं है।</string>
-    <string name="catalog_status_unknown">अज्ञात</string>
-    <string name="catalog_status_no_boot">बूट नहीं होता</string>
-    <string name="catalog_status_issues">बूट होता है पर समस्याएँ हैं</string>
-    <string name="catalog_status_works">काम करता है</string>
-    <string name="catalog_load_failed">कैटलॉग लोड नहीं हो सका: %1$s</string>
-    <string name="catalog_warnings">इन पंक्तियों में कैटलॉग डेटा अमान्य या अधूरा है: %1$s</string>
     <string name="browser_unavailable">यह लिंक खोलने के लिए कोई ब्राउज़र उपलब्ध नहीं है।</string>
     <string name="m_minimize">छोटा करें</string>
     <string name="open_vm">खोलें</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">HTTP डीबगर</string>
     <string name="vs_skip_perm_wait">अनुमति कंट्रोलर का इंतज़ार छोड़ें (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">ARM फ़ोन पर x86 फ़र्मवेयर के लिए, जहाँ अनुमति कंट्रोलर ऐप 60 सेकंड में जवाब देने के लिए बहुत धीमा है और system_server बंद हो जाता है (\"Error granting/upgrading runtime permissions\")। फ़र्मवेयर की services.jar को पैच करता है ताकि बूट डिफ़ॉल्ट रनटाइम अनुमतियों का इंतज़ार न करे; इस स्थिति में पहले से इंस्टॉल ऐप को बूट पर वे अनुमतियाँ नहीं मिलतीं। dex2oat को पैच की गई jar दोबारा कंपाइल करने से रोका जाता है। बंद करने पर मूल jar वापस आ जाती है। अगले पूरे बूट पर लागू होता है।</string>
-    <string name="catalog_download_checking">लिंक जाँची जा रही है…</string>
-    <string name="catalog_download_title">ROM डाउनलोड हो रहा है</string>
-    <string name="catalog_download_failed">डाउनलोड विफल: %1$s</string>
+    <string name="market_download_checking">लिंक जाँची जा रही है…</string>
+    <string name="market_download_title">ROM डाउनलोड हो रहा है</string>
+    <string name="market_download_failed">डाउनलोड विफल: %1$s</string>
     <string name="al_title">Activity लॉन्चर</string>
     <string name="m_activities">Activity लॉन्चर</string>
     <string name="al_search_packages">पैकेज खोजें</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">कोई Activity नहीं मिली</string>
     <string name="al_not_exported">निर्यातित नहीं</string>
     <string name="al_starting">%1$s शुरू हो रहा है…</string>
-    <string name="catalog_share_rom">%1$s का डाउनलोड लिंक साझा करें</string>
     <string name="m_battery_old_note">यह Android संस्करण बैटरी को केवल शुरू होते समय पढ़ता है। आपके द्वारा सेट किया गया स्तर और चार्जिंग स्थिति सहेज लिया जाता है और VM के अगली बार शुरू होने पर उपयोग होता है।</string>
     <string name="vs_no_dex2oat">dex2oat अक्षम करें (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">ऐप्स और सिस्टम कोड गेस्ट में कभी संकलित नहीं होते: dex2oat का हर रन तुरंत विफल हो जाता है। चेतावनी: इससे क्रैश, गड़बड़ियाँ और अन्य अनपेक्षित व्यवहार हो सकता है (ऐप्स धीमे चलते हैं, कुछ फ़र्मवेयर संकलन के बिना बूट नहीं होते)। डिफ़ॉल्ट रूप से बंद। अगली पूर्ण शुरुआत पर लागू होता है।</string>
@@ -737,10 +715,6 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
 
 

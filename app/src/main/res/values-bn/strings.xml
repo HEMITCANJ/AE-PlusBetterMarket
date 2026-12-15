@@ -267,31 +267,6 @@
     <string name="camera_permission_denied">ক্যামেরার অনুমতি প্রত্যাখ্যাত হয়েছে। রম হোস্ট-ক্যামেরা অ্যাক্সেস ছাড়াই বুট হবে; অ্যান্ড্রয়েডের অ্যাপ সেটিংসে অনুমতি দিন এবং আবার চেষ্টা করতে VM সম্পূর্ণ রিস্টার্ট করুন।</string>
     <string name="vs_skip_setup">সেটআপ উইজার্ড এড়িয়ে যান</string>
     <string name="vs_skip_setup_sub">পরবর্তী সম্পূর্ণ বুটে সেটআপ সম্পন্ন হিসেবে চিহ্নিত করুন এবং শনাক্ত হওয়া সেটআপ অ্যাপ নিষ্ক্রিয় করুন। বন্ধ করলে সম্পন্ন সেটআপ রিসেট হয় না। প্রস্তুতকারকভেদে সমর্থন ভিন্ন হতে পারে।</string>
-    <string name="catalog_title">রম ক্যাটালগ</string>
-    <string name="catalog_open">রম ক্যাটালগ খুলুন</string>
-    <string name="catalog_roms">রম</string>
-    <string name="catalog_source">ক্যাটালগের উৎস</string>
-    <string name="catalog_url">rom.list URL</string>
-    <string name="catalog_url_hint">HTTP বা HTTPS URL। HTTPS সুপারিশ করা হয়।</string>
-    <string name="catalog_reset_source">ডিফল্ট URL পুনরুদ্ধার করুন</string>
-    <string name="catalog_refresh">রিফ্রেশ</string>
-    <string name="catalog_retry">আবার চেষ্টা করুন</string>
-    <string name="catalog_section_source">বিভাগের উৎস খুলুন</string>
-    <string name="catalog_download_rom">%1$s ডাউনলোড করুন</string>
-    <string name="catalog_back_sections">বিভাগে ফিরে যান</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$dটি ROM</item>
-        <item quantity="other">%1$dটি ROM</item>
-    </plurals>
-    <string name="catalog_reported">রমের সামঞ্জস্যের অবস্থা অ্যাপ যাচাই করে না।</string>
-    <string name="catalog_no_roms">এই মুহূর্তে কোনো রম নেই।</string>
-    <string name="catalog_no_url">রম ডাউনলোড URL এখন পাওয়া যাচ্ছে না।</string>
-    <string name="catalog_status_unknown">অজানা</string>
-    <string name="catalog_status_no_boot">বুট হয় না</string>
-    <string name="catalog_status_issues">বুট হয়, কিন্তু সমস্যা আছে</string>
-    <string name="catalog_status_works">কাজ করে</string>
-    <string name="catalog_load_failed">ক্যাটালগ লোড করা যায়নি: %1$s</string>
-    <string name="catalog_warnings">এই লাইনগুলোতে ক্যাটালগের ডেটা অবৈধ বা অসম্পূর্ণ: %1$s</string>
     <string name="browser_unavailable">এই লিংক খোলার জন্য কোনো ব্রাউজার নেই।</string>
     <string name="m_minimize">ছোট করুন</string>
     <string name="open_vm">খুলুন</string>
@@ -532,10 +507,9 @@
     <string name="al_no_activities">কোনো Activity পাওয়া যায়নি</string>
     <string name="al_not_exported">এক্সপোর্ট করা নয়</string>
     <string name="al_starting">%1$s চালু হচ্ছে…</string>
-    <string name="catalog_share_rom">%1$s-এর ডাউনলোড লিঙ্ক শেয়ার করুন</string>
-    <string name="catalog_download_checking">লিঙ্ক পরীক্ষা করা হচ্ছে…</string>
-    <string name="catalog_download_title">ROM ডাউনলোড হচ্ছে</string>
-    <string name="catalog_download_failed">ডাউনলোড ব্যর্থ: %1$s</string>
+    <string name="market_download_checking">লিঙ্ক পরীক্ষা করা হচ্ছে…</string>
+    <string name="market_download_title">ROM ডাউনলোড হচ্ছে</string>
+    <string name="market_download_failed">ডাউনলোড ব্যর্থ: %1$s</string>
     <string name="m_battery_old_note">এই Android সংস্করণ ব্যাটারি শুধু চালু হওয়ার সময়ে পড়ে। আপনার সেট করা লেভেল ও চার্জিং অবস্থা সংরক্ষিত হয়ে VM পরের বার চালু হলে ব্যবহৃত হয়।</string>
     <string name="m_netdebug">HTTP ডিবাগার</string>
     <string name="vs_netdebug">HTTP ডিবাগার</string>
@@ -796,15 +770,10 @@
 
     <string name="m_install_abi_hint">অ্যাপের নেটিভ লাইব্রেরি (%1$s) এই সিস্টেমের সঙ্গে মেলে না, তাই নাও চলতে পারে।</string>
 
-    <string name="catalog_search">ROM খুঁজুন</string>
 
-    <string name="catalog_search_hint">নাম, সংস্করণ, লেখক, বিবরণ</string>
 
-    <string name="catalog_search_close">অনুসন্ধান বন্ধ করুন</string>
 
-    <string name="catalog_search_clear">অনুসন্ধান মোছা</string>
 
-    <string name="catalog_search_empty">আপনার অনুসন্ধানের সঙ্গে কোনো ROM মেলে না।</string>
 
     <string name="vmf_add_from_device">ডিভাইস থেকে ফাইল যোগ করুন</string>
 
@@ -828,10 +797,6 @@
 
     <string name="vi_xperia_play_sub">গেস্টে Xperia Play-এর স্লাইডার সুইচ নিবন্ধন করে এবং নেভিগেশন বারে একটি বোতাম যোগ করে যা নামপ্যাড বের করে ও ভিতরে নেয়। বের করা অবস্থায় ভাসমান গেমপ্যাড তার কী-গুলো গেস্টে পাঠায় এবং ফার্মওয়্যার স্লাইডার খোলা দেখে (লকস্ক্রিন বাইপাস হয়)। অ্যানালগ টাচপ্যাড অনুকরণ করা হয় না। শুধু R800-এর জন্য; সম্পূর্ণ VM রিস্টার্ট দরকার।</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%dটি ফলাফল</item>
-        <item quantity="other">%dটি ফলাফল</item>
-    </plurals>
 
     <string name="sk_help_4">⋮ মেনু থেকে "হার্ডওয়্যার কী যোগ করুন" বাছুন: Back, Home, কিবোর্ড, নামপ্যাড, গেমপ্যাড বা S-Pen সুইচ। স্ক্রিনের নিচে হলুদ বাক্স আসে: ছবিতে বোতামটির উপর টেনে আনুন ও আকার বদলান। VM-এ ওই জায়গায় স্পর্শ করলে কী চাপা হয়, আর এর ভাসমান উইন্ডো দেখায় না। বাক্সে চাপ দিয়ে বাছুন, তারপর "নির্বাচিত কী সরান" দিয়ে মুছুন।</string>
 

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM бозор</string>
+    <string name="market_subtitle">Системаи навбатии худро кашф кунед</string>
+    <string name="market_open">Кушодани бозори ROM</string>
+    <string name="market_search_hint">Ҷустуҷӯи номи система</string>
+    <string name="market_all">Ҳама</string>
+    <string name="market_all_systems">Ҳамаи системаҳо</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Машҳурӣ</string>
+    <string name="market_sort_newest">Навтарин</string>
+    <string name="market_sort_name">Ном</string>
+    <string name="market_sort_size">Андоза</string>
+    <string name="market_refresh">Навсозӣ</string>
+    <string name="market_download">Боргирӣ</string>
+    <string name="market_download_rom">Боргирии %1$s</string>
+    <string name="market_share_rom">Мубодилаи пайванди боргирии %1$s</string>
+    <string name="market_details">Дидани муқаддима ва қайдҳои насб</string>
+    <string name="market_details_title">Тафсилоти ROM</string>
+    <string name="market_version">Версияи %1$s</string>
+    <string name="market_device">Дастгоҳ: %1$s</string>
+    <string name="market_source">Манбаъ: %1$s</string>
+    <string name="market_open_source">Кушодани саҳифаи манбаъ</string>
+    <string name="market_install_notes">Қайдҳои насб</string>
+    <string name="market_install_generic">Аввал бастаи ROM-ро боргирӣ кунед, сипас онро ҳамчун нармафзори доимӣ дар экрани асосӣ ворид кунед.</string>
+    <string name="market_files">Файлҳо</string>
+    <string name="market_mirror">Оинаи боргирӣ</string>
+    <string name="market_load_more">Боркунии бештар</string>
+    <string name="market_load_failed">Боркунии баъзе манбаъҳо ноком шуд: %1$s</string>
+    <string name="market_retry">Такрори кӯшиш</string>
+    <string name="market_no_roms">Ҳоло ROM дастрас нест.</string>
+    <string name="market_proxy">Тезонии SourceForge</string>
+    <string name="market_proxy_direct">Мустақим</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Расмӣ</string>
+    <string name="market_status_community">Ҷомеа</string>
+    <string name="market_status_discontinued">Қатъ шудааст</string>
+    <string name="market_downloads">%1$s боргирӣ</string>
+</resources>

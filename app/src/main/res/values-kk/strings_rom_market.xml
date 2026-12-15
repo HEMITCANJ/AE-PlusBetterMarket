@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM нарығы</string>
+    <string name="market_subtitle">Келесі жүйеңізді табыңыз</string>
+    <string name="market_open">ROM нарығын ашу</string>
+    <string name="market_search_hint">Жүйе атын іздеу</string>
+    <string name="market_all">Барлығы</string>
+    <string name="market_all_systems">Барлық жүйелер</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Танымалдық</string>
+    <string name="market_sort_newest">Ең жаңа</string>
+    <string name="market_sort_name">Аты</string>
+    <string name="market_sort_size">Өлшемі</string>
+    <string name="market_refresh">Жаңарту</string>
+    <string name="market_download">Жүктеу</string>
+    <string name="market_download_rom">%1$s жүктеу</string>
+    <string name="market_share_rom">%1$s жүктеу сілтемесін бөлісу</string>
+    <string name="market_details">Таныстыру мен орнату нұсқауларын қарау</string>
+    <string name="market_details_title">ROM мәліметтері</string>
+    <string name="market_version">Нұсқа %1$s</string>
+    <string name="market_device">Құрылғы: %1$s</string>
+    <string name="market_source">Дереккөз: %1$s</string>
+    <string name="market_open_source">Дереккөз бетін ашу</string>
+    <string name="market_install_notes">Орнату нұсқаулары</string>
+    <string name="market_install_generic">Алдымен ROM бумасын жүктеп алыңыз, содан кейін оны басты экранда микробағдарлама ретінде импорттаңыз.</string>
+    <string name="market_files">Файлдар</string>
+    <string name="market_mirror">Жүктеу айнасы</string>
+    <string name="market_load_more">Көбірек жүктеу</string>
+    <string name="market_load_failed">Кейбір дереккөздерді жүктеу мүмкін болмады: %1$s</string>
+    <string name="market_retry">Қайта көру</string>
+    <string name="market_no_roms">Қазір қолжетімді ROM жоқ.</string>
+    <string name="market_proxy">SourceForge жеделдету</string>
+    <string name="market_proxy_direct">Тікелей</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Ресми</string>
+    <string name="market_status_community">Қауымдастық</string>
+    <string name="market_status_discontinued">Тоқтатылған</string>
+    <string name="market_downloads">%1$s жүктеу</string>
+</resources>

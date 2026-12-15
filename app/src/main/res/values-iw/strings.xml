@@ -267,32 +267,6 @@
     <string name="camera_permission_denied">הרשאת המצלמה נדחתה. ה-ROM יאותחל בלי גישה למצלמת המארח; הענק הרשאה בהגדרות האפליקציה ב-Android והפעל מחדש את המכונה הווירטואלית במלואה כדי לנסות שוב.</string>
     <string name="vs_skip_setup">דלג על אשף ההגדרה</string>
     <string name="vs_skip_setup_sub">סמן את ההגדרה כהושלמה והשבת אפליקציות הגדרה מוכרות באתחול המלא הבא. כיבוי לא מבטל הגדרה שהושלמה. התמיכה ב-OEM עשויה להשתנות.</string>
-    <string name="catalog_title">קטלוג ROMs</string>
-    <string name="catalog_open">פתח את קטלוג ה-ROMs</string>
-    <string name="catalog_roms">ROMs</string>
-    <string name="catalog_source">מקור הקטלוג</string>
-    <string name="catalog_url">כתובת rom.list</string>
-    <string name="catalog_url_hint">כתובת HTTP או HTTPS. מומלץ HTTPS.</string>
-    <string name="catalog_reset_source">שחזר את כתובת ברירת המחדל</string>
-    <string name="catalog_refresh">רענן</string>
-    <string name="catalog_retry">נסה שוב</string>
-    <string name="catalog_section_source">פתח את מקור המדור</string>
-    <string name="catalog_download_rom">הורד %1$s</string>
-    <string name="catalog_back_sections">חזרה למדורים</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">ROM אחד</item>
-        <item quantity="two">שני ROM-ים</item>
-        <item quantity="other">%1$d ROM-ים</item>
-    </plurals>
-    <string name="catalog_reported">האפליקציה אינה מאמתת את סטטוסי התאימות של ה-ROMs.</string>
-    <string name="catalog_no_roms">אין ROMs כרגע.</string>
-    <string name="catalog_no_url">כתובת ההורדה של ה-ROM אינה זמינה כרגע.</string>
-    <string name="catalog_status_unknown">לא ידוע</string>
-    <string name="catalog_status_no_boot">לא עולה</string>
-    <string name="catalog_status_issues">עולה, אך עם תקלות</string>
-    <string name="catalog_status_works">עובד</string>
-    <string name="catalog_load_failed">לא ניתן היה לטעון את הקטלוג: %1$s</string>
-    <string name="catalog_warnings">נתוני קטלוג לא תקינים או חלקיים בשורות: %1$s</string>
     <string name="browser_unavailable">אין דפדפן זמין לפתיחת הקישור הזה.</string>
     <string name="m_minimize">מזער</string>
     <string name="open_vm">פתח</string>
@@ -531,9 +505,9 @@
     <string name="m_netdebug">מנפה באגים של HTTP</string>
     <string name="vs_skip_perm_wait">דילוג על ההמתנה לבקר ההרשאות (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">עבור קושחת x86 בטלפון ARM, כשאפליקציית בקר ההרשאות איטית מכדי להשיב תוך 60 שניות ו-system_server נסגר (\"Error granting/upgrading runtime permissions\"). מתקן את services.jar של הקושחה כך שהאתחול לא ימתין למתן הרשאות זמן הריצה כברירת מחדל; אפליקציות מותקנות מראש לא יקבלו אז את ההרשאות האלה באתחול. מונעים מ-dex2oat לקמפל מחדש את ה-jar המתוקן. כיבוי מחזיר את ה-jar המקורי. נכנס לתוקף באתחול המלא הבא.</string>
-    <string name="catalog_download_checking">בודק את הקישור…</string>
-    <string name="catalog_download_title">מוריד ROM</string>
-    <string name="catalog_download_failed">ההורדה נכשלה: %1$s</string>
+    <string name="market_download_checking">בודק את הקישור…</string>
+    <string name="market_download_title">מוריד ROM</string>
+    <string name="market_download_failed">ההורדה נכשלה: %1$s</string>
     <string name="al_title">משגר Activity</string>
     <string name="m_activities">משגר Activity</string>
     <string name="al_search_packages">חיפוש חבילות</string>
@@ -542,7 +516,6 @@
     <string name="al_no_activities">לא נמצאו Activity</string>
     <string name="al_not_exported">לא מיוצא</string>
     <string name="al_starting">מפעיל את %1$s…</string>
-    <string name="catalog_share_rom">שיתוף קישור ההורדה של %1$s</string>
     <string name="m_battery_old_note">גרסת Android זו קוראת את הסוללה רק בזמן ההפעלה. המפלס ומצב הטעינה שהגדרת נשמרים ומשמשים בהפעלה הבאה של המכונה הווירטואלית.</string>
     <string name="vs_no_dex2oat">כיבוי dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">אפליקציות וקוד מערכת לעולם לא מהודרים במערכת האורחת: כל הרצה של dex2oat נכשלת מיד. אזהרה: הדבר עלול לגרום קריסות, תקלות תצוגה והתנהגות בלתי צפויה אחרת (האפליקציות אטיות יותר, חלק מהקושחות לא נדלקות בלי הידור). כבוי כברירת מחדל. יופעל בהפעלה המלאה הבאה.</string>
@@ -798,15 +771,10 @@
 
     <string name="m_install_abi_hint">הספריות המקוריות של האפליקציה (%1$s) לא תואמות למערכת הזו, לכן ייתכן שהיא לא תפעל.</string>
 
-    <string name="catalog_search">חפש ROM-ים</string>
 
-    <string name="catalog_search_hint">שם, גרסה, יוצר, תיאור</string>
 
-    <string name="catalog_search_close">סגור חיפוש</string>
 
-    <string name="catalog_search_clear">נקה חיפוש</string>
 
-    <string name="catalog_search_empty">לא נמצא ROM שמתאים לחיפוש.</string>
 
     <string name="vmf_add_from_device">הוסף קובץ מהמכשיר</string>
 
@@ -830,10 +798,6 @@
 
     <string name="vi_xperia_play_sub">רושם את מתג המחוון של Xperia Play באורח ומוסיף כפתור בסרגל הניווט שמוציא ומכניס את לוח המספרים. כשהמחוון בחוץ, שלט משחק צף שולח את מקשיו לאורח, והקושחה רואה את המחוון פתוח (נעקף מסך הנעילה). משטחי המגע האנלוגיים אינם מדומים. רק ל-R800; דורש אתחול מלא של ה-VM.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d תוצאה</item>
-        <item quantity="other">%d תוצאות</item>
-    </plurals>
 
     <string name="sk_help_4">בתפריט ⋮ בחר "הוסף מקש חומרה": Back, Home, מקלדת, לוח מספרים, שלט משחק או מתג S-Pen. מתחת למסך מופיע מלבן צהוב: גרור אותו אל הכפתור בתמונה ושנה גודל. נגיעה בנקודה הזו ב-VM לוחצת על המקש, והחלון הצף שלו לא מוצג. הקש על מלבן כדי לבחור, ואז "הסר את המקש הנבחר".</string>
 

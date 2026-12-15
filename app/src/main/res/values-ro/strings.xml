@@ -268,32 +268,6 @@
     <string name="camera_permission_denied">Permisiunea pentru cameră a fost refuzată. ROM-ul va porni fără acces la camera gazdei; acordă permisiunea în setările aplicației Android și repornește complet VM-ul pentru a reîncerca.</string>
     <string name="vs_skip_setup">Omite asistentul de configurare</string>
     <string name="vs_skip_setup_sub">Marchează configurarea ca finalizată și dezactivează aplicațiile de configurare recunoscute la următoarea pornire completă. Dezactivarea nu anulează configurarea deja terminată. Suportul OEM poate varia.</string>
-    <string name="catalog_title">Catalog de ROM-uri</string>
-    <string name="catalog_open">Deschide catalogul de ROM-uri</string>
-    <string name="catalog_roms">ROM-uri</string>
-    <string name="catalog_source">Sursa catalogului</string>
-    <string name="catalog_url">URL rom.list</string>
-    <string name="catalog_url_hint">URL HTTP sau HTTPS. Se recomandă HTTPS.</string>
-    <string name="catalog_reset_source">Restabilește URL-ul implicit</string>
-    <string name="catalog_refresh">Reîmprospătează</string>
-    <string name="catalog_retry">Reîncearcă</string>
-    <string name="catalog_section_source">Deschide sursa secțiunii</string>
-    <string name="catalog_download_rom">Descarcă %1$s</string>
-    <string name="catalog_back_sections">Înapoi la secțiuni</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="few">%1$d ROM-uri</item>
-        <item quantity="other">%1$d de ROM-uri</item>
-    </plurals>
-    <string name="catalog_reported">Stările de compatibilitate ale ROM-urilor nu sunt verificate de aplicație.</string>
-    <string name="catalog_no_roms">Momentan nu există ROM-uri.</string>
-    <string name="catalog_no_url">URL-ul de descărcare a ROM-ului nu este disponibil acum.</string>
-    <string name="catalog_status_unknown">Necunoscut</string>
-    <string name="catalog_status_no_boot">Nu pornește</string>
-    <string name="catalog_status_issues">Pornește, dar cu probleme</string>
-    <string name="catalog_status_works">Funcționează</string>
-    <string name="catalog_load_failed">Catalogul nu a putut fi încărcat: %1$s</string>
-    <string name="catalog_warnings">Date de catalog nevalide sau incomplete pe liniile: %1$s</string>
     <string name="browser_unavailable">Niciun browser disponibil pentru a deschide acest link.</string>
     <string name="m_minimize">Minimizează</string>
     <string name="open_vm">Deschide</string>
@@ -532,9 +506,9 @@
     <string name="m_netdebug">Depanator HTTP</string>
     <string name="vs_skip_perm_wait">Omite așteptarea controlerului de permisiuni (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">Pentru firmware x86 pe un telefon ARM, unde aplicația controlerului de permisiuni este prea lentă ca să răspundă în 60 s și system_server este oprit („Error granting/upgrading runtime permissions”). Modifică services.jar al firmware-ului astfel încât pornirea să nu aștepte permisiunile implicite de execuție; aplicațiile preinstalate nu primesc apoi aceste permisiuni la pornire. dex2oat este împiedicat să recompileze jar-ul modificat. Dezactivarea restaurează jar-ul original. Se aplică la următoarea pornire completă.</string>
-    <string name="catalog_download_checking">Se verifică linkul…</string>
-    <string name="catalog_download_title">Se descarcă ROM-ul</string>
-    <string name="catalog_download_failed">Descărcare eșuată: %1$s</string>
+    <string name="market_download_checking">Se verifică linkul…</string>
+    <string name="market_download_title">Se descarcă ROM-ul</string>
+    <string name="market_download_failed">Descărcare eșuată: %1$s</string>
     <string name="al_title">Lansator de Activity</string>
     <string name="m_activities">Lansator de Activity</string>
     <string name="al_search_packages">Caută pachete</string>
@@ -543,7 +517,6 @@
     <string name="al_no_activities">Nu s-au găsit Activity</string>
     <string name="al_not_exported">neexportată</string>
     <string name="al_starting">Se pornește %1$s…</string>
-    <string name="catalog_share_rom">Distribuie linkul de descărcare pentru %1$s</string>
     <string name="m_battery_old_note">Această versiune de Android citește bateria doar în timpul pornirii. Nivelul și starea de încărcare pe care le setați sunt salvate și utilizate la următoarea pornire a VM.</string>
     <string name="vs_no_dex2oat">Dezactivează dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Aplicațiile și codul de sistem nu sunt niciodată compilate în sistemul invitat: fiecare rulare dex2oat eșuează imediat. Avertisment: poate cauza blocări, erori de afișare și alt comportament nedorit (aplicațiile merg mai lent, unele firmware nu pornesc fără compilare). Dezactivat implicit. Se aplică la următoarea pornire completă.</string>
@@ -799,15 +772,10 @@
 
     <string name="m_install_abi_hint">Bibliotecile native ale aplicației (%1$s) nu corespund acestui sistem, deci s-ar putea să nu ruleze.</string>
 
-    <string name="catalog_search">Caută ROM-uri</string>
 
-    <string name="catalog_search_hint">Nume, versiune, autor, descriere</string>
 
-    <string name="catalog_search_close">Închide căutarea</string>
 
-    <string name="catalog_search_clear">Șterge căutarea</string>
 
-    <string name="catalog_search_empty">Niciun ROM nu corespunde căutării.</string>
 
     <string name="vmf_add_from_device">Adaugă fișier de pe dispozitiv</string>
 
@@ -831,10 +799,6 @@
 
     <string name="vi_xperia_play_sub">Înregistrează întrerupătorul glisorului Xperia Play în guest și adaugă un buton în bara de navigare care scoate și bagă tastatura numerică. Cât timp e scos, un gamepad flotant își trimite tastele către guest și firmware-ul vede glisorul deschis (blocarea este ocolită). Touchpad-urile analogice nu sunt emulate. Doar pentru R800; necesită repornirea completă a VM-ului.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d rezultat</item>
-        <item quantity="other">%d rezultate</item>
-    </plurals>
 
     <string name="sk_help_4">Din meniul ⋮ alege "Adaugă o tastă hardware": Back, Home, tastatură, tastatură numerică, gamepad sau comutator S-Pen. Sub ecran apare o casetă galbenă: trage-o peste butonul din imagine și ajustează dimensiunea. Atingerea acelui punct în VM apasă tasta, iar fereastra sa flotantă nu apare. Atinge o casetă pentru a o selecta, apoi "Elimină tasta selectată".</string>
 

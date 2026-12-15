@@ -229,27 +229,6 @@
     <string name="camera_permission_denied">Odmówiono uprawnienia do aparatu. ROM uruchomi się bez dostępu do kamery hosta; przyznaj uprawnienie w ustawieniach aplikacji Androida i całkowicie uruchom ponownie maszynę wirtualną, aby spróbować jeszcze raz.</string>
     <string name="vs_skip_setup">Pomiń kreator konfiguracji</string>
     <string name="vs_skip_setup_sub">Oznacza konfigurację jako ukończoną i wyłącza rozpoznane aplikacje konfiguracji przy następnym pełnym uruchomieniu. Wyłączenie nie cofa ukończonej konfiguracji. Obsługa może się różnić w zależności od producenta.</string>
-    <string name="catalog_title">Katalog ROM-ów</string>
-    <string name="catalog_open">Otwórz katalog ROM-ów</string>
-    <string name="catalog_roms">ROM-y</string>
-    <string name="catalog_source">Źródło katalogu</string>
-    <string name="catalog_url">URL rom.list</string>
-    <string name="catalog_url_hint">Adres URL HTTP lub HTTPS. Zalecany jest HTTPS.</string>
-    <string name="catalog_reset_source">Przywróć domyślny URL</string>
-    <string name="catalog_refresh">Odśwież</string>
-    <string name="catalog_retry">Spróbuj ponownie</string>
-    <string name="catalog_section_source">Otwórz źródło sekcji</string>
-    <string name="catalog_download_rom">Pobierz %1$s</string>
-    <string name="catalog_back_sections">Wróć do sekcji</string>
-    <string name="catalog_reported">Aplikacja nie weryfikuje statusów zgodności ROM-ów.</string>
-    <string name="catalog_no_roms">Na razie brak ROM-ów.</string>
-    <string name="catalog_no_url">Adres URL do pobrania ROM-u jest teraz niedostępny.</string>
-    <string name="catalog_status_unknown">Nieznany</string>
-    <string name="catalog_status_no_boot">Nie uruchamia się</string>
-    <string name="catalog_status_issues">Uruchamia się, ale z problemami</string>
-    <string name="catalog_status_works">Działa</string>
-    <string name="catalog_load_failed">Nie udało się wczytać katalogu: %1$s</string>
-    <string name="catalog_warnings">Nieprawidłowe lub niekompletne dane katalogu w wierszach: %1$s</string>
     <string name="browser_unavailable">Brak przeglądarki, która mogłaby otworzyć ten link.</string>
     <string name="m_minimize">Minimalizuj</string>
     <string name="open_vm">Otwórz</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">Debugger HTTP</string>
     <string name="vs_skip_perm_wait">Pomiń oczekiwanie na kontroler uprawnień (Android 10–13)</string>
     <string name="vs_skip_perm_wait_sub">Dla firmware x86 na telefonie z ARM, gdzie aplikacja kontrolera uprawnień jest zbyt wolna, by odpowiedzieć w 60 s, i system_server zostaje zabity („Error granting/upgrading runtime permissions”). Modyfikuje plik services.jar firmware, aby rozruch nie czekał na domyślne uprawnienia czasu wykonania; preinstalowane aplikacje nie dostają wtedy tych uprawnień przy rozruchu. dex2oat nie może ponownie skompilować zmodyfikowanego pliku jar. Wyłączenie przywraca oryginalny plik jar. Zadziała przy następnym pełnym rozruchu.</string>
-    <string name="catalog_download_checking">Sprawdzanie linku…</string>
-    <string name="catalog_download_title">Pobieranie ROM-u</string>
-    <string name="catalog_download_failed">Pobieranie nie powiodło się: %1$s</string>
+    <string name="market_download_checking">Sprawdzanie linku…</string>
+    <string name="market_download_title">Pobieranie ROM-u</string>
+    <string name="market_download_failed">Pobieranie nie powiodło się: %1$s</string>
     <string name="al_title">Uruchamiacz Activity</string>
     <string name="m_activities">Uruchamiacz Activity</string>
     <string name="al_search_packages">Szukaj pakietów</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">Nie znaleziono Activity</string>
     <string name="al_not_exported">nieeksportowane</string>
     <string name="al_starting">Uruchamianie %1$s…</string>
-    <string name="catalog_share_rom">Udostępnij link pobierania %1$s</string>
     <string name="m_battery_old_note">Ta wersja Androida odczytuje baterię tylko podczas uruchamiania. Ustawiony poziom i stan ładowania są zapisywane i używane przy następnym uruchomieniu VM.</string>
     <string name="vs_no_dex2oat">Wyłącz dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Aplikacje i kod systemowy nigdy nie są kompilowane w systemie gościa: każde uruchomienie dex2oat od razu kończy się błędem. Ostrzeżenie: może to powodować awarie, błędy i inne niezamierzone zachowanie (aplikacje działają wolniej, niektóre firmware nie uruchamiają się bez kompilacji). Domyślnie wyłączone. Zastosuje się przy następnym pełnym uruchomieniu.</string>
@@ -788,15 +766,10 @@
 
     <string name="m_install_abi_hint">Biblioteki natywne aplikacji (%1$s) nie pasują do tego systemu, więc może nie działać.</string>
 
-    <string name="catalog_search">Szukaj ROM-ów</string>
 
-    <string name="catalog_search_hint">Nazwa, wersja, autor, opis</string>
 
-    <string name="catalog_search_close">Zamknij wyszukiwanie</string>
 
-    <string name="catalog_search_clear">Wyczyść wyszukiwanie</string>
 
-    <string name="catalog_search_empty">Żaden ROM nie pasuje do wyszukiwania.</string>
 
     <string name="vmf_add_from_device">Dodaj plik z urządzenia</string>
 
@@ -825,15 +798,7 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d wynik</item>
-        <item quantity="other">%d wyników</item>
-    </plurals>
 
     <string name="sk_help_4">W menu ⋮ wybierz „Dodaj klawisz sprzętowy”: Back, Home, klawiaturę, klawiaturę numeryczną, pad lub przełącznik S-Pen. Pod ekranem pojawia się żółta ramka: przeciągnij ją na przycisk na obrazie i zmień rozmiar. Dotknięcie tego miejsca w VM wciska klawisz, a jego pływające okno nie pojawia się. Dotknij ramki, aby ją wybrać, potem „Usuń wybrany klawisz”.</string>
 

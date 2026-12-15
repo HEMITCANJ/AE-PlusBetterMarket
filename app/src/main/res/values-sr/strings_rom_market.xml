@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM тржиште</string>
+    <string name="market_subtitle">Откријте свој следећи систем</string>
+    <string name="market_open">Отвори ROM тржиште</string>
+    <string name="market_search_hint">Претражи назив система</string>
+    <string name="market_all">Све</string>
+    <string name="market_all_systems">Сви системи</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Популарност</string>
+    <string name="market_sort_newest">Најновије</string>
+    <string name="market_sort_name">Назив</string>
+    <string name="market_sort_size">Величина</string>
+    <string name="market_refresh">Освежи</string>
+    <string name="market_download">Преузми</string>
+    <string name="market_download_rom">Преузми %1$s</string>
+    <string name="market_share_rom">Подели везу за %1$s</string>
+    <string name="market_details">Погледај увод и упутства за инсталацију</string>
+    <string name="market_details_title">Детаљи ROM</string>
+    <string name="market_version">Верзија %1$s</string>
+    <string name="market_device">Уређај: %1$s</string>
+    <string name="market_source">Извор: %1$s</string>
+    <string name="market_open_source">Отвори страницу извора</string>
+    <string name="market_install_notes">Упутства за инсталацију</string>
+    <string name="market_install_generic">Прво преузмите ROM пакет, затим га увезите као фирмвер на почетном екрану.</string>
+    <string name="market_files">Датотеке</string>
+    <string name="market_mirror">Огледало за преузимање</string>
+    <string name="market_load_more">Учитај још</string>
+    <string name="market_load_failed">Неки извори нису учитани: %1$s</string>
+    <string name="market_retry">Покушај поново</string>
+    <string name="market_no_roms">Тренутно нема доступних ROM.</string>
+    <string name="market_proxy">Убрзање SourceForge</string>
+    <string name="market_proxy_direct">Директно</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Званично</string>
+    <string name="market_status_community">Заједница</string>
+    <string name="market_status_discontinued">Прекинуто</string>
+    <string name="market_downloads">%1$s преузимања</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM-рынак</string>
+    <string name="market_subtitle">Знайдзіце сваю наступную сістэму</string>
+    <string name="market_open">Адкрыць ROM-рынак</string>
+    <string name="market_search_hint">Пошук па назве сістэмы</string>
+    <string name="market_all">Усе</string>
+    <string name="market_all_systems">Усе сістэмы</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Папулярнасць</string>
+    <string name="market_sort_newest">Навейшыя</string>
+    <string name="market_sort_name">Назва</string>
+    <string name="market_sort_size">Памер</string>
+    <string name="market_refresh">Абнавіць</string>
+    <string name="market_download">Спампаваць</string>
+    <string name="market_download_rom">Спампаваць %1$s</string>
+    <string name="market_share_rom">Падзяліцца спасылкай на %1$s</string>
+    <string name="market_details">Апісанне і ўстаноўка</string>
+    <string name="market_details_title">Звесткі аб ROM</string>
+    <string name="market_version">Версія %1$s</string>
+    <string name="market_device">Прылада: %1$s</string>
+    <string name="market_source">Крыніца: %1$s</string>
+    <string name="market_open_source">Адкрыць старонку крыніцы</string>
+    <string name="market_install_notes">Устаноўка</string>
+    <string name="market_install_generic">Спачатку спампуйце пакет ROM, затым імпартуйце яго як прашыўку на галоўным экране.</string>
+    <string name="market_files">Файлы</string>
+    <string name="market_mirror">Люстэрка загрузкі</string>
+    <string name="market_load_more">Паказаць яшчэ</string>
+    <string name="market_load_failed">Не атрымалася загрузіць некаторыя крыніцы: %1$s</string>
+    <string name="market_retry">Паспрабаваць зноў</string>
+    <string name="market_no_roms">Зараз няма даступных ROM.</string>
+    <string name="market_proxy">Паскарэнне SourceForge</string>
+    <string name="market_proxy_direct">Напрамую</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Афіцыйны</string>
+    <string name="market_status_community">Суполка</string>
+    <string name="market_status_discontinued">Спынена</string>
+    <string name="market_downloads">Загрузак: %1$s</string>
+</resources>

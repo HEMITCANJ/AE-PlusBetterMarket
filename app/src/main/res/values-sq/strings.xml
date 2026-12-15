@@ -267,31 +267,6 @@
     <string name="camera_permission_denied">Leja e kamerës u refuzua. ROM-i do të niset pa qasje te kamera e pritësit; jepni lejen te cilësimet e aplikacionit në Android dhe riniseni plotësisht VM-në për të provuar përsëri.</string>
     <string name="vs_skip_setup">Kapërce magjistarin e konfigurimit</string>
     <string name="vs_skip_setup_sub">Shëno konfigurimin si të përfunduar dhe çaktivizo aplikacionet e njohura të konfigurimit në nisjen e plotë të radhës. Çaktivizimi nuk e rikthen konfigurimin e përfunduar. Mbështetja për OEM-të mund të ndryshojë.</string>
-    <string name="catalog_title">Katalogu i ROM-eve</string>
-    <string name="catalog_open">Hap katalogun e ROM-eve</string>
-    <string name="catalog_roms">ROM-e</string>
-    <string name="catalog_source">Burimi i katalogut</string>
-    <string name="catalog_url">URL e rom.list</string>
-    <string name="catalog_url_hint">URL HTTP ose HTTPS. Rekomandohet HTTPS.</string>
-    <string name="catalog_reset_source">Rikthe URL-në e parazgjedhur</string>
-    <string name="catalog_refresh">Rifresko</string>
-    <string name="catalog_retry">Provo përsëri</string>
-    <string name="catalog_section_source">Hap burimin e seksionit</string>
-    <string name="catalog_download_rom">Shkarko %1$s</string>
-    <string name="catalog_back_sections">Kthehu te seksionet</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">Statuset e përputhshmërisë së ROM-eve nuk verifikohen nga aplikacioni.</string>
-    <string name="catalog_no_roms">Aktualisht nuk ka ROM-e.</string>
-    <string name="catalog_no_url">URL-ja e shkarkimit të ROM-it nuk është e disponueshme tani.</string>
-    <string name="catalog_status_unknown">I panjohur</string>
-    <string name="catalog_status_no_boot">Nuk niset</string>
-    <string name="catalog_status_issues">Niset, por me probleme</string>
-    <string name="catalog_status_works">Funksionon</string>
-    <string name="catalog_load_failed">Katalogu nuk u ngarkua dot: %1$s</string>
-    <string name="catalog_warnings">Të dhëna katalogu të pavlefshme ose jo të plota në rreshtat: %1$s</string>
     <string name="browser_unavailable">Nuk ka shfletues për ta hapur këtë lidhje.</string>
     <string name="m_minimize">Minimizo</string>
     <string name="open_vm">Hap</string>
@@ -529,9 +504,9 @@
     <string name="m_netdebug">Korrektuesi HTTP</string>
     <string name="vs_skip_perm_wait">Anashkalo pritjen e kontrolluesit të lejeve (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">Për firmuer x86 në telefon ARM, kur aplikacioni i kontrolluesit të lejeve është shumë i ngadaltë për të përgjigjur brenda 60 s dhe system_server mbyllet (“Error granting/upgrading runtime permissions”). Ndreq services.jar të firmuerit që nisja të mos presë dhënien e lejeve të paracaktuara gjatë ekzekutimit; aplikacionet e para-instaluara nuk i marrin pastaj ato leje gjatë nisjes. dex2oat pengohet të ricompilojë jar-in e ndryshuar. Çaktivizimi rikthen jar-in origjinal. Hyn në fuqi në nisjen e plotë të radhës.</string>
-    <string name="catalog_download_checking">Po kontrollohet lidhja…</string>
-    <string name="catalog_download_title">Po shkarkohet ROM-i</string>
-    <string name="catalog_download_failed">Shkarkimi dështoi: %1$s</string>
+    <string name="market_download_checking">Po kontrollohet lidhja…</string>
+    <string name="market_download_title">Po shkarkohet ROM-i</string>
+    <string name="market_download_failed">Shkarkimi dështoi: %1$s</string>
     <string name="al_title">Nisës i Activity-ve</string>
     <string name="m_activities">Nisës i Activity-ve</string>
     <string name="al_search_packages">Kërko paketa</string>
@@ -540,7 +515,6 @@
     <string name="al_no_activities">Nuk u gjet asnjë Activity</string>
     <string name="al_not_exported">jo e eksportuar</string>
     <string name="al_starting">Po nis %1$s…</string>
-    <string name="catalog_share_rom">Ndaj lidhjen e shkarkimit të %1$s</string>
     <string name="m_battery_old_note">Kjo version Android e lexon baterinë vetëm gjatë nisjes. Niveli dhe gjendja e ngarkimit që caktoni ruhen dhe përdoren në nisjen e radhës të VM.</string>
     <string name="vs_no_dex2oat">Çaktivizo dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Aplikacionet dhe kodi i sistemit nuk përkthehen kurrë në sistemin e ftuar: çdo xhim dex2oat dështon menjëherë. Kujdes: kjo mund të shkaktojë vithisje, probleme pamjeje dhe sjellje të papritura të tjera (aplikacionet ecin më ngadalë, disa firmware nisen pa përkthim). Çaktivizuar si parazgjedhje. Zbatohet në nisjen e plotë të radhës.</string>
@@ -796,15 +770,10 @@
 
     <string name="m_install_abi_hint">Bibliotekat native të aplikacionit (%1$s) nuk përputhen me këtë sistem, prandaj mund të mos ekzekutohet.</string>
 
-    <string name="catalog_search">Kërko ROM</string>
 
-    <string name="catalog_search_hint">Emri, versioni, autori, përshkrimi</string>
 
-    <string name="catalog_search_close">Mbyll kërkimin</string>
 
-    <string name="catalog_search_clear">Pastro kërkimin</string>
 
-    <string name="catalog_search_empty">Asnjë ROM nuk përputhet me kërkimin.</string>
 
     <string name="vmf_add_from_device">Shto skedar nga pajisja</string>
 
@@ -828,10 +797,6 @@
 
     <string name="vi_xperia_play_sub">Regjistron ndërprerësin e rrëshqitësit të Xperia Play në mysafir dhe shton një buton në shiritin e navigimit që nxjerr dhe fut tastierën numerike. Sa kohë është jashtë, një gamepad lundrues dërgon tastet e tij te mysafiri dhe firmware-i e sheh rrëshqitësin hapur (kyçja anashkalohet). Touchpad-ët analogë nuk emulohen. Vetëm për R800; kërkon rinisje të plotë të VM-së.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d rezultat</item>
-        <item quantity="other">%d rezultate</item>
-    </plurals>
 
     <string name="sk_help_4">Nga menuja ⋮ zgjidh "Shto një tast harduerik": Back, Home, tastierë, tastierë numerike, gamepad ose ndërprerës S-Pen. Nën ekran shfaqet një kuti e verdhë: tërhiqe mbi butonin në foto dhe ndrysho madhësinë. Prekja e atij vendi në VM shtyp tastin dhe dritarja e tij lundruese nuk shfaqet. Prek një kuti për ta zgjedhur, pastaj "Hiq tastin e zgjedhur".</string>
 

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM-marknad</string>
+    <string name="market_subtitle">Upptäck ditt nästa system</string>
+    <string name="market_open">Öppna ROM-marknaden</string>
+    <string name="market_search_hint">Sök systemnamn</string>
+    <string name="market_all">Alla</string>
+    <string name="market_all_systems">Alla system</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Popularitet</string>
+    <string name="market_sort_newest">Senaste</string>
+    <string name="market_sort_name">Namn</string>
+    <string name="market_sort_size">Storlek</string>
+    <string name="market_refresh">Uppdatera</string>
+    <string name="market_download">Ladda ner</string>
+    <string name="market_download_rom">Ladda ner %1$s</string>
+    <string name="market_share_rom">Dela nedladdningslänken för %1$s</string>
+    <string name="market_details">Se introduktion och installationsanvisningar</string>
+    <string name="market_details_title">ROM-detaljer</string>
+    <string name="market_version">Version %1$s</string>
+    <string name="market_device">Enhet: %1$s</string>
+    <string name="market_source">Källa: %1$s</string>
+    <string name="market_open_source">Öppna källsidan</string>
+    <string name="market_install_notes">Installationsanvisningar</string>
+    <string name="market_install_generic">Ladda ner ROM-paketet först och importera det sedan som fast programvara på startskärmen.</string>
+    <string name="market_files">Filer</string>
+    <string name="market_mirror">Nedladdningsspegel</string>
+    <string name="market_load_more">Ladda mer</string>
+    <string name="market_load_failed">Vissa källor kunde inte laddas: %1$s</string>
+    <string name="market_retry">Försök igen</string>
+    <string name="market_no_roms">Inga ROM är tillgängliga just nu.</string>
+    <string name="market_proxy">SourceForge-accelerering</string>
+    <string name="market_proxy_direct">Direkt</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Officiell</string>
+    <string name="market_status_community">Community</string>
+    <string name="market_status_discontinued">Nedlagd</string>
+    <string name="market_downloads">%1$s nedladdningar</string>
+</resources>

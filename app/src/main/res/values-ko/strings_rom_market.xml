@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM 마켓</string>
+    <string name="market_subtitle">다음 시스템을 찾아보세요</string>
+    <string name="market_open">ROM 마켓 열기</string>
+    <string name="market_search_hint">시스템 이름 검색</string>
+    <string name="market_all">전체</string>
+    <string name="market_all_systems">전체 시스템</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d개의 ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">인기</string>
+    <string name="market_sort_newest">최신</string>
+    <string name="market_sort_name">이름</string>
+    <string name="market_sort_size">크기</string>
+    <string name="market_refresh">새로 고침</string>
+    <string name="market_download">다운로드</string>
+    <string name="market_download_rom">%1$s 다운로드</string>
+    <string name="market_share_rom">%1$s 다운로드 링크 공유</string>
+    <string name="market_details">소개 및 설치 방법 보기</string>
+    <string name="market_details_title">ROM 세부 정보</string>
+    <string name="market_version">버전 %1$s</string>
+    <string name="market_device">기기: %1$s</string>
+    <string name="market_source">출처: %1$s</string>
+    <string name="market_open_source">출처 페이지 열기</string>
+    <string name="market_install_notes">설치 방법</string>
+    <string name="market_install_generic">먼저 ROM 패키지를 다운로드한 다음 홈 화면에서 펌웨어로 가져오세요.</string>
+    <string name="market_files">파일</string>
+    <string name="market_mirror">다운로드 미러</string>
+    <string name="market_load_more">더 보기</string>
+    <string name="market_load_failed">일부 출처를 불러오지 못했습니다: %1$s</string>
+    <string name="market_retry">다시 시도</string>
+    <string name="market_no_roms">현재 사용 가능한 ROM이 없습니다.</string>
+    <string name="market_proxy">SourceForge 가속</string>
+    <string name="market_proxy_direct">직접 연결</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">공식</string>
+    <string name="market_status_community">커뮤니티</string>
+    <string name="market_status_discontinued">개발 중단</string>
+    <string name="market_downloads">%s회 다운로드</string>
+</resources>

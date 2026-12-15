@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM Market</string>
+    <string name="market_subtitle">Tuklasin ang susunod mong system</string>
+    <string name="market_open">Buksan ang ROM market</string>
+    <string name="market_search_hint">Maghanap ng pangalan ng system</string>
+    <string name="market_all">Lahat</string>
+    <string name="market_all_systems">Lahat ng system</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Sikat</string>
+    <string name="market_sort_newest">Pinakabago</string>
+    <string name="market_sort_name">Pangalan</string>
+    <string name="market_sort_size">Laki</string>
+    <string name="market_refresh">I-refresh</string>
+    <string name="market_download">I-download</string>
+    <string name="market_download_rom">I-download ang %1$s</string>
+    <string name="market_share_rom">Ibahagi ang download link ng %1$s</string>
+    <string name="market_details">Tingnan ang panimula at mga tagubilin sa pag-install</string>
+    <string name="market_details_title">Mga detalye ng ROM</string>
+    <string name="market_version">Bersyon %1$s</string>
+    <string name="market_device">Device: %1$s</string>
+    <string name="market_source">Pinagmulan: %1$s</string>
+    <string name="market_open_source">Buksan ang pahina ng pinagmulan</string>
+    <string name="market_install_notes">Mga tagubilin sa pag-install</string>
+    <string name="market_install_generic">I-download muna ang ROM package, pagkatapos i-import ito bilang firmware sa home screen.</string>
+    <string name="market_files">Mga file</string>
+    <string name="market_mirror">Download mirror</string>
+    <string name="market_load_more">Mag-load pa</string>
+    <string name="market_load_failed">Nabigong i-load ang ilang pinagmulan: %1$s</string>
+    <string name="market_retry">Subukan muli</string>
+    <string name="market_no_roms">Walang magagamit na ROM ngayon.</string>
+    <string name="market_proxy">SourceForge acceleration</string>
+    <string name="market_proxy_direct">Direkta</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Opisyal</string>
+    <string name="market_status_community">Komunidad</string>
+    <string name="market_status_discontinued">Itinigil</string>
+    <string name="market_downloads">%1$s na download</string>
+</resources>

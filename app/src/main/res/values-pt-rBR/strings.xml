@@ -245,27 +245,6 @@
     <string name="camera_permission_denied">Permissão da câmera negada. A ROM vai iniciar sem acesso à câmera do host; conceda a permissão nas configurações do app no Android e reinicie completamente a VM para tentar de novo.</string>
     <string name="vs_skip_setup">Pular o assistente de configuração</string>
     <string name="vs_skip_setup_sub">Marca a configuração como concluída e desativa os apps de configuração reconhecidos na próxima inicialização completa. Desativar não desfaz uma configuração já concluída. O suporte pode variar conforme o fabricante.</string>
-    <string name="catalog_title">Catálogo de ROMs</string>
-    <string name="catalog_open">Abrir o catálogo de ROMs</string>
-    <string name="catalog_roms">ROMs</string>
-    <string name="catalog_source">Fonte do catálogo</string>
-    <string name="catalog_url">URL do rom.list</string>
-    <string name="catalog_url_hint">URL HTTP ou HTTPS. Recomenda-se HTTPS.</string>
-    <string name="catalog_reset_source">Restaurar URL padrão</string>
-    <string name="catalog_refresh">Atualizar</string>
-    <string name="catalog_retry">Tentar novamente</string>
-    <string name="catalog_section_source">Abrir a fonte da seção</string>
-    <string name="catalog_download_rom">Baixar %1$s</string>
-    <string name="catalog_back_sections">Voltar às seções</string>
-    <string name="catalog_reported">O app não verifica os status de compatibilidade das ROMs.</string>
-    <string name="catalog_no_roms">Nenhuma ROM no momento.</string>
-    <string name="catalog_no_url">A URL de download da ROM não está disponível no momento.</string>
-    <string name="catalog_status_unknown">Desconhecido</string>
-    <string name="catalog_status_no_boot">Não inicia</string>
-    <string name="catalog_status_issues">Inicia, mas com problemas</string>
-    <string name="catalog_status_works">Funciona</string>
-    <string name="catalog_load_failed">Não foi possível carregar o catálogo: %1$s</string>
-    <string name="catalog_warnings">Dados do catálogo inválidos ou incompletos nas linhas: %1$s</string>
     <string name="browser_unavailable">Nenhum navegador disponível para abrir este link.</string>
     <string name="m_minimize">Minimizar</string>
     <string name="open_vm">Abrir</string>
@@ -524,10 +503,9 @@
     <string name="al_no_activities">Nenhuma atividade encontrada</string>
     <string name="al_not_exported">não exportada</string>
     <string name="al_starting">Iniciando %1$s…</string>
-    <string name="catalog_share_rom">Compartilhar link de download de %1$s</string>
-    <string name="catalog_download_checking">Verificando link…</string>
-    <string name="catalog_download_title">Baixando ROM</string>
-    <string name="catalog_download_failed">Falha no download: %1$s</string>
+    <string name="market_download_checking">Verificando link…</string>
+    <string name="market_download_title">Baixando ROM</string>
+    <string name="market_download_failed">Falha no download: %1$s</string>
     <string name="m_battery_old_note">Esta versão do Android só lê a bateria durante a inicialização. O nível e o estado de carregamento definidos são salvos e usados na próxima inicialização da VM.</string>
     <string name="m_netdebug">Depurador HTTP</string>
     <string name="vs_netdebug">Depurador HTTP</string>
@@ -737,10 +715,6 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
 
 

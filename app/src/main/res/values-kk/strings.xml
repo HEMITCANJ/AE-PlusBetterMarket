@@ -268,31 +268,6 @@
     <string name="camera_permission_denied">Камераға рұқсат берілмеді. ROM хост камерасына қолжетімділіксіз жүктеледі; Android қолданба параметрлерінде рұқсат беріп, қайталау үшін VM-ді толық қайта іске қосыңыз.</string>
     <string name="vs_skip_setup">Баптау шеберін өткізіп жіберу</string>
     <string name="vs_skip_setup_sub">Келесі толық жүктелуде баптауды аяқталған деп белгілеп, танылған баптау қолданбаларын өшіреді. Өшіру аяқталған баптауды қалпына келтірмейді. OEM қолдауы әртүрлі болуы мүмкін.</string>
-    <string name="catalog_title">ROM каталогы</string>
-    <string name="catalog_open">ROM каталогын ашу</string>
-    <string name="catalog_roms">ROM-дар</string>
-    <string name="catalog_source">Каталог көзі</string>
-    <string name="catalog_url">rom.list URL мекенжайы</string>
-    <string name="catalog_url_hint">HTTP немесе HTTPS URL мекенжайы. HTTPS ұсынылады.</string>
-    <string name="catalog_reset_source">Әдепкі URL-ды қалпына келтіру</string>
-    <string name="catalog_refresh">Жаңарту</string>
-    <string name="catalog_retry">Қайталау</string>
-    <string name="catalog_section_source">Бөлім көзін ашу</string>
-    <string name="catalog_download_rom">%1$s жүктеп алу</string>
-    <string name="catalog_back_sections">Бөлімдерге оралу</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">ROM үйлесімділік күйлерін қолданба тексермейді.</string>
-    <string name="catalog_no_roms">Қазір ROM жоқ.</string>
-    <string name="catalog_no_url">ROM жүктеу URL мекенжайы қазір қолжетімсіз.</string>
-    <string name="catalog_status_unknown">Белгісіз</string>
-    <string name="catalog_status_no_boot">Жүктелмейді</string>
-    <string name="catalog_status_issues">Жүктеледі, бірақ ақаулары бар</string>
-    <string name="catalog_status_works">Жұмыс істейді</string>
-    <string name="catalog_load_failed">Каталогты жүктеу мүмкін болмады: %1$s</string>
-    <string name="catalog_warnings">Каталог деректері жарамсыз немесе толық емес, жолдар: %1$s</string>
     <string name="browser_unavailable">Бұл сілтемені ашатын браузер жоқ.</string>
     <string name="m_minimize">Жию</string>
     <string name="open_vm">Ашу</string>
@@ -530,9 +505,9 @@
     <string name="m_netdebug">HTTP жөндегіші</string>
     <string name="vs_skip_perm_wait">Рұқсат контроллерін күтуді өткізіп жіберу (Android 10–13)</string>
     <string name="vs_skip_perm_wait_sub">ARM телефонындағы x86 микробағдарламасына арналған: рұқсат контроллері қолданбасы 60 с ішінде жауап беруге тым баяу болып, system_server тоқтатылғанда («Error granting/upgrading runtime permissions»). Микробағдарламаның services.jar файлын түзетеді, сонда жүктеу әдепкі орындау уақытындағы рұқсаттардың берілуін күтпейді; алдын ала орнатылған қолданбалар бұл рұқсаттарды жүктеу кезінде алмайды. dex2oat түзетілген jar файлын қайта құрастыра алмайды. Өшіру түпнұсқа jar файлын қалпына келтіреді. Келесі толық жүктеуде күшіне енеді.</string>
-    <string name="catalog_download_checking">Сілтеме тексерілуде…</string>
-    <string name="catalog_download_title">ROM жүктелуде</string>
-    <string name="catalog_download_failed">Жүктеу сәтсіз аяқталды: %1$s</string>
+    <string name="market_download_checking">Сілтеме тексерілуде…</string>
+    <string name="market_download_title">ROM жүктелуде</string>
+    <string name="market_download_failed">Жүктеу сәтсіз аяқталды: %1$s</string>
     <string name="al_title">Activity жүктеуіші</string>
     <string name="m_activities">Activity жүктеуіші</string>
     <string name="al_search_packages">Пакеттерді іздеу</string>
@@ -541,7 +516,6 @@
     <string name="al_no_activities">Activity-лер табылмады</string>
     <string name="al_not_exported">экспортталмаған</string>
     <string name="al_starting">%1$s жүктелуде…</string>
-    <string name="catalog_share_rom">%1$s жүктеп алу сілтемесін бөлісу</string>
     <string name="m_battery_old_note">Android-тің бұл нұсқасы батареяны тек іске қосылу кезінде оқиды. Сіз орнатқан деңгей мен зарядтау күйі сақталады және VM келесі іске қосылуында қолданылады.</string>
     <string name="vs_no_dex2oat">dex2oat-ты өшіру (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Қосымшалар мен жүйелік код қонақ жүйеде ешқашан компиляцияланбайды: dex2oat-тың әрбір іске қосуы бірден сәтсіз аяқталады. Ескерту: бұл жүйенің құлауына, ақауларға және басқа болжамсыз жұмысқа әкелуі мүмкін (қосымшалар баяу жұмыс істейді, кейбір прошивкалар компиляциясыз жүктелмейді). Әдепкіде өшірілген. Келесі толық іске қосылғанда қолданылады.</string>
@@ -797,15 +771,10 @@
 
     <string name="m_install_abi_hint">Қолданбаның нативті кітапханалары (%1$s) осы жүйеге сәйкес емес, сондықтан ол істемеуі мүмкін.</string>
 
-    <string name="catalog_search">ROM іздеу</string>
 
-    <string name="catalog_search_hint">Атауы, нұсқасы, авторы, сипаттамасы</string>
 
-    <string name="catalog_search_close">Іздеуді жабу</string>
 
-    <string name="catalog_search_clear">Іздеуді тазалау</string>
 
-    <string name="catalog_search_empty">Іздеуге сәйкес ROM жоқ.</string>
 
     <string name="vmf_add_from_device">Құрылғыдан файл қосу</string>
 
@@ -829,10 +798,6 @@
 
     <string name="vi_xperia_play_sub">Xperia Play сырғытпасының ажыратқышын қонақта тіркейді және навигация панеліне сандық пернетақтаны шығарып-кіргізетін түйме қосады. Шығарылған күйде қалқымалы геймпад пернелерін қонаққа жібереді және прошивка сырғытпаны ашық деп көреді (экран құлпы айналып өтіледі). Аналогтық тінтуір кілемшелері эмуляцияланбайды. Тек R800 үшін; VM-ді толық қайта іске қосу қажет.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d нәтиже</item>
-        <item quantity="other">%d нәтиже</item>
-    </plurals>
 
     <string name="sk_help_4">⋮ мәзірінен "Аппараттық перне қосу" таңдаңыз: Back, Home, пернетақта, сандық пернетақта, геймпад немесе S-Pen ауыстырып қосқышы. Экран астында сары жақтау шығады: оны суреттегі түймеге сүйреп, өлшемін өзгертіңіз. VM ішінде сол жерді түрту пернені басады, ал оның қалқымалы терезесі көрсетілмейді. Таңдау үшін жақтауды түртіңіз, содан кейін "Таңдалған пернені жою".</string>
 

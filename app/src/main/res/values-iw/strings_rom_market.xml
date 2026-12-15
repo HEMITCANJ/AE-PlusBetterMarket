@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">שוק ROM</string>
+    <string name="market_subtitle">גלה את המערכת הבאה שלך</string>
+    <string name="market_open">פתח את שוק ה-ROM</string>
+    <string name="market_search_hint">חפש שם מערכת</string>
+    <string name="market_all">הכול</string>
+    <string name="market_all_systems">כל המערכות</string>
+    <plurals name="market_rom_count">
+        <item quantity="one">ROM אחד</item>
+        <item quantity="two">שני ROM</item>
+        <item quantity="many">%1$d ROM</item>
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">פופולריות</string>
+    <string name="market_sort_newest">החדש ביותר</string>
+    <string name="market_sort_name">שם</string>
+    <string name="market_sort_size">גודל</string>
+    <string name="market_refresh">רענון</string>
+    <string name="market_download">הורדה</string>
+    <string name="market_download_rom">הורד %1$s</string>
+    <string name="market_share_rom">שתף את קישור ההורדה של %1$s</string>
+    <string name="market_details">הצג מבוא והוראות התקנה</string>
+    <string name="market_details_title">פרטי ROM</string>
+    <string name="market_version">גרסה %1$s</string>
+    <string name="market_device">מכשיר: %1$s</string>
+    <string name="market_source">מקור: %1$s</string>
+    <string name="market_open_source">פתח את דף המקור</string>
+    <string name="market_install_notes">הוראות התקנה</string>
+    <string name="market_install_generic">הורד תחילה את חבילת ה-ROM, ואז ייבא אותה כקושחה במסך הבית.</string>
+    <string name="market_files">קבצים</string>
+    <string name="market_mirror">מראה הורדה</string>
+    <string name="market_load_more">טען עוד</string>
+    <string name="market_load_failed">חלק מהמקורות לא נטענו: %1$s</string>
+    <string name="market_retry">נסה שוב</string>
+    <string name="market_no_roms">אין כרגע ROM זמינים.</string>
+    <string name="market_proxy">האצת SourceForge</string>
+    <string name="market_proxy_direct">ישיר</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">רשמי</string>
+    <string name="market_status_community">קהילתי</string>
+    <string name="market_status_discontinued">הופסק</string>
+    <string name="market_downloads">%1$s הורדות</string>
+</resources>

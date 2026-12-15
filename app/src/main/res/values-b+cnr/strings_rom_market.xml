@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM tržište</string>
+    <string name="market_subtitle">Otkrijte svoj sledeći sistem</string>
+    <string name="market_open">Otvori ROM tržište</string>
+    <string name="market_search_hint">Pretraži naziv sistema</string>
+    <string name="market_all">Sve</string>
+    <string name="market_all_systems">Svi sistemi</string>
+    <plurals name="market_rom_count">
+        <item quantity="one">%1$d ROM</item>
+        <item quantity="few">%1$d ROM-a</item>
+        <item quantity="other">%1$d ROM-ova</item>
+    </plurals>
+    <string name="market_sort_popularity">Popularnost</string>
+    <string name="market_sort_newest">Najnovije</string>
+    <string name="market_sort_name">Naziv</string>
+    <string name="market_sort_size">Veličina</string>
+    <string name="market_refresh">Osvježi</string>
+    <string name="market_download">Preuzmi</string>
+    <string name="market_download_rom">Preuzmi %1$s</string>
+    <string name="market_share_rom">Podijeli vezu za preuzimanje %1$s</string>
+    <string name="market_details">Pogledaj uvod i uputstva za instalaciju</string>
+    <string name="market_details_title">Detalji ROM-a</string>
+    <string name="market_version">Verzija %1$s</string>
+    <string name="market_device">Uređaj: %1$s</string>
+    <string name="market_source">Izvor: %1$s</string>
+    <string name="market_open_source">Otvori stranicu izvora</string>
+    <string name="market_install_notes">Uputstva za instalaciju</string>
+    <string name="market_install_generic">Prvo preuzmi ROM paket, zatim ga uvezi kao firmver na početnom ekranu.</string>
+    <string name="market_files">Datoteke</string>
+    <string name="market_mirror">Ogledalo za preuzimanje</string>
+    <string name="market_load_more">Učitaj još</string>
+    <string name="market_load_failed">Neki izvori nisu učitani: %1$s</string>
+    <string name="market_retry">Pokušaj ponovo</string>
+    <string name="market_no_roms">Trenutno nema dostupnih ROM-ova.</string>
+    <string name="market_proxy">SourceForge ubrzanje</string>
+    <string name="market_proxy_direct">Direktno</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Zvanično</string>
+    <string name="market_status_community">Zajednica</string>
+    <string name="market_status_discontinued">Obustavljeno</string>
+    <string name="market_downloads">%1$s preuzimanja</string>
+</resources>

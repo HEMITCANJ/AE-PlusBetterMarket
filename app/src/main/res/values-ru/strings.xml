@@ -228,28 +228,6 @@
     <string name="camera_permission_denied">Нет разрешения на камеру. Прошивка запустится без доступа к камере телефона. Выдайте разрешение в настройках приложения Android и полностью перезапустите ВМ.</string>
     <string name="vs_skip_setup">Пропустить первоначальную настройку</string>
     <string name="vs_skip_setup_sub">При следующем полном запуске отметить настройку завершённой и отключить известные мастера настройки. Выключение не сбрасывает завершённую настройку. Поддержка зависит от прошивки.</string>
-    <string name="catalog_title">Каталог прошивок</string>
-    <string name="catalog_open">Открыть каталог прошивок</string>
-    <string name="catalog_roms">Прошивки</string>
-    <string name="catalog_source">Источник каталога</string>
-    <string name="catalog_url">Адрес rom.list</string>
-    <string name="catalog_url_hint">Адрес HTTP или HTTPS. Рекомендуется HTTPS.</string>
-    <string name="catalog_reset_source">Восстановить адрес по умолчанию</string>
-    <string name="catalog_refresh">Обновить</string>
-    <string name="catalog_retry">Повторить</string>
-    <string name="catalog_section_source">Открыть источник раздела</string>
-    <string name="catalog_download_rom">Скачать %1$s</string>
-    <string name="catalog_share_rom">Поделиться ссылкой на %1$s</string>
-    <string name="catalog_back_sections">К списку разделов</string>
-    <string name="catalog_reported">Статусы совместимости прошивок не проверяются приложением.</string>
-    <string name="catalog_no_roms">Пока нет прошивок.</string>
-    <string name="catalog_no_url">Ссылка для скачивания прошивки пока недоступна.</string>
-    <string name="catalog_status_unknown">Неизвестно</string>
-    <string name="catalog_status_no_boot">Не загружается</string>
-    <string name="catalog_status_issues">Загружается, но есть проблемы</string>
-    <string name="catalog_status_works">Работает</string>
-    <string name="catalog_load_failed">Не удалось загрузить каталог: %1$s</string>
-    <string name="catalog_warnings">Некорректные или неполные данные каталога в строках: %1$s</string>
     <string name="browser_unavailable">Нет браузера для открытия этой ссылки.</string>
     <string name="m_minimize">Свернуть</string>
     <string name="open_vm">Открыть</string>
@@ -530,9 +508,9 @@
     <string name="m_netdebug">HTTP-отладчик</string>
     <string name="vs_skip_perm_wait">Не ждать контроллер разрешений (Android 10–13)</string>
     <string name="vs_skip_perm_wait_sub">Для прошивки x86 на ARM-телефоне, где приложение контроллера разрешений отвечает слишком медленно (дольше 60 с) и system_server завершается («Error granting/upgrading runtime permissions»). Изменяет services.jar прошивки, чтобы загрузка не ждала выдачи стандартных разрешений времени выполнения; предустановленные приложения тогда не получают эти разрешения при загрузке. dex2oat не даёт перекомпилировать изменённый jar. При отключении восстанавливается исходный jar. Вступает в силу при следующей полной загрузке.</string>
-    <string name="catalog_download_checking">Проверка ссылки…</string>
-    <string name="catalog_download_title">Загрузка ROM</string>
-    <string name="catalog_download_failed">Не удалось загрузить: %1$s</string>
+    <string name="market_download_checking">Проверка ссылки…</string>
+    <string name="market_download_title">Загрузка ROM</string>
+    <string name="market_download_failed">Не удалось загрузить: %1$s</string>
     <string name="m_activities">Запуск активностей</string>
     <string name="al_title">Запуск активностей</string>
     <string name="al_search_packages">Поиск пакетов</string>
@@ -743,10 +721,6 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
 
 

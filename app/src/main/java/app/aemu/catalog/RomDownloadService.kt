@@ -18,11 +18,12 @@ import android.os.PowerManager
 import android.os.SystemClock
 import app.aemu.AppPrefs
 import app.aemu.R
+import app.aemu.core.SafeUrls
 import app.aemu.core.userMessage
 import app.aemu.ui.EXTRA_IMPORT
 import app.aemu.ui.EXTRA_IMPORT_DELETE
 import app.aemu.ui.MainActivity
-import app.aemu.ui.RomCatalogActivity
+import app.aemu.ui.RomMarketActivity
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -192,12 +193,12 @@ class RomDownloadService : Service() {
         private fun progressNote(ctx: Context, s: DownloadStatus.Running): Notification {
             ensureChannels(ctx)
             val open = PendingIntent.getActivity(ctx, 0,
-                Intent(ctx, RomCatalogActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_REORDER_TO_FRONT or Intent.FLAG_ACTIVITY_SINGLE_TOP), mutable())
+                Intent(ctx, RomMarketActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_REORDER_TO_FRONT or Intent.FLAG_ACTIVITY_SINGLE_TOP), mutable())
             val cancel = PendingIntent.getService(ctx, 1,
                 Intent(ctx, RomDownloadService::class.java).setAction(ACTION_CANCEL), mutable())
             val b = Notification.Builder(ctx, CH_PROGRESS)
                 .setSmallIcon(R.drawable.ic_stat_vm)
-                .setContentTitle(ctx.getString(if (s.name.isEmpty()) R.string.catalog_download_checking else R.string.catalog_download_title))
+                .setContentTitle(ctx.getString(if (s.name.isEmpty()) R.string.market_download_checking else R.string.market_download_title))
                 .setContentIntent(open)
                 .setOngoing(true)
                 .setOnlyAlertOnce(true)
@@ -230,7 +231,7 @@ class RomDownloadService : Service() {
         }
 
         private fun announcePage(ctx: Context, url: String) {
-            val safe = CatalogUrls.valid(url) ?: return
+            val safe = SafeUrls.valid(url) ?: return
             ensureChannels(ctx)
             val view = PendingIntent.getActivity(ctx, 3,
                 Intent(Intent.ACTION_VIEW, Uri.parse(safe)).addCategory(Intent.CATEGORY_BROWSABLE).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK), mutable())
@@ -242,10 +243,10 @@ class RomDownloadService : Service() {
 
         private fun announceFailed(ctx: Context, message: String) {
             ensureChannels(ctx)
-            val open = PendingIntent.getActivity(ctx, 4, Intent(ctx, RomCatalogActivity::class.java), mutable())
+            val open = PendingIntent.getActivity(ctx, 4, Intent(ctx, RomMarketActivity::class.java), mutable())
             post(ctx, Notification.Builder(ctx, CH_DONE).setSmallIcon(R.drawable.ic_stat_vm)
                 .setContentTitle(ctx.getString(R.string.rom_dl_failed))
-                .setContentText(ctx.getString(R.string.catalog_download_failed, message))
+                .setContentText(ctx.getString(R.string.market_download_failed, message))
                 .setContentIntent(open).setAutoCancel(true).build())
         }
     }

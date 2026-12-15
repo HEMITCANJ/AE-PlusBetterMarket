@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM-markt</string>
+    <string name="market_subtitle">Ontdek je volgende systeem</string>
+    <string name="market_open">ROM-markt openen</string>
+    <string name="market_search_hint">Systeemnaam zoeken</string>
+    <string name="market_all">Alle</string>
+    <string name="market_all_systems">Alle systemen</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Populariteit</string>
+    <string name="market_sort_newest">Nieuwste</string>
+    <string name="market_sort_name">Naam</string>
+    <string name="market_sort_size">Grootte</string>
+    <string name="market_refresh">Vernieuwen</string>
+    <string name="market_download">Downloaden</string>
+    <string name="market_download_rom">%1$s downloaden</string>
+    <string name="market_share_rom">Downloadlink voor %1$s delen</string>
+    <string name="market_details">Bekijk introductie en installatie-instructies</string>
+    <string name="market_details_title">ROM-details</string>
+    <string name="market_version">Versie %1$s</string>
+    <string name="market_device">Apparaat: %1$s</string>
+    <string name="market_source">Bron: %1$s</string>
+    <string name="market_open_source">Bronpagina openen</string>
+    <string name="market_install_notes">Installatie-instructies</string>
+    <string name="market_install_generic">Download eerst het ROM-pakket en importeer het daarna als firmware op het beginscherm.</string>
+    <string name="market_files">Bestanden</string>
+    <string name="market_mirror">Downloadmirror</string>
+    <string name="market_load_more">Meer laden</string>
+    <string name="market_load_failed">Sommige bronnen konden niet worden geladen: %1$s</string>
+    <string name="market_retry">Opnieuw proberen</string>
+    <string name="market_no_roms">Er zijn nu geen ROM\'s beschikbaar.</string>
+    <string name="market_proxy">SourceForge-versnelling</string>
+    <string name="market_proxy_direct">Direct</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Officieel</string>
+    <string name="market_status_community">Community</string>
+    <string name="market_status_discontinued">Stopgezet</string>
+    <string name="market_downloads">%1$s downloads</string>
+</resources>

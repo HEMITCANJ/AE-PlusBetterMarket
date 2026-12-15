@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">Tregu i ROM-eve</string>
+    <string name="market_subtitle">Zbuloni sistemin tuaj të ardhshëm</string>
+    <string name="market_open">Hap tregun e ROM-eve</string>
+    <string name="market_search_hint">Kërko emrin e sistemit</string>
+    <string name="market_all">Të gjitha</string>
+    <string name="market_all_systems">Të gjithë sistemet</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Popullariteti</string>
+    <string name="market_sort_newest">Më të rejat</string>
+    <string name="market_sort_name">Emri</string>
+    <string name="market_sort_size">Madhësia</string>
+    <string name="market_refresh">Rifresko</string>
+    <string name="market_download">Shkarko</string>
+    <string name="market_download_rom">Shkarko %1$s</string>
+    <string name="market_share_rom">Ndaj lidhjen e shkarkimit %1$s</string>
+    <string name="market_details">Shihni hyrjen dhe shënimet e instalimit</string>
+    <string name="market_details_title">Detajet e ROM-it</string>
+    <string name="market_version">Versioni %1$s</string>
+    <string name="market_device">Pajisja: %1$s</string>
+    <string name="market_source">Burimi: %1$s</string>
+    <string name="market_open_source">Hap faqen e burimit</string>
+    <string name="market_install_notes">Shënimet e instalimit</string>
+    <string name="market_install_generic">Shkarkoni paketën e ROM-it së pari, pastaj importojeni si firmware në ekranin kryesor.</string>
+    <string name="market_files">Skedarët</string>
+    <string name="market_mirror">Pasqyra e shkarkimit</string>
+    <string name="market_load_more">Ngarko më shumë</string>
+    <string name="market_load_failed">Disa burime nuk u ngarkuan: %1$s</string>
+    <string name="market_retry">Provo përsëri</string>
+    <string name="market_no_roms">Asnjë ROM i disponueshëm tani.</string>
+    <string name="market_proxy">Përshpejtimi i SourceForge</string>
+    <string name="market_proxy_direct">Drejtpërdrejt</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Zyrtar</string>
+    <string name="market_status_community">Komuniteti</string>
+    <string name="market_status_discontinued">Ndërprerë</string>
+    <string name="market_downloads">%1$s shkarkime</string>
+</resources>

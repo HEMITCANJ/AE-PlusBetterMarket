@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM bazar</string>
+    <string name="market_subtitle">Indiki ulgämiňizi tapyň</string>
+    <string name="market_open">ROM bazaryny açyň</string>
+    <string name="market_search_hint">Ulgäm adyny gözläň</string>
+    <string name="market_all">Hemmesi</string>
+    <string name="market_all_systems">Ähli ulgämler</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Meşhurlyk</string>
+    <string name="market_sort_newest">Iň täze</string>
+    <string name="market_sort_name">Ad</string>
+    <string name="market_sort_size">Göwrümi</string>
+    <string name="market_refresh">Täzile</string>
+    <string name="market_download">Ýükle</string>
+    <string name="market_download_rom">%1$s ýükle</string>
+    <string name="market_share_rom">%1$s ýükleme baglanyşygyny paýlaşyň</string>
+    <string name="market_details">Giriş we gurnama belliklerine serediň</string>
+    <string name="market_details_title">DOM maglumatlary</string>
+    <string name="market_version">Wersiýa %1$s</string>
+    <string name="market_device">Ugur: %1$s</string>
+    <string name="market_source">Çeşme: %1$s</string>
+    <string name="market_open_source">Çeşme sahypasyny açyň</string>
+    <string name="market_install_notes">Gurnama bellikleri</string>
+    <string name="market_install_generic">Öň ROM paketini ýükläň, soň ony baş ekranda programma üpjüni hökmünde import ediň.</string>
+    <string name="market_files">Faýllar</string>
+    <string name="market_mirror">Ýükleme ýüzügi</string>
+    <string name="market_load_more">Köpräk ýükle</string>
+    <string name="market_load_failed">Käbir çeşmeleri ýüklenip bilmedi: %1$s</string>
+    <string name="market_retry">Synanyşyň täzeden</string>
+    <string name="market_no_roms">Häzir elýeterli ROM ýok.</string>
+    <string name="market_proxy">SourceForge tizlenmesi</string>
+    <string name="market_proxy_direct">Göni</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Resmi</string>
+    <string name="market_status_community">Jemgyýet</string>
+    <string name="market_status_discontinued">Söndürilen</string>
+    <string name="market_downloads">%1$s ýükleme</string>
+</resources>

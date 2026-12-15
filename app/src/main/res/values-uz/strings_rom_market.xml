@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM bozori</string>
+    <string name="market_subtitle">Keyingi tizimingizni kashf eting</string>
+    <string name="market_open">ROM bozorini ochish</string>
+    <string name="market_search_hint">Tizim nomini qidirish</string>
+    <string name="market_all">Barchasi</string>
+    <string name="market_all_systems">Barcha tizimlar</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Ommaboplik</string>
+    <string name="market_sort_newest">Eng yangi</string>
+    <string name="market_sort_name">Nomi</string>
+    <string name="market_sort_size">Hajmi</string>
+    <string name="market_refresh">Yangilash</string>
+    <string name="market_download">Yuklab olish</string>
+    <string name="market_download_rom">%1$s yuklab olish</string>
+    <string name="market_share_rom">%1$s yuklab olish havolasini ulashish</string>
+    <string name="market_details">Kirish va o\'rnatish eslatmalarini ko\'rish</string>
+    <string name="market_details_title">ROM tafsilotlari</string>
+    <string name="market_version">Versiya %1$s</string>
+    <string name="market_device">Qurilma: %1$s</string>
+    <string name="market_source">Manba: %1$s</string>
+    <string name="market_open_source">Manba sahifasini ochish</string>
+    <string name="market_install_notes">O\'rnatish eslatmalari</string>
+    <string name="market_install_generic">Avval ROM paketini yuklab oling, so\'ng uni bosh ekranda dasturiy ta\'minot sifatida import qiling.</string>
+    <string name="market_files">Fayllar</string>
+    <string name="market_mirror">Yuklab olish oynasi</string>
+    <string name="market_load_more">Ko\'proq yuklash</string>
+    <string name="market_load_failed">Ba\'zi manbalarni yuklab bo\'lmadi: %1$s</string>
+    <string name="market_retry">Qayta urinish</string>
+    <string name="market_no_roms">Hozircha mavjud ROM yo\'q.</string>
+    <string name="market_proxy">SourceForge tezlashtirish</string>
+    <string name="market_proxy_direct">To\'g\'ridan-to\'g\'ri</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Rasmiy</string>
+    <string name="market_status_community">Hamjamiyat</string>
+    <string name="market_status_discontinued">To\'xtatilgan</string>
+    <string name="market_downloads">%1$s yuklab olish</string>
+</resources>

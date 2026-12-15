@@ -229,27 +229,6 @@
     <string name="camera_permission_denied">مجوز دوربین رد شد. رام بدون دسترسی به دوربین میزبان بوت می‌شود؛ برای تلاش دوباره، مجوز را در تنظیمات برنامه اندروید بدهید و ماشین مجازی را کاملاً راه‌اندازی مجدد کنید.</string>
     <string name="vs_skip_setup">رد شدن از راهنمای راه‌اندازی</string>
     <string name="vs_skip_setup_sub">راه‌اندازی را کامل‌شده علامت می‌زند و در بوت کامل بعدی برنامه‌های راه‌اندازی شناخته‌شده را غیرفعال می‌کند. خاموش کردن آن راه‌اندازی کامل‌شده را بازنشانی نمی‌کند. پشتیبانی از OEMها ممکن است متفاوت باشد.</string>
-    <string name="catalog_title">فهرست رام‌ها</string>
-    <string name="catalog_open">باز کردن فهرست رام‌ها</string>
-    <string name="catalog_roms">رام‌ها</string>
-    <string name="catalog_source">منبع فهرست</string>
-    <string name="catalog_url">نشانی rom.list</string>
-    <string name="catalog_url_hint">نشانی HTTP یا HTTPS. HTTPS توصیه می‌شود.</string>
-    <string name="catalog_reset_source">بازگرداندن نشانی پیش‌فرض</string>
-    <string name="catalog_refresh">تازه‌سازی</string>
-    <string name="catalog_retry">تلاش دوباره</string>
-    <string name="catalog_section_source">باز کردن منبع بخش</string>
-    <string name="catalog_download_rom">دانلود %1$s</string>
-    <string name="catalog_back_sections">بازگشت به بخش‌ها</string>
-    <string name="catalog_reported">وضعیت سازگاری رام‌ها توسط برنامه تأیید نمی‌شود.</string>
-    <string name="catalog_no_roms">در حال حاضر رامی وجود ندارد.</string>
-    <string name="catalog_no_url">نشانی دانلود رام در حال حاضر در دسترس نیست.</string>
-    <string name="catalog_status_unknown">نامشخص</string>
-    <string name="catalog_status_no_boot">بوت نمی‌شود</string>
-    <string name="catalog_status_issues">بوت می‌شود ولی مشکل دارد</string>
-    <string name="catalog_status_works">کار می‌کند</string>
-    <string name="catalog_load_failed">بارگذاری فهرست ممکن نشد: %1$s</string>
-    <string name="catalog_warnings">داده‌های فهرست در این خطوط نامعتبر یا ناقص است: %1$s</string>
     <string name="browser_unavailable">مرورگری برای باز کردن این پیوند در دسترس نیست.</string>
     <string name="m_minimize">کوچک کردن</string>
     <string name="open_vm">باز کردن</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">اشکالزدای HTTP</string>
     <string name="vs_skip_perm_wait">رد کردن انتظار برای کنترلکنندهٔ مجوزها (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">برای فریمور x86 روی گوشی ARM، جایی که برنامهٔ کنترلکنندهٔ مجوزها آنقدر کند است که نمیتواند ظرف ۶۰ ثانیه پاسخ دهد و system_server بسته میشود («Error granting/upgrading runtime permissions»). فایل services.jar فریمور را وصله میکند تا راهاندازی منتظر مجوزهای پیشفرض زمان اجرا نماند؛ برنامههای از پیش نصبشده در این صورت آن مجوزها را هنگام بوت دریافت نمیکنند. از کامپایل مجدد jar وصلهشده توسط dex2oat جلوگیری میشود. خاموش کردن، jar اصلی را بازمیگرداند. در بوت کامل بعدی اعمال میشود.</string>
-    <string name="catalog_download_checking">در حال بررسی پیوند…</string>
-    <string name="catalog_download_title">در حال دانلود ROM</string>
-    <string name="catalog_download_failed">دانلود ناموفق بود: %1$s</string>
+    <string name="market_download_checking">در حال بررسی پیوند…</string>
+    <string name="market_download_title">در حال دانلود ROM</string>
+    <string name="market_download_failed">دانلود ناموفق بود: %1$s</string>
     <string name="al_title">راه‌انداز Activity</string>
     <string name="m_activities">راه‌انداز Activity</string>
     <string name="al_search_packages">جستجوی بسته‌ها</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">Activityای پیدا نشد</string>
     <string name="al_not_exported">خارج‌شده نیست</string>
     <string name="al_starting">در حال راه‌اندازی %1$s…</string>
-    <string name="catalog_share_rom">هم‌رسانی پیوند دانلود %1$s</string>
     <string name="m_battery_old_note">این نسخهٔ اندروید باتری را فقط هنگام راه‌اندازی می‌خواند. سطح و وضعیت شارژی که تنظیم می‌کنید ذخیره می‌شود و دفعهٔ بعد که ماشین مجازی راه‌اندازی می‌شود استفاده می‌شود.</string>
     <string name="vs_no_dex2oat">غیرفعال‌سازی dex2oat (اندروید 5.0+)</string>
     <string name="vs_no_dex2oat_sub">برنامه‌ها و کد سیستم هرگز در سیستم مهمان کامپایل نمی‌شوند: هر اجرای dex2oat بلافاصله شکست می‌خورد. هشدار: این می‌تواند خرابی‌ها، خطاهای تصویری و رفتارهای ناخواستهٔ دیگری ایجاد کند (برنامه‌ها کندتر اجرا می‌شوند، برخی میان‌افزارها بدون کامپایل بالا نمی‌آیند). به‌طور پیش‌فرض خاموش است. در راه‌اندازی کامل بعدی اعمال می‌شود.</string>
@@ -788,15 +766,10 @@
 
     <string name="m_install_abi_hint">کتابخانه‌های نیتیو برنامه (%1$s) با این سیستم نمی‌خوانند، پس شاید اجرا نشود.</string>
 
-    <string name="catalog_search">جستجوی ROM</string>
 
-    <string name="catalog_search_hint">نام، نسخه، سازنده، توضیحات</string>
 
-    <string name="catalog_search_close">بستن جستجو</string>
 
-    <string name="catalog_search_clear">پاک کردن جستجو</string>
 
-    <string name="catalog_search_empty">هیچ ROMی با جستجوی شما مطابقت ندارد.</string>
 
     <string name="vmf_add_from_device">افزودن فایل از دستگاه</string>
 
@@ -825,15 +798,7 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d نتیجه</item>
-        <item quantity="other">%d نتیجه</item>
-    </plurals>
 
     <string name="sk_help_4">از منوی ⋮ «افزودن کلید سخت‌افزاری» را بزنید: Back، Home، صفحه‌کلید، صفحه‌کلید عددی، گیم‌پد یا کلید S-Pen. زیر صفحه یک کادر زرد ظاهر می‌شود: آن را روی دکمه در تصویر بکشید و اندازه‌اش را تغییر دهید. لمس آن نقطه در VM کلید را می‌زند و پنجره شناورش نمایش داده نمی‌شود. برای انتخاب، روی کادر بزنید، سپس «حذف کلید انتخاب‌شده».</string>
 

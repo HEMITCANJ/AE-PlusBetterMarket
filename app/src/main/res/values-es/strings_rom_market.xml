@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">Mercado de ROM</string>
+    <string name="market_subtitle">Descubre tu próximo sistema</string>
+    <string name="market_open">Abrir el mercado de ROM</string>
+    <string name="market_search_hint">Buscar nombre de sistema</string>
+    <string name="market_all">Todos</string>
+    <string name="market_all_systems">Todos los sistemas</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Popularidad</string>
+    <string name="market_sort_newest">Más recientes</string>
+    <string name="market_sort_name">Nombre</string>
+    <string name="market_sort_size">Tamaño</string>
+    <string name="market_refresh">Actualizar</string>
+    <string name="market_download">Descargar</string>
+    <string name="market_download_rom">Descargar %1$s</string>
+    <string name="market_share_rom">Compartir el enlace de %1$s</string>
+    <string name="market_details">Ver la introducción y las notas de instalación</string>
+    <string name="market_details_title">Detalles de la ROM</string>
+    <string name="market_version">Versión %1$s</string>
+    <string name="market_device">Dispositivo: %1$s</string>
+    <string name="market_source">Fuente: %1$s</string>
+    <string name="market_open_source">Abrir la página de la fuente</string>
+    <string name="market_install_notes">Notas de instalación</string>
+    <string name="market_install_generic">Descarga primero el paquete de la ROM e impórtalo como firmware en la pantalla de inicio.</string>
+    <string name="market_files">Archivos</string>
+    <string name="market_mirror">Descarga desde el espejo</string>
+    <string name="market_load_more">Cargar más</string>
+    <string name="market_load_failed">Algunas fuentes no se pudieron cargar: %1$s</string>
+    <string name="market_retry">Reintentar</string>
+    <string name="market_no_roms">No hay ROM disponibles ahora mismo.</string>
+    <string name="market_proxy">Aceleración de SourceForge</string>
+    <string name="market_proxy_direct">Directa</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Oficial</string>
+    <string name="market_status_community">Comunidad</string>
+    <string name="market_status_discontinued">Descontinuado</string>
+    <string name="market_downloads">%1$s descargas</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">Piață ROM</string>
+    <string name="market_subtitle">Descoperă-ți următorul sistem</string>
+    <string name="market_open">Deschide piața ROM</string>
+    <string name="market_search_hint">Caută numele sistemului</string>
+    <string name="market_all">Toate</string>
+    <string name="market_all_systems">Toate sistemele</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Popularitate</string>
+    <string name="market_sort_newest">Cele mai noi</string>
+    <string name="market_sort_name">Nume</string>
+    <string name="market_sort_size">Dimensiune</string>
+    <string name="market_refresh">Reîmprospătează</string>
+    <string name="market_download">Descarcă</string>
+    <string name="market_download_rom">Descarcă %1$s</string>
+    <string name="market_share_rom">Partajează linkul pentru %1$s</string>
+    <string name="market_details">Vezi introducerea și instrucțiunile de instalare</string>
+    <string name="market_details_title">Detalii ROM</string>
+    <string name="market_version">Versiunea %1$s</string>
+    <string name="market_device">Dispozitiv: %1$s</string>
+    <string name="market_source">Sursă: %1$s</string>
+    <string name="market_open_source">Deschide pagina sursei</string>
+    <string name="market_install_notes">Instrucțiuni de instalare</string>
+    <string name="market_install_generic">Descarcă mai întâi pachetul ROM, apoi importă-l ca firmware pe ecranul principal.</string>
+    <string name="market_files">Fișiere</string>
+    <string name="market_mirror">Oglindă de descărcare</string>
+    <string name="market_load_more">Încarcă mai multe</string>
+    <string name="market_load_failed">Unele surse nu au putut fi încărcate: %1$s</string>
+    <string name="market_retry">Încearcă din nou</string>
+    <string name="market_no_roms">Nicio ROM disponibilă momentan.</string>
+    <string name="market_proxy">Accelerare SourceForge</string>
+    <string name="market_proxy_direct">Direct</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Oficial</string>
+    <string name="market_status_community">Comunitate</string>
+    <string name="market_status_discontinued">Întrerupt</string>
+    <string name="market_downloads">%1$s descărcări</string>
+</resources>

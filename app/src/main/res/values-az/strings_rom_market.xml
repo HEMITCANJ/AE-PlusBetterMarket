@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM bazarı</string>
+    <string name="market_subtitle">Növbəti sisteminizi kəşf edin</string>
+    <string name="market_open">ROM bazarını aç</string>
+    <string name="market_search_hint">Sistem adı axtar</string>
+    <string name="market_all">Hamısı</string>
+    <string name="market_all_systems">Bütün sistemlər</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Populyarlıq</string>
+    <string name="market_sort_newest">Ən yeni</string>
+    <string name="market_sort_name">Ad</string>
+    <string name="market_sort_size">Ölçü</string>
+    <string name="market_refresh">Yenilə</string>
+    <string name="market_download">Yüklə</string>
+    <string name="market_download_rom">%1$s yüklə</string>
+    <string name="market_share_rom">%1$s yükləmə keçidini paylaş</string>
+    <string name="market_details">Giriş və quraşdırma qeydlərinə bax</string>
+    <string name="market_details_title">ROM təfərrüatları</string>
+    <string name="market_version">Versiya %1$s</string>
+    <string name="market_device">Cihaz: %1$s</string>
+    <string name="market_source">Mənbə: %1$s</string>
+    <string name="market_open_source">Mənbə səhifəsini aç</string>
+    <string name="market_install_notes">Quraşdırma qeydləri</string>
+    <string name="market_install_generic">Əvvəlcə ROM paketini yükləyin, sonra onu ana ekranda proqram təminatı kimi idxal edin.</string>
+    <string name="market_files">Fayllar</string>
+    <string name="market_mirror">Yükləmə güzgüsü</string>
+    <string name="market_load_more">Daha çox yüklə</string>
+    <string name="market_load_failed">Bəzi mənbələr yüklənə bilmədi: %1$s</string>
+    <string name="market_retry">Yenidən cəhd et</string>
+    <string name="market_no_roms">Hazırda mövcud ROM yoxdur.</string>
+    <string name="market_proxy">SourceForge sürətləndirmə</string>
+    <string name="market_proxy_direct">Birbaşa</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Rəsmi</string>
+    <string name="market_status_community">İcma</string>
+    <string name="market_status_discontinued">Dayandırılıb</string>
+    <string name="market_downloads">%1$s yükləmə</string>
+</resources>

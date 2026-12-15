@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM շուկա</string>
+    <string name="market_subtitle">Բացահայտեք ձեր հաջորդ համակարգը</string>
+    <string name="market_open">Բացել ROM շուկան</string>
+    <string name="market_search_hint">Որոնել համակարգի անուն</string>
+    <string name="market_all">Բոլորը</string>
+    <string name="market_all_systems">Բոլոր համակարգերը</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Ժողովրդականություն</string>
+    <string name="market_sort_newest">Ամենանորերը</string>
+    <string name="market_sort_name">Անուն</string>
+    <string name="market_sort_size">Չափ</string>
+    <string name="market_refresh">Թարմացնել</string>
+    <string name="market_download">Ներբեռնել</string>
+    <string name="market_download_rom">Ներբեռնել %1$s</string>
+    <string name="market_share_rom">Կիսվել %1$s ներբեռնման հղումով</string>
+    <string name="market_details">Տեսնել ներածումը և տեղադրման նշումները</string>
+    <string name="market_details_title">ROM մանրամասներ</string>
+    <string name="market_version">Տարբերակ %1$s</string>
+    <string name="market_device">Սարք՝ %1$s</string>
+    <string name="market_source">Աղբյուր՝ %1$s</string>
+    <string name="market_open_source">Բացել աղբյուրի էջը</string>
+    <string name="market_install_notes">Տեղադրման նշումներ</string>
+    <string name="market_install_generic">Նախ ներբեռնեք ROM փաթեթը, ապա ներմուծեք որպես մշտական ծրագիր գլխավոր էկրանին։</string>
+    <string name="market_files">Ֆայլեր</string>
+    <string name="market_mirror">Ներբեռնման հայելի</string>
+    <string name="market_load_more">Բեռնել ավելին</string>
+    <string name="market_load_failed">Որոշ աղբյուրներ չհաջողվեց բեռնել՝ %1$s</string>
+    <string name="market_retry">Կրկին փորձել</string>
+    <string name="market_no_roms">Ներկայումս հասանելի ROM չկա։</string>
+    <string name="market_proxy">SourceForge արագացում</string>
+    <string name="market_proxy_direct">Ուղիղ</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Պաշտոնական</string>
+    <string name="market_status_community">Համայնք</string>
+    <string name="market_status_discontinued">Դադարեցված</string>
+    <string name="market_downloads">%1$s ներբեռնում</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">Chợ ROM</string>
+    <string name="market_subtitle">Khám phá hệ thống tiếp theo của bạn</string>
+    <string name="market_open">Mở chợ ROM</string>
+    <string name="market_search_hint">Tìm tên hệ thống</string>
+    <string name="market_all">Tất cả</string>
+    <string name="market_all_systems">Tất cả hệ thống</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Độ phổ biến</string>
+    <string name="market_sort_newest">Mới nhất</string>
+    <string name="market_sort_name">Tên</string>
+    <string name="market_sort_size">Kích thước</string>
+    <string name="market_refresh">Làm mới</string>
+    <string name="market_download">Tải xuống</string>
+    <string name="market_download_rom">Tải xuống %1$s</string>
+    <string name="market_share_rom">Chia sẻ liên kết tải xuống %1$s</string>
+    <string name="market_details">Xem giới thiệu và hướng dẫn cài đặt</string>
+    <string name="market_details_title">Chi tiết ROM</string>
+    <string name="market_version">Phiên bản %1$s</string>
+    <string name="market_device">Thiết bị: %1$s</string>
+    <string name="market_source">Nguồn: %1$s</string>
+    <string name="market_open_source">Mở trang nguồn</string>
+    <string name="market_install_notes">Hướng dẫn cài đặt</string>
+    <string name="market_install_generic">Tải gói ROM trước, sau đó nhập làm phần sụn tại màn hình chính.</string>
+    <string name="market_files">Tệp</string>
+    <string name="market_mirror">Gương tải xuống</string>
+    <string name="market_load_more">Tải thêm</string>
+    <string name="market_load_failed">Không tải được một số nguồn: %1$s</string>
+    <string name="market_retry">Thử lại</string>
+    <string name="market_no_roms">Hiện không có ROM nào khả dụng.</string>
+    <string name="market_proxy">Tăng tốc SourceForge</string>
+    <string name="market_proxy_direct">Trực tiếp</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Chính thức</string>
+    <string name="market_status_community">Cộng đồng</string>
+    <string name="market_status_discontinued">Ngừng phát triển</string>
+    <string name="market_downloads">%1 lượt tải xuống</string>
+</resources>

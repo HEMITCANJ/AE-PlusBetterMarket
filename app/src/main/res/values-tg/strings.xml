@@ -279,31 +279,6 @@
     <string name="camera_permission_denied">Иҷозат барои камера рад карда шуд. ROM бе дастрасӣ ба камераи мизбон бор мешавад; дар танзимоти барномаи Android иҷозат диҳед ва барои кӯшиши дубора VM-ро пурра бозоғоз кунед.</string>
     <string name="vs_skip_setup">Гузаштан аз устои танзимот</string>
     <string name="vs_skip_setup_sub">Дар боркунии пурраи оянда танзимро анҷомёфта қайд мекунад ва барномаҳои шиносоишудаи танзимро ғайрифаъол менамояд. Хомӯш кардан танзими анҷомёфтаро аз нав танзим намекунад. Дастгирии OEM метавонад гуногун бошад.</string>
-    <string name="catalog_title">Феҳристи ROM</string>
-    <string name="catalog_open">Кушодани феҳристи ROM</string>
-    <string name="catalog_roms">ROM-ҳо</string>
-    <string name="catalog_source">Манбаи феҳрист</string>
-    <string name="catalog_url">URL-и rom.list</string>
-    <string name="catalog_url_hint">URL-и HTTP ё HTTPS. HTTPS тавсия мешавад.</string>
-    <string name="catalog_reset_source">Барқарор кардани URL-и пешфарз</string>
-    <string name="catalog_refresh">Навсозӣ кардан</string>
-    <string name="catalog_retry">Бори дигар кӯшиш кунед</string>
-    <string name="catalog_section_source">Кушодани манбаи бахш</string>
-    <string name="catalog_download_rom">Боргирии %1$s</string>
-    <string name="catalog_back_sections">Бозгашт ба бахшҳо</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">Ҳолатҳои мувофиқати ROM аз ҷониби барнома санҷида намешаванд.</string>
-    <string name="catalog_no_roms">Ҳоло ROM-ҳо нестанд.</string>
-    <string name="catalog_no_url">URL-и боргирии ROM ҳоло дастнорас аст.</string>
-    <string name="catalog_status_unknown">Номаълум</string>
-    <string name="catalog_status_no_boot">Бор намешавад</string>
-    <string name="catalog_status_issues">Бор мешавад, аммо бо мушкилот</string>
-    <string name="catalog_status_works">Кор мекунад</string>
-    <string name="catalog_load_failed">Феҳристро бор кардан муяссар нашуд: %1$s</string>
-    <string name="catalog_warnings">Маълумоти феҳрист нодуруст ё нопурра аст, сатрҳо: %1$s</string>
     <string name="browser_unavailable">Барои кушодани ин пайванд браузер дастрас нест.</string>
     <string name="m_minimize">Хурд кардан</string>
     <string name="boot_minimize">Хурд кардани экрани боркунӣ (барои дубора нишон додан ба таблетка пахш кунед)</string>
@@ -532,9 +507,9 @@
     <string name="m_netdebug">Ислоҳкунаки HTTP</string>
     <string name="vs_skip_perm_wait">Гузаштани интизории идоракунандаи иҷозатҳо (Android 10–13)</string>
     <string name="vs_skip_perm_wait_sub">Барои фирмвери x86 дар телефони ARM, ки барномаи идоракунандаи иҷозатҳо барои дар давоми 60 сония ҷавоб додан хеле суст аст ва system_server қатъ карда мешавад («Error granting/upgrading runtime permissions»). services.jar-и фирмверро ислоҳ мекунад, то боршавӣ интизори додани иҷозатҳои пешфарзи вақти иҷро нашавад; барномаҳои пешакӣ насбшуда он гоҳ ин иҷозатҳоро ҳангоми боршавӣ намегиранд. Аз нав тартиб додани jar-и ислоҳшуда аз ҷониби dex2oat манъ карда мешавад. Хомӯш кардан jar-и аслиро барқарор мекунад. Дар боршавии пурраи навбатӣ эътибор пайдо мекунад.</string>
-    <string name="catalog_download_checking">Пайванд тафтиш шуда истодааст…</string>
-    <string name="catalog_download_title">ROM боргирӣ шуда истодааст</string>
-    <string name="catalog_download_failed">Боргирӣ номуваффақ шуд: %1$s</string>
+    <string name="market_download_checking">Пайванд тафтиш шуда истодааст…</string>
+    <string name="market_download_title">ROM боргирӣ шуда истодааст</string>
+    <string name="market_download_failed">Боргирӣ номуваффақ шуд: %1$s</string>
     <string name="al_title">Идоракунандаи Activity</string>
     <string name="m_activities">Идоракунандаи Activity</string>
     <string name="al_search_packages">Ҷустуҷӯи бастаҳо</string>
@@ -543,7 +518,6 @@
     <string name="al_no_activities">Activity-ҳо ёфт нашуданд</string>
     <string name="al_not_exported">содир нашудааст</string>
     <string name="al_starting">%1$s оғоз мешавад…</string>
-    <string name="catalog_share_rom">Мубодила кардани пайванди боргирии %1$s</string>
     <string name="m_battery_old_note">Ин версияи Android батареяро ҳангоми оғоз мехонад. Сатҳ ва ҳолати пуркунии аз тарафи шумо муқарраршуда нигоҳ дошта мешавад ва дар оғози навбатии VM истифода мешавад.</string>
     <string name="vs_no_dex2oat">Хомӯш кардани dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Барномаҳо ва коди система дар системаи меҳмон ҳеҷ гоҳ тарҷума намешаванд: ҳар иҷрои dex2oat фавран ноком мешавад. Огоҳӣ: ин метавонад вайроншавӣ, хатоҳо ва рафтори пешбининшуда (барномаҳо суст кор мекунанд, баъзе прошивкаҳо бе тарҷума оғоз намешаванд) ба вуҷуд орад. Бо даромади хомӯш аст. Дар оғози пурраи навбатӣ татбиқ мешавад.</string>
@@ -799,15 +773,10 @@
 
     <string name="m_install_abi_hint">Китобхонаҳои нативии барнома (%1$s) бо ин система мувофиқ нестанд, бинобар ин метавонад кор накунад.</string>
 
-    <string name="catalog_search">Ҷустуҷӯи ROM</string>
 
-    <string name="catalog_search_hint">Ном, нусха, муаллиф, тавсиф</string>
 
-    <string name="catalog_search_close">Пӯшидани ҷустуҷӯ</string>
 
-    <string name="catalog_search_clear">Тоза кардани ҷустуҷӯ</string>
 
-    <string name="catalog_search_empty">Ягон ROM ба ҷустуҷӯи шумо мувофиқ нест.</string>
 
     <string name="vmf_add_from_device">Илова кардани файл аз дастгоҳ</string>
 
@@ -831,10 +800,6 @@
 
     <string name="vi_xperia_play_sub">Калиди слайдери Xperia Play-ро дар меҳмон ба қайд мегирад ва ба навори навигатсионӣ тугмае илова мекунад, ки клавиатураи рақамиро берун ва дарун мекашад. То давраш берун аст, геймпади шинокунанда калидҳояшро ба меҳмон мефиристад ва прошивка слайдерро кушода мебинад (қулфи экран гузаронида мешавад). Touchpad-ҳои аналогӣ эмулятсия намешаванд. Танҳо барои R800; бозоғози пурраи VM лозим аст.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d натиҷа</item>
-        <item quantity="other">%d натиҷа</item>
-    </plurals>
 
     <string name="sk_help_4">Аз менюи ⋮ «Илова кардани калиди аппаратӣ»-ро интихоб кунед: Back, Home, клавиатура, клавиатураи рақамӣ, геймпад ё калиди S-Pen. Дар зери экран қуттии зард пайдо мешавад: онро ба тугмаи тасвир кашед ва андозаашро иваз кунед. Ламси он ҷо дар VM калидро пахш мекунад ва тирезаи шинокунандаи он намоиш дода намешавад. Барои интихоб ба қуттӣ пахш кунед, баъд «Нест кардани калиди интихобшуда».</string>
 

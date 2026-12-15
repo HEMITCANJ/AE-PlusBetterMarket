@@ -5,11 +5,11 @@ import android.content.Intent
 import android.net.Uri
 import android.widget.Toast
 import app.aemu.R
-import app.aemu.catalog.CatalogUrls
+import app.aemu.core.SafeUrls
 
 /** Resolve a generic web URL first, avoiding vendor/app deep-link handlers for the actual URL. */
 fun openBrowser(ctx: Context, url: String) {
-    val safe = CatalogUrls.valid(url) ?: return
+    val safe = SafeUrls.valid(url) ?: return
     try {
         val generic = Intent(Intent.ACTION_VIEW, Uri.parse("https://aemu-browser.invalid/"))
             .addCategory(Intent.CATEGORY_BROWSABLE)

@@ -268,31 +268,6 @@
     <string name="camera_permission_denied">Η άδεια κάμερας απορρίφθηκε. Η ROM θα εκκινήσει χωρίς πρόσβαση στην κάμερα του κεντρικού υπολογιστή· δώστε την άδεια στις ρυθμίσεις εφαρμογής του Android και κάντε πλήρη επανεκκίνηση του VM για να δοκιμάσετε ξανά.</string>
     <string name="vs_skip_setup">Παράλειψη οδηγού ρύθμισης</string>
     <string name="vs_skip_setup_sub">Σημειώνει τη ρύθμιση ως ολοκληρωμένη και απενεργοποιεί τις αναγνωρισμένες εφαρμογές ρύθμισης στην επόμενη πλήρη εκκίνηση. Η απενεργοποίηση δεν αναιρεί τη ρύθμιση που έχει ήδη ολοκληρωθεί. Η υποστήριξη OEM μπορεί να διαφέρει.</string>
-    <string name="catalog_title">Κατάλογος ROM</string>
-    <string name="catalog_open">Άνοιγμα καταλόγου ROM</string>
-    <string name="catalog_roms">ROM</string>
-    <string name="catalog_source">Πηγή καταλόγου</string>
-    <string name="catalog_url">URL του rom.list</string>
-    <string name="catalog_url_hint">URL HTTP ή HTTPS. Συνιστάται το HTTPS.</string>
-    <string name="catalog_reset_source">Επαναφορά προεπιλεγμένου URL</string>
-    <string name="catalog_refresh">Ανανέωση</string>
-    <string name="catalog_retry">Δοκιμή ξανά</string>
-    <string name="catalog_section_source">Άνοιγμα πηγής ενότητας</string>
-    <string name="catalog_download_rom">Λήψη του %1$s</string>
-    <string name="catalog_back_sections">Πίσω στις ενότητες</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">Οι καταστάσεις συμβατότητας των ROM δεν επαληθεύονται από την εφαρμογή.</string>
-    <string name="catalog_no_roms">Προς το παρόν δεν υπάρχουν ROM.</string>
-    <string name="catalog_no_url">Το URL λήψης της ROM δεν είναι διαθέσιμο αυτήν τη στιγμή.</string>
-    <string name="catalog_status_unknown">Άγνωστο</string>
-    <string name="catalog_status_no_boot">Δεν εκκινεί</string>
-    <string name="catalog_status_issues">Εκκινεί, αλλά με προβλήματα</string>
-    <string name="catalog_status_works">Λειτουργεί</string>
-    <string name="catalog_load_failed">Αδυναμία φόρτωσης του καταλόγου: %1$s</string>
-    <string name="catalog_warnings">Μη έγκυρα ή ελλιπή δεδομένα καταλόγου στις γραμμές: %1$s</string>
     <string name="browser_unavailable">Δεν υπάρχει διαθέσιμο πρόγραμμα περιήγησης για το άνοιγμα αυτού του συνδέσμου.</string>
     <string name="m_minimize">Ελαχιστοποίηση</string>
     <string name="open_vm">Άνοιγμα</string>
@@ -530,9 +505,9 @@
     <string name="m_netdebug">Αποσφαλματωτής HTTP</string>
     <string name="vs_skip_perm_wait">Παράλειψη αναμονής ελεγκτή αδειών (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">Για υλικολογισμικό x86 σε τηλέφωνο ARM, όπου η εφαρμογή ελεγκτή αδειών είναι πολύ αργή για να απαντήσει εντός 60 s και το system_server τερματίζεται («Error granting/upgrading runtime permissions»). Τροποποιεί το services.jar του υλικολογισμικού ώστε η εκκίνηση να μην περιμένει τις προεπιλεγμένες άδειες χρόνου εκτέλεσης· οι προεγκατεστημένες εφαρμογές δεν λαμβάνουν τότε αυτές τις άδειες κατά την εκκίνηση. Το dex2oat εμποδίζεται να ξαναμεταγλωττίσει το τροποποιημένο jar. Η απενεργοποίηση επαναφέρει το αρχικό jar. Ισχύει από την επόμενη πλήρη εκκίνηση.</string>
-    <string name="catalog_download_checking">Έλεγχος συνδέσμου…</string>
-    <string name="catalog_download_title">Λήψη ROM</string>
-    <string name="catalog_download_failed">Η λήψη απέτυχε: %1$s</string>
+    <string name="market_download_checking">Έλεγχος συνδέσμου…</string>
+    <string name="market_download_title">Λήψη ROM</string>
+    <string name="market_download_failed">Η λήψη απέτυχε: %1$s</string>
     <string name="al_title">Εκκίνηση Activity</string>
     <string name="m_activities">Εκκίνηση Activity</string>
     <string name="al_search_packages">Αναζήτηση πακέτων</string>
@@ -541,7 +516,6 @@
     <string name="al_no_activities">Δεν βρέθηκαν Activity</string>
     <string name="al_not_exported">μη εξαγόμενο</string>
     <string name="al_starting">Εκκίνηση %1$s…</string>
-    <string name="catalog_share_rom">Κοινοποίηση συνδέσμου λήψης του %1$s</string>
     <string name="m_battery_old_note">Αυτή η έκδοση Android διαβάζει την μπαταρία μόνο κατά την εκκίνηση. Το επίπεδο και η κατάσταση φόρτισης που ορίζετε αποθηκεύονται και χρησιμοποιούνται στην επόμενη εκκίνηση της VM.</string>
     <string name="vs_no_dex2oat">Απενεργοποίηση dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Οι εφαρμογές και ο κώδικας συστήματος δεν μεταγλωττίζονται ποτέ στο φιλοξενούμενο σύστημα: κάθε εκτέλεση dex2oat αποτυγχάνει αμέσως. Προειδοποίηση: μπορεί να προκαλέσει καταρρεύσεις, προβλήματα εμφάνισης και άλλη ανεπιθύμητη συμπεριφορά (οι εφαρμογές τρέχουν πιο αργά, ορισμένα firmware δεν εκκινούν χωρίς μεταγλώττιση). Ανενεργό από προεπιλογή. Ισχύει από την επόμενη πλήρη εκκίνηση.</string>
@@ -797,15 +771,10 @@
 
     <string name="m_install_abi_hint">Οι native βιβλιοθήκες της εφαρμογής (%1$s) δεν ταιριάζουν με αυτό το σύστημα, οπότε μπορεί να μην τρέξει.</string>
 
-    <string name="catalog_search">Αναζήτηση ROM</string>
 
-    <string name="catalog_search_hint">Όνομα, έκδοση, συγγραφέας, περιγραφή</string>
 
-    <string name="catalog_search_close">Κλείσιμο αναζήτησης</string>
 
-    <string name="catalog_search_clear">Εκκαθάριση αναζήτησης</string>
 
-    <string name="catalog_search_empty">Κανένα ROM δεν ταιριάζει με την αναζήτηση.</string>
 
     <string name="vmf_add_from_device">Προσθήκη αρχείου από τη συσκευή</string>
 
@@ -829,10 +798,6 @@
 
     <string name="vi_xperia_play_sub">Καταχωρεί τον διακόπτη ολισθητή του Xperia Play στον guest και προσθέτει κουμπί στη γραμμή πλοήγησης που βγάζει και μπάζει το αριθμητικό πληκτρολόγιο. Όσο είναι έξω, ένα πλωτό gamepad στέλνει τα πλήκτρα του στον guest και το firmware βλέπει τον ολισθητή ανοιχτό (το κλείδωμα παρακάμπτεται). Τα αναλογικά touchpads δεν εξομοιώνονται. Μόνο για R800· απαιτεί πλήρη επανεκκίνηση του VM.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d αποτέλεσμα</item>
-        <item quantity="other">%d αποτελέσματα</item>
-    </plurals>
 
     <string name="sk_help_4">Από το μενού ⋮ επιλέξτε «Προσθήκη πλήκτρου υλικού»: Back, Home, πληκτρολόγιο, αριθμητικό πληκτρολόγιο, gamepad ή διακόπτη S-Pen. Κάτω από την οθόνη εμφανίζεται κίτρινο πλαίσιο: σύρετέ το πάνω στο κουμπί της εικόνας και αλλάξτε μέγεθος. Το άγγιγμα αυτού του σημείου στο VM πατάει το πλήκτρο και το πλωτό παράθυρό του δεν εμφανίζεται. Πατήστε ένα πλαίσιο για επιλογή, μετά «Αφαίρεση επιλεγμένου πλήκτρου».</string>
 

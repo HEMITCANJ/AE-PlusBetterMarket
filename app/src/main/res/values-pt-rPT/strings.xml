@@ -230,27 +230,6 @@
     <string name="microphone_permission_denied">Autorização do microfone recusada. As aplicações convidadas vão gravar silêncio; conceda a autorização nas definições da aplicação no Android e reinicie completamente a VM para tentar novamente.</string>
     <string name="vs_skip_setup">Saltar o assistente de configuração</string>
     <string name="vs_skip_setup_sub">Marca a configuração como concluída e desativa as aplicações de configuração reconhecidas no próximo arranque completo. Desativar não anula uma configuração já concluída. O suporte pode variar consoante o fabricante.</string>
-    <string name="catalog_title">Catálogo de ROMs</string>
-    <string name="catalog_open">Abrir o catálogo de ROMs</string>
-    <string name="catalog_roms">ROMs</string>
-    <string name="catalog_source">Origem do catálogo</string>
-    <string name="catalog_url">URL do rom.list</string>
-    <string name="catalog_url_hint">URL HTTP ou HTTPS. Recomenda-se HTTPS.</string>
-    <string name="catalog_reset_source">Repor o URL predefinido</string>
-    <string name="catalog_refresh">Atualizar</string>
-    <string name="catalog_retry">Tentar novamente</string>
-    <string name="catalog_section_source">Abrir a origem da secção</string>
-    <string name="catalog_download_rom">Transferir %1$s</string>
-    <string name="catalog_back_sections">Voltar às secções</string>
-    <string name="catalog_reported">A aplicação não verifica os estados de compatibilidade das ROMs.</string>
-    <string name="catalog_no_roms">De momento não há ROMs.</string>
-    <string name="catalog_no_url">De momento, o URL de transferência da ROM não está disponível.</string>
-    <string name="catalog_status_unknown">Desconhecido</string>
-    <string name="catalog_status_no_boot">Não arranca</string>
-    <string name="catalog_status_issues">Arranca, mas com problemas</string>
-    <string name="catalog_status_works">Funciona</string>
-    <string name="catalog_load_failed">Não foi possível carregar o catálogo: %1$s</string>
-    <string name="catalog_warnings">Dados do catálogo inválidos ou incompletos nas linhas: %1$s</string>
     <string name="browser_unavailable">Não há nenhum navegador disponível para abrir esta ligação.</string>
     <string name="m_minimize">Minimizar</string>
     <string name="open_vm">Abrir</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">Depurador HTTP</string>
     <string name="vs_skip_perm_wait">Ignorar a espera do controlador de autorizações (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">Para firmware x86 num telemóvel ARM, em que a app do controlador de autorizações é demasiado lenta para responder em 60 s e o system_server é terminado (\"Error granting/upgrading runtime permissions\"). Modifica o services.jar do firmware para que o arranque não espere pelas autorizações de execução predefinidas; as apps pré-instaladas não recebem então essas autorizações no arranque. O dex2oat fica impedido de recompilar o jar modificado. Desativar restaura o jar original. Aplica-se no próximo arranque completo.</string>
-    <string name="catalog_download_checking">A verificar a ligação…</string>
-    <string name="catalog_download_title">A transferir a ROM</string>
-    <string name="catalog_download_failed">Falha na transferência: %1$s</string>
+    <string name="market_download_checking">A verificar a ligação…</string>
+    <string name="market_download_title">A transferir a ROM</string>
+    <string name="market_download_failed">Falha na transferência: %1$s</string>
     <string name="al_title">Lançador de atividades</string>
     <string name="m_activities">Lançador de atividades</string>
     <string name="al_search_packages">Procurar pacotes</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">Nenhuma atividade encontrada</string>
     <string name="al_not_exported">não exportada</string>
     <string name="al_starting">A iniciar %1$s…</string>
-    <string name="catalog_share_rom">Partilhar ligação de descarga de %1$s</string>
     <string name="m_battery_old_note">Esta versão do Android só lê a bateria durante o arranque. O nível e o estado de carregamento que definir são guardados e usados no próximo arranque da VM.</string>
     <string name="vs_no_dex2oat">Desativar dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">As aplicações e o código de sistema nunca são compilados no convidado: cada execução de dex2oat falha de imediato. Aviso: pode causar falhas, problemas visuais e outro comportamento não intencional (as aplicações ficam mais lentas, alguns firmware não arrancam sem compilação). Desativado por predefinição. Aplica-se no próximo arranque completo.</string>
@@ -737,10 +715,6 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
 
 

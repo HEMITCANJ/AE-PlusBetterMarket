@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ตลาด ROM</string>
+    <string name="market_subtitle">ค้นพบระบบถัดไปของคุณ</string>
+    <string name="market_open">เปิดตลาด ROM</string>
+    <string name="market_search_hint">ค้นหาชื่อระบบ</string>
+    <string name="market_all">ทั้งหมด</string>
+    <string name="market_all_systems">ระบบทั้งหมด</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">ความนิยม</string>
+    <string name="market_sort_newest">ใหม่ล่าสุด</string>
+    <string name="market_sort_name">ชื่อ</string>
+    <string name="market_sort_size">ขนาด</string>
+    <string name="market_refresh">รีเฟรช</string>
+    <string name="market_download">ดาวน์โหลด</string>
+    <string name="market_download_rom">ดาวน์โหลด %1$s</string>
+    <string name="market_share_rom">แชร์ลิงก์ดาวน์โหลด %1$s</string>
+    <string name="market_details">ดูคำแนะนำและวิธีติดตั้ง</string>
+    <string name="market_details_title">รายละเอียด ROM</string>
+    <string name="market_version">เวอร์ชัน %1$s</string>
+    <string name="market_device">อุปกรณ์: %1$s</string>
+    <string name="market_source">แหล่งที่มา: %1$s</string>
+    <string name="market_open_source">เปิดหน้าแหล่งที่มา</string>
+    <string name="market_install_notes">วิธีติดตั้ง</string>
+    <string name="market_install_generic">ดาวน์โหลดแพ็กเกจ ROM ก่อน แล้วนำเข้าเป็นเฟิร์มแวร์ที่หน้าจอหลัก</string>
+    <string name="market_files">ไฟล์</string>
+    <string name="market_mirror">มิเรอร์ดาวน์โหลด</string>
+    <string name="market_load_more">โหลดเพิ่มเติม</string>
+    <string name="market_load_failed">โหลดบางแหล่งไม่สำเร็จ: %1$s</string>
+    <string name="market_retry">ลองอีกครั้ง</string>
+    <string name="market_no_roms">ขณะนี้ไม่มี ROM ที่ใช้ได้</string>
+    <string name="market_proxy">เร่งความเร็ว SourceForge</string>
+    <string name="market_proxy_direct">ตรง</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">ทางการ</string>
+    <string name="market_status_community">ชุมชน</string>
+    <string name="market_status_discontinued">ยุติแล้ว</string>
+    <string name="market_downloads">%1$s ครั้ง</string>
+</resources>

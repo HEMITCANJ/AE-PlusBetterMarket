@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM turgus</string>
+    <string name="market_subtitle">Atraskite kitą savo sistemą</string>
+    <string name="market_open">Atidaryti ROM turgų</string>
+    <string name="market_search_hint">Ieškoti sistemos pavadinimo</string>
+    <string name="market_all">Visi</string>
+    <string name="market_all_systems">Visos sistemos</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Populiarumas</string>
+    <string name="market_sort_newest">Naujausi</string>
+    <string name="market_sort_name">Pavadinimas</string>
+    <string name="market_sort_size">Dydis</string>
+    <string name="market_refresh">Atnaujinti</string>
+    <string name="market_download">Atsisiųsti</string>
+    <string name="market_download_rom">Atsisiųsti %1$s</string>
+    <string name="market_share_rom">Bendrinti %1$s atsisiuntimo nuorodą</string>
+    <string name="market_details">Peržiūrėti pristatymą ir diegimo nurodymus</string>
+    <string name="market_details_title">ROM informacija</string>
+    <string name="market_version">Versija %1$s</string>
+    <string name="market_device">Įrenginys: %1$s</string>
+    <string name="market_source">Šaltinis: %1$s</string>
+    <string name="market_open_source">Atidaryti šaltinio puslapį</string>
+    <string name="market_install_notes">Diegimo nurodymai</string>
+    <string name="market_install_generic">Pirmiausia atsisiųskite ROM paketą, tada importuokite jį kaip programinę aparatinę įrangą pradiniame ekrane.</string>
+    <string name="market_files">Failai</string>
+    <string name="market_mirror">Atsisiuntimo veidrodis</string>
+    <string name="market_load_more">Įkelti daugiau</string>
+    <string name="market_load_failed">Kai kurių šaltinių nepavyko įkelti: %1$s</string>
+    <string name="market_retry">Bandyti dar kartą</string>
+    <string name="market_no_roms">Šiuo metu nėra prieinamų ROM.</string>
+    <string name="market_proxy">SourceForge pagreitinimas</string>
+    <string name="market_proxy_direct">Tiesiogiai</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Oficiali</string>
+    <string name="market_status_community">Bendruomenė</string>
+    <string name="market_status_discontinued">Nutraukta</string>
+    <string name="market_downloads">%1$s atsisiuntimų</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">Pasar ROM</string>
+    <string name="market_subtitle">Temui sistem seterusnya anda</string>
+    <string name="market_open">Buka pasar ROM</string>
+    <string name="market_search_hint">Cari nama sistem</string>
+    <string name="market_all">Semua</string>
+    <string name="market_all_systems">Semua sistem</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Kepopularan</string>
+    <string name="market_sort_newest">Terbaharu</string>
+    <string name="market_sort_name">Nama</string>
+    <string name="market_sort_size">Saiz</string>
+    <string name="market_refresh">Segar semula</string>
+    <string name="market_download">Muat turun</string>
+    <string name="market_download_rom">Muat turun %1$s</string>
+    <string name="market_share_rom">Kongsi pautan muat turun %1$s</string>
+    <string name="market_details">Lihat pengenalan dan nota pemasangan</string>
+    <string name="market_details_title">Butiran ROM</string>
+    <string name="market_version">Versi %1$s</string>
+    <string name="market_device">Peranti: %1$s</string>
+    <string name="market_source">Sumber: %1$s</string>
+    <string name="market_open_source">Buka halaman sumber</string>
+    <string name="market_install_notes">Nota pemasangan</string>
+    <string name="market_install_generic">Muat turun pakej ROM dahulu, kemudian import sebagai perisian tegar di skrin utama.</string>
+    <string name="market_files">Fail</string>
+    <string name="market_mirror">Cermin muat turun</string>
+    <string name="market_load_more">Muat lebih banyak</string>
+    <string name="market_load_failed">Sesetengah sumber gagal dimuat: %1$s</string>
+    <string name="market_retry">Cuba lagi</string>
+    <string name="market_no_roms">Tiada ROM tersedia buat masa ini.</string>
+    <string name="market_proxy">Pecutan SourceForge</string>
+    <string name="market_proxy_direct">Langsung</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Rasmi</string>
+    <string name="market_status_community">Komuniti</string>
+    <string name="market_status_discontinued">Dihentikan</string>
+    <string name="market_downloads">%1$s muat turun</string>
+</resources>

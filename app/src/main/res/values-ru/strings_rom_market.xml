@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM-маркет</string>
+    <string name="market_subtitle">Найдите свою следующую систему</string>
+    <string name="market_open">Открыть ROM-маркет</string>
+    <string name="market_search_hint">Поиск по имени системы</string>
+    <string name="market_all">Все</string>
+    <string name="market_all_systems">Все системы</string>
+    <plurals name="market_rom_count">
+        <item quantity="one">%1$d ROM</item>
+        <item quantity="few">%1$d ROM</item>
+        <item quantity="many">%1$d ROM</item>
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Популярность</string>
+    <string name="market_sort_newest">Новейшие</string>
+    <string name="market_sort_name">Название</string>
+    <string name="market_sort_size">Размер</string>
+    <string name="market_refresh">Обновить</string>
+    <string name="market_download">Скачать</string>
+    <string name="market_download_rom">Скачать %1$s</string>
+    <string name="market_share_rom">Поделиться ссылкой на %1$s</string>
+    <string name="market_details">Описание и установка</string>
+    <string name="market_details_title">Сведения о ROM</string>
+    <string name="market_version">Версия %1$s</string>
+    <string name="market_device">Устройство: %1$s</string>
+    <string name="market_source">Источник: %1$s</string>
+    <string name="market_open_source">Открыть страницу источника</string>
+    <string name="market_install_notes">Установка</string>
+    <string name="market_install_generic">Сначала скачайте пакет ROM, затем импортируйте его как прошивку на главном экране.</string>
+    <string name="market_files">Файлы</string>
+    <string name="market_mirror">Зеркало загрузки</string>
+    <string name="market_load_more">Показать ещё</string>
+    <string name="market_load_failed">Не удалось загрузить часть источников: %1$s</string>
+    <string name="market_retry">Повторить</string>
+    <string name="market_no_roms">Сейчас нет доступных ROM.</string>
+    <string name="market_proxy">Ускорение SourceForge</string>
+    <string name="market_proxy_direct">Напрямую</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Официальный</string>
+    <string name="market_status_community">Сообщество</string>
+    <string name="market_status_discontinued">Не поддерживается</string>
+    <string name="market_downloads">Загрузок: %1$s</string>
+</resources>

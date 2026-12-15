@@ -278,31 +278,6 @@
     <string name="camera_permission_denied">კამერის ნებართვა უარყოფილია. ROM ჩაიტვირთება ჰოსტის კამერაზე წვდომის გარეშე; მიანიჭეთ ნებართვა Android-ის აპის პარამეტრებში და VM სრულად გადატვირთეთ ხელახლა საცდელად.</string>
     <string name="vs_skip_setup">საწყისი დაყენების გამოტოვება</string>
     <string name="vs_skip_setup_sub">დაყენებას დასრულებულად მონიშნავს და ცნობილ დაყენების აპებს გამორთავს შემდეგი სრული ჩატვირთვისას. გამორთვა დასრულებულ დაყენებას არ აბრუნებს. OEM-ის მხარდაჭერა შეიძლება განსხვავდებოდეს.</string>
-    <string name="catalog_title">ROM-ების კატალოგი</string>
-    <string name="catalog_open">ROM-ების კატალოგის გახსნა</string>
-    <string name="catalog_roms">ROM-ები</string>
-    <string name="catalog_source">კატალოგის წყარო</string>
-    <string name="catalog_url">rom.list-ის URL</string>
-    <string name="catalog_url_hint">HTTP ან HTTPS URL. რეკომენდებულია HTTPS.</string>
-    <string name="catalog_reset_source">ნაგულისხმევი URL-ის აღდგენა</string>
-    <string name="catalog_refresh">განახლება</string>
-    <string name="catalog_retry">თავიდან ცდა</string>
-    <string name="catalog_section_source">განყოფილების წყაროს გახსნა</string>
-    <string name="catalog_download_rom">ჩამოტვირთვა: %1$s</string>
-    <string name="catalog_back_sections">უკან განყოფილებებზე</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">ROM-ების თავსებადობის სტატუსებს აპლიკაცია არ ამოწმებს.</string>
-    <string name="catalog_no_roms">ამჟამად ROM-ები არ არის.</string>
-    <string name="catalog_no_url">ROM-ის ჩამოტვირთვის URL ამჟამად მიუწვდომელია.</string>
-    <string name="catalog_status_unknown">უცნობია</string>
-    <string name="catalog_status_no_boot">არ იტვირთება</string>
-    <string name="catalog_status_issues">იტვირთება, მაგრამ პრობლემებით</string>
-    <string name="catalog_status_works">მუშაობს</string>
-    <string name="catalog_load_failed">კატალოგის ჩატვირთვა ვერ მოხერხდა: %1$s</string>
-    <string name="catalog_warnings">არასწორი ან არასრული მონაცემები კატალოგის შემდეგ ხაზებზე: %1$s</string>
     <string name="browser_unavailable">ამ ბმულის გასახსნელად ბრაუზერი მიუწვდომელია.</string>
     <string name="m_minimize">ჩაკეცვა</string>
     <string name="boot_minimize">ჩატვირთვის ეკრანის ჩაკეცვა (ხელახლა საჩვენებლად შეეხეთ ტაბლეტს)</string>
@@ -532,10 +507,9 @@
     <string name="al_no_activities">Activity ვერ მოიძებნა</string>
     <string name="al_not_exported">არ არის ექსპორტირებული</string>
     <string name="al_starting">იწყება %1$s…</string>
-    <string name="catalog_share_rom">%1$s-ის ჩამოტვირთვის ბმულის გაზიარება</string>
-    <string name="catalog_download_checking">ბმული შემოწმდება…</string>
-    <string name="catalog_download_title">ROM-ის ჩამოტვირთვა</string>
-    <string name="catalog_download_failed">ჩამოტვირთვა ვერ მოხერხდა: %1$s</string>
+    <string name="market_download_checking">ბმული შემოწმდება…</string>
+    <string name="market_download_title">ROM-ის ჩამოტვირთვა</string>
+    <string name="market_download_failed">ჩამოტვირთვა ვერ მოხერხდა: %1$s</string>
     <string name="m_battery_old_note">Android-ის ეს ვერსია ბატარეას მხოლოდ გაშვებისას კითხულობს. თქვენ მიერ დაყენებული დონე და დატენვის მდგომარეობა ინახება და გამოიყენება VM-ის შემდეგ გაშვებაზე.</string>
     <string name="m_netdebug">HTTP დებაგერი</string>
     <string name="vs_netdebug">HTTP დებაგერი</string>
@@ -796,15 +770,10 @@
 
     <string name="m_install_abi_hint">აპლიკაციის ნატიური ბიბლიოთეკები (%1$s) არ შეესაბამება ამ სისტემას, ამიტომ ის შეიძლება არ იმუშავოს.</string>
 
-    <string name="catalog_search">ROM-ების ძებნა</string>
 
-    <string name="catalog_search_hint">სახელი, ვერსია, ავტორი, აღწერა</string>
 
-    <string name="catalog_search_close">ძებნის დახურვა</string>
 
-    <string name="catalog_search_clear">ძებნის გასუფთავება</string>
 
-    <string name="catalog_search_empty">ძებნას ROM არ შეესაბამება.</string>
 
     <string name="vmf_add_from_device">ფაილის დამატება მოწყობილობიდან</string>
 
@@ -828,10 +797,6 @@
 
     <string name="vi_xperia_play_sub">Xperia Play-ის სლაიდერის გადამრთველს რეგისტრაციას აკეთებს სტუმარში და ნავიგაციის პანელზე ღილაკს ამატებს, რომელიც ციფრულ კლავიატურას ამოძრაობს და შემოისვრის. ამოღებულ მდგომარეობაში მიფრინავი გეიმპადი თავის ღილაკებს სტუმარს აგზავნის და პროშივკა სლაიდერს ღიად ხედავს (ეკრანის ბლოკირება გვერდდა). ანალოგური touchpad-ები არ ემულირდებიან. მხოლოდ R800-ისთვის; საჭიროა VM-ის სრული გადატვირთვა.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d შედეგი</item>
-        <item quantity="other">%d შედეგი</item>
-    </plurals>
 
     <string name="sk_help_4">⋮ მენიუდან შეარჩიეთ "ტექნიკური ღილაკის დამატება": Back, Home, კლავიატურა, ციფრული კლავიატურა, გეიმპადი ან S-Pen გადამრთველი. ეკრანის ქვეშ ჩნდება ყვითელი ჩარჩო: გადაათრიეთ იგი სურათზე არსებულ ღილაკზე და შეცვალეთ ზომა. ამ ადგილის შეხება VM-ში ღილაკს აჭერს და მისი მიფრინავი ფანჯარა არ ჩანს. შეეხეთ ჩარჩოს ასარჩევად, შემდეგ "შერჩეული ღილაკის წაშლა".</string>
 

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM マーカット</string>
+    <string name="market_subtitle">次のシステムを見つけよう</string>
+    <string name="market_open">ROM マーカットを開く</string>
+    <string name="market_search_hint">システム名で検索</string>
+    <string name="market_all">すべて</string>
+    <string name="market_all_systems">すべてのシステム</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d 個の ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">人気</string>
+    <string name="market_sort_newest">新着</string>
+    <string name="market_sort_name">名前</string>
+    <string name="market_sort_size">サイズ</string>
+    <string name="market_refresh">更新</string>
+    <string name="market_download">ダウンロード</string>
+    <string name="market_download_rom">%1$s をダウンロード</string>
+    <string name="market_share_rom">%1$s のダウンロードリンクを共有</string>
+    <string name="market_details">紹介とインストール手順を見る</string>
+    <string name="market_details_title">ROM の詳細</string>
+    <string name="market_version">バージョン %1$s</string>
+    <string name="market_device">デバイス：%1$s</string>
+    <string name="market_source">ソース：%1$s</string>
+    <string name="market_open_source">ソースページを開く</string>
+    <string name="market_install_notes">インストール手順</string>
+    <string name="market_install_generic">まず ROM パッケージをダウンロードし、ホーム画面でファームウェアとしてインポートします。</string>
+    <string name="market_files">ファイル</string>
+    <string name="market_mirror">ダウンロードミラー</string>
+    <string name="market_load_more">さらに読み込む</string>
+    <string name="market_load_failed">一部のソースの読み込みに失敗しました：%1$s</string>
+    <string name="market_retry">再試行</string>
+    <string name="market_no_roms">現在利用可能な ROM はありません。</string>
+    <string name="market_proxy">SourceForge 高速化</string>
+    <string name="market_proxy_direct">直接接続</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">公式</string>
+    <string name="market_status_community">コミュニティ</string>
+    <string name="market_status_discontinued">開発終了</string>
+    <string name="market_downloads">%s 回ダウンロード</string>
+</resources>

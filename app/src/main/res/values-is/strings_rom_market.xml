@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM-markaður</string>
+    <string name="market_subtitle">Uppgötvaðu næsta kerfið þitt</string>
+    <string name="market_open">Opna ROM-markaðinn</string>
+    <string name="market_search_hint">Leita að kerfisheiti</string>
+    <string name="market_all">Öll</string>
+    <string name="market_all_systems">Öll kerfi</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Vinsældir</string>
+    <string name="market_sort_newest">Nýjast</string>
+    <string name="market_sort_name">Heiti</string>
+    <string name="market_sort_size">Stærð</string>
+    <string name="market_refresh">Endurnýja</string>
+    <string name="market_download">Sækja</string>
+    <string name="market_download_rom">Sækja %1$s</string>
+    <string name="market_share_rom">Deila niðurhalstengli %1$s</string>
+    <string name="market_details">Skoða kynningu og uppsetningarleiðbeiningar</string>
+    <string name="market_details_title">ROM-upplýsingar</string>
+    <string name="market_version">Útgáfa %1$s</string>
+    <string name="market_device">Tæki: %1$s</string>
+    <string name="market_source">Heimild: %1$s</string>
+    <string name="market_open_source">Opna heimildarsíðu</string>
+    <string name="market_install_notes">Uppsetningarleiðbeiningar</string>
+    <string name="market_install_generic">Sæktu ROM-pakkann fyrst og flyttu hann síðan inn sem fastbúnað á upphafsskjánum.</string>
+    <string name="market_files">Skrár</string>
+    <string name="market_mirror">Niðurhalsspegill</string>
+    <string name="market_load_more">Hlaða meira</string>
+    <string name="market_load_failed">Ekki tókst að hlaða inn sumum heimildum: %1$s</string>
+    <string name="market_retry">Reyna aftur</string>
+    <string name="market_no_roms">Engin ROM í boði núna.</string>
+    <string name="market_proxy">SourceForge-hröðun</string>
+    <string name="market_proxy_direct">Beint</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Opinbert</string>
+    <string name="market_status_community">Samfélag</string>
+    <string name="market_status_discontinued">Hætt</string>
+    <string name="market_downloads">%1$s niðurhal</string>
+</resources>

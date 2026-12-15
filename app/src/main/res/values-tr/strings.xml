@@ -229,27 +229,6 @@
     <string name="camera_permission_denied">Kamera izni reddedildi. ROM, ana makine kamerasına erişim olmadan açılacak; yeniden denemek için Android uygulama ayarlarından izin verin ve sanal makineyi tamamen yeniden başlatın.</string>
     <string name="vs_skip_setup">Kurulum sihirbazını atla</string>
     <string name="vs_skip_setup_sub">Bir sonraki tam açılışta kurulumu tamamlanmış olarak işaretler ve tanınan kurulum uygulamalarını devre dışı bırakır. Kapatmak, tamamlanmış kurulumu sıfırlamaz. OEM desteği değişebilir.</string>
-    <string name="catalog_title">ROM kataloğu</string>
-    <string name="catalog_open">ROM kataloğunu aç</string>
-    <string name="catalog_roms">ROM’lar</string>
-    <string name="catalog_source">Katalog kaynağı</string>
-    <string name="catalog_url">rom.list URL’si</string>
-    <string name="catalog_url_hint">HTTP veya HTTPS URL’si. HTTPS önerilir.</string>
-    <string name="catalog_reset_source">Varsayılan URL’yi geri yükle</string>
-    <string name="catalog_refresh">Yenile</string>
-    <string name="catalog_retry">Yeniden dene</string>
-    <string name="catalog_section_source">Bölüm kaynağını aç</string>
-    <string name="catalog_download_rom">%1$s indir</string>
-    <string name="catalog_back_sections">Bölümlere dön</string>
-    <string name="catalog_reported">ROM uyumluluk durumları uygulama tarafından doğrulanmaz.</string>
-    <string name="catalog_no_roms">Şu anda ROM yok.</string>
-    <string name="catalog_no_url">ROM indirme URL’si şu anda kullanılamıyor.</string>
-    <string name="catalog_status_unknown">Bilinmiyor</string>
-    <string name="catalog_status_no_boot">Açılmıyor</string>
-    <string name="catalog_status_issues">Açılıyor ama sorunlu</string>
-    <string name="catalog_status_works">Çalışıyor</string>
-    <string name="catalog_load_failed">Katalog yüklenemedi: %1$s</string>
-    <string name="catalog_warnings">Şu satırlarda geçersiz veya eksik katalog verisi var: %1$s</string>
     <string name="browser_unavailable">Bu bağlantıyı açacak bir tarayıcı yok.</string>
     <string name="m_minimize">Küçült</string>
     <string name="open_vm">Aç</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">HTTP hata ayıklayıcı</string>
     <string name="vs_skip_perm_wait">İzin denetleyicisini beklemeyi atla (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">ARM telefondaki x86 aygıt yazılımı için; izin denetleyicisi uygulaması 60 sn içinde yanıt veremeyecek kadar yavaş olduğunda ve system_server sonlandırıldığında (“Error granting/upgrading runtime permissions”). Aygıt yazılımının services.jar dosyasını yamalar; böylece önyükleme varsayılan çalışma zamanı izinlerini beklemez, önceden yüklü uygulamalar da bu izinleri önyüklemede almaz. dex2oat’ın yamalı jar’ı yeniden derlemesi engellenir. Kapatmak orijinal jar’ı geri yükler. Bir sonraki tam önyüklemede etkili olur.</string>
-    <string name="catalog_download_checking">Bağlantı denetleniyor…</string>
-    <string name="catalog_download_title">ROM indiriliyor</string>
-    <string name="catalog_download_failed">İndirme başarısız: %1$s</string>
+    <string name="market_download_checking">Bağlantı denetleniyor…</string>
+    <string name="market_download_title">ROM indiriliyor</string>
+    <string name="market_download_failed">İndirme başarısız: %1$s</string>
     <string name="al_title">Activity başlatıcı</string>
     <string name="m_activities">Activity başlatıcı</string>
     <string name="al_search_packages">Paketlerde ara</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">Activity bulunamadı</string>
     <string name="al_not_exported">dışa aktarılmamış</string>
     <string name="al_starting">%1$s başlatılıyor…</string>
-    <string name="catalog_share_rom">%1$s indirme bağlantısını paylaş</string>
     <string name="m_battery_old_note">Bu Android sürümü pili yalnızca açılırken okur. Ayarladığınız seviye ve şarj durumu kaydedilir ve sanal makinenin bir sonraki açılışında kullanılır.</string>
     <string name="vs_no_dex2oat">dex2oat’ı devre dışı bırak (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Uygulamalar ve sistem kodu konukta asla derlenmez: her dex2oat çalışması anında başarısız olur. Uyarı: bu, çökmelere, bozulmalara ve diğer istenmeyen davranışlara yol açabilir (uygulamalar yavaşlar, bazı cihaz yazılımları derleme olmadan açılmaz). Varsayılan olarak kapalı. Bir sonraki tam başlatmada uygulanır.</string>
@@ -737,10 +715,6 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
 
 

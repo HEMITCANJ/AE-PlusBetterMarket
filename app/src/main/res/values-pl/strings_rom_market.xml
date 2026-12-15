@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">Sklep z ROM-ami</string>
+    <string name="market_subtitle">Odkryj swój następny system</string>
+    <string name="market_open">Otwórz sklep z ROM-ami</string>
+    <string name="market_search_hint">Szukaj nazwy systemu</string>
+    <string name="market_all">Wszystkie</string>
+    <string name="market_all_systems">Wszystkie systemy</string>
+    <plurals name="market_rom_count">
+        <item quantity="one">%1$d ROM</item>
+        <item quantity="few">%1$d ROM</item>
+        <item quantity="many">%1$d ROM</item>
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Popularność</string>
+    <string name="market_sort_newest">Najnowsze</string>
+    <string name="market_sort_name">Nazwa</string>
+    <string name="market_sort_size">Rozmiar</string>
+    <string name="market_refresh">Odśwież</string>
+    <string name="market_download">Pobierz</string>
+    <string name="market_download_rom">Pobierz %1$s</string>
+    <string name="market_share_rom">Udostępnij link do %1$s</string>
+    <string name="market_details">Zobacz opis i instrukcję instalacji</string>
+    <string name="market_details_title">Szczegóły ROM</string>
+    <string name="market_version">Wersja %1$s</string>
+    <string name="market_device">Urządzenie: %1$s</string>
+    <string name="market_source">Źródło: %1$s</string>
+    <string name="market_open_source">Otwórz stronę źródła</string>
+    <string name="market_install_notes">Instrukcja instalacji</string>
+    <string name="market_install_generic">Najpierw pobierz pakiet ROM, a następnie zaimportuj go jako oprogramowanie na ekranie głównym.</string>
+    <string name="market_files">Pliki</string>
+    <string name="market_mirror">Serwer lustrzany</string>
+    <string name="market_load_more">Załaduj więcej</string>
+    <string name="market_load_failed">Nie udało się wczytać niektórych źródeł: %1$s</string>
+    <string name="market_retry">Spróbuj ponownie</string>
+    <string name="market_no_roms">Brak dostępnych ROM-ów.</string>
+    <string name="market_proxy">Przyspieszenie SourceForge</string>
+    <string name="market_proxy_direct">Bezpośrednio</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Oficjalny</string>
+    <string name="market_status_community">Społeczność</string>
+    <string name="market_status_discontinued">Porzucony</string>
+    <string name="market_downloads">Pobrań: %1$s</string>
+</resources>

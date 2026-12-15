@@ -279,31 +279,6 @@
     <string name="camera_permission_denied">Kameraga ruxsat rad etildi. ROM xost kamerasiga kirishsiz yuklanadi; Android ilova sozlamalarida ruxsat bering va qayta urinish uchun VM ni toʻliq qayta ishga tushiring.</string>
     <string name="vs_skip_setup">Sozlash ustasini oʻtkazib yuborish</string>
     <string name="vs_skip_setup_sub">Keyingi toʻliq yuklanishda sozlashni tugallangan deb belgilaydi va aniqlangan sozlash ilovalarini oʻchiradi. Oʻchirib qoʻyish tugallangan sozlashni bekor qilmaydi. OEM qoʻllab-quvvatlashi har xil boʻlishi mumkin.</string>
-    <string name="catalog_title">ROM katalogi</string>
-    <string name="catalog_open">ROM katalogini ochish</string>
-    <string name="catalog_roms">ROMlar</string>
-    <string name="catalog_source">Katalog manbasi</string>
-    <string name="catalog_url">rom.list manzili</string>
-    <string name="catalog_url_hint">HTTP yoki HTTPS URL. HTTPS tavsiya etiladi.</string>
-    <string name="catalog_reset_source">Standart URL ni tiklash</string>
-    <string name="catalog_refresh">Yangilash</string>
-    <string name="catalog_retry">Qayta urinish</string>
-    <string name="catalog_section_source">Boʻlim manbasini ochish</string>
-    <string name="catalog_download_rom">%1$s ni yuklab olish</string>
-    <string name="catalog_back_sections">Boʻlimlarga qaytish</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">ROM moslik holatlari ilova tomonidan tekshirilmaydi.</string>
-    <string name="catalog_no_roms">Hozircha ROMlar yoʻq.</string>
-    <string name="catalog_no_url">ROM yuklab olish URL hozir mavjud emas.</string>
-    <string name="catalog_status_unknown">Nomaʼlum</string>
-    <string name="catalog_status_no_boot">Yuklanmaydi</string>
-    <string name="catalog_status_issues">Yuklanadi, lekin muammolar bor</string>
-    <string name="catalog_status_works">Ishlaydi</string>
-    <string name="catalog_load_failed">Katalogni yuklab boʻlmadi: %1$s</string>
-    <string name="catalog_warnings">Katalog maʼlumotlari yaroqsiz yoki toʻliq emas, qatorlar: %1$s</string>
     <string name="browser_unavailable">Bu havolani ochish uchun brauzer mavjud emas.</string>
     <string name="m_minimize">Kichraytirish</string>
     <string name="boot_minimize">Yuklanish ekranini kichraytirish (qayta koʻrsatish uchun kapsulani bosing)</string>
@@ -532,9 +507,9 @@
     <string name="m_netdebug">HTTP nosozlagichi</string>
     <string name="vs_skip_perm_wait">Ruxsat boshqaruvchisini kutishni oʻtkazib yuborish (Android 10–13)</string>
     <string name="vs_skip_perm_wait_sub">ARM telefondagi x86 proshivka uchun: ruxsat boshqaruvchisi ilovasi 60 soniya ichida javob berolmaydigan darajada sekin boʻlib, system_server toʻxtatilganda (“Error granting/upgrading runtime permissions”). Proshivkaning services.jar faylini tuzatadi, shunda yuklash standart bajarilish vaqti ruxsatlari berilishini kutmaydi; oldindan oʻrnatilgan ilovalar bu ruxsatlarni yuklashda olmaydi. dex2oat tuzatilgan jar faylini qayta kompilyatsiya qila olmaydi. Oʻchirish asl jar faylini tiklaydi. Keyingi toʻliq yuklashda kuchga kiradi.</string>
-    <string name="catalog_download_checking">Havola tekshirilmoqda…</string>
-    <string name="catalog_download_title">ROM yuklab olinmoqda</string>
-    <string name="catalog_download_failed">Yuklab olib boʻlmadi: %1$s</string>
+    <string name="market_download_checking">Havola tekshirilmoqda…</string>
+    <string name="market_download_title">ROM yuklab olinmoqda</string>
+    <string name="market_download_failed">Yuklab olib boʻlmadi: %1$s</string>
     <string name="al_title">Activity ishga tushiruvchi</string>
     <string name="m_activities">Activity ishga tushiruvchi</string>
     <string name="al_search_packages">Paketlarni qidirish</string>
@@ -543,7 +518,6 @@
     <string name="al_no_activities">Activity topilmadi</string>
     <string name="al_not_exported">eksport qilinmagan</string>
     <string name="al_starting">%1$s ishga tushirilmoqda…</string>
-    <string name="catalog_share_rom">%1$s uchun yuklab olish havolasini ulashish</string>
     <string name="m_battery_old_note">Bu Android versiyasi batareyani faqat ishga tushirish paytida o’qiydi. Siz belgilagan daraja va quvvatlash holati saqlanadi va VM ning keyingi ishga tushirilishida ishlatiladi.</string>
     <string name="vs_no_dex2oat">dex2oat o’chirish (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Ilovalar va tizim kodi mehmonda hech qachon kompilyatsiya qilinmaydi: dex2oat ning har bir ishga tushirilishi darhol muvaffaqiyatsiz tugaydi. Ogohlantirish: bu qulflashlar, nosozliklar va boshqa kutilmagan xatti-harakatlarga olib kelishi mumkin (ilovalar sekin ishlaydi, ba’zi proshivkalar kompilyatsiyasiz yuklanmaydi). Standart bo’yicha o’chirilgan. Keyingi to’liq ishga tushirishda qo’llanadi.</string>
@@ -799,15 +773,10 @@
 
     <string name="m_install_abi_hint">Ilovaning native kutubxonalari (%1$s) bu tizimga mos emas, shuning uchun ishlamasligi mumkin.</string>
 
-    <string name="catalog_search">ROM qidirish</string>
 
-    <string name="catalog_search_hint">Nom, versiya, muallif, tavsif</string>
 
-    <string name="catalog_search_close">Qidiruvni yopish</string>
 
-    <string name="catalog_search_clear">Qidiruvni tozalash</string>
 
-    <string name="catalog_search_empty">Qidiruvingizga mos ROM yo\'q.</string>
 
     <string name="vmf_add_from_device">Qurilmadan fayl qo\'shish</string>
 
@@ -831,10 +800,6 @@
 
     <string name="vi_xperia_play_sub">Xperia Play slayder kalitini mehmon ichida ro\'yxatdan o\'tkazadi va navigatsiya panelida raqamli klaviaturani chiqarib-yig\'uvchi tugma qo\'shadi. Chiqarilgan holatda suzuvchi gamepad tugmalarini mehmonga yuboradi va proshivka slayderni ochiq ko\'radi (ekran qulfi chetlab o\'tiladi). Analog touchpadlar emulyatsiya qilinmaydi. Faqat R800 uchun; VM ni to\'liq qayta ishga tushirish kerak.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d natija</item>
-        <item quantity="other">%d natija</item>
-    </plurals>
 
     <string name="sk_help_4">⋮ menyusidan "Apparat tugmasini qo\'shish" ni tanlang: Back, Home, klaviatura, raqamli klaviatura, gamepad yoki S-Pen almashtirgichi. Ekran ostida sariq katak paydo bo\'ladi: uni rasmdagi tugma ustiga torting va o\'lchamini o\'zgartiring. VM da o\'sha joyga tegish tugmani bosadi va uning suzuvchi oynasi ko\'rinmaydi. Tanlash uchun katakka bosing, so\'ng "Tanlangan tugmani olib tashlash".</string>
 

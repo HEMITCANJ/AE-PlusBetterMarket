@@ -279,31 +279,6 @@
     <string name="camera_permission_denied">Kamera rugsady ret edildi. ROM host kamerasyna girelgesiz ýüklener; Android programma sazlamalarynda rugsat beriň we gaýtadan synanyşmak üçin VM-i doly täzeden başladyň.</string>
     <string name="vs_skip_setup">Gurnama ussasyny geç</string>
     <string name="vs_skip_setup_sub">Indiki doly ýüklenmede gurnamany tamamlandy diýip bellär we tanalan gurnama programmalaryny öçürer. Öçürmek tamamlanan gurnamany asyl ýagdaýyna getirmeýär. OEM goldawy tapawutly bolup biler.</string>
-    <string name="catalog_title">ROM katalogy</string>
-    <string name="catalog_open">ROM katalogyny aç</string>
-    <string name="catalog_roms">ROM-lar</string>
-    <string name="catalog_source">Katalog çeşmesi</string>
-    <string name="catalog_url">rom.list salgysy</string>
-    <string name="catalog_url_hint">HTTP ýa-da HTTPS URL. HTTPS maslahat berilýär.</string>
-    <string name="catalog_reset_source">Adaty URL-i dikelt</string>
-    <string name="catalog_refresh">Täzele</string>
-    <string name="catalog_retry">Gaýtadan synanyş</string>
-    <string name="catalog_section_source">Bölüm çeşmesini aç</string>
-    <string name="catalog_download_rom">%1$s ýükläp al</string>
-    <string name="catalog_back_sections">Bölümlere gaýt</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">ROM sazlaşyk ýagdaýlaryny programma barlamaýar.</string>
-    <string name="catalog_no_roms">Häzirlikçe ROM ýok.</string>
-    <string name="catalog_no_url">ROM ýükläp almak URL-i häzir elýeterli däl.</string>
-    <string name="catalog_status_unknown">Näbelli</string>
-    <string name="catalog_status_no_boot">Ýüklenmeýär</string>
-    <string name="catalog_status_issues">Ýüklenýär, ýöne meseleler bar</string>
-    <string name="catalog_status_works">Işleýär</string>
-    <string name="catalog_load_failed">Katalogy ýüklemek mümkin bolmady: %1$s</string>
-    <string name="catalog_warnings">Katalog maglumatlary nädogry ýa-da doly däl, setirler: %1$s</string>
     <string name="browser_unavailable">Bu salgyny açmak üçin brauzer elýeterli däl.</string>
     <string name="m_minimize">Kiçelt</string>
     <string name="boot_minimize">Ýüklenme ekranyny kiçelt (ýene görkezmek üçin tabletkany basyň)</string>
@@ -532,9 +507,9 @@
     <string name="m_netdebug">HTTP düzediji</string>
     <string name="vs_skip_perm_wait">Rugsat dolandyryjysyny garaşmagy geç (Android 10–13)</string>
     <string name="vs_skip_perm_wait_sub">ARM telefonyndaky x86 programma üpjünçiligi üçin: rugsat dolandyryjysy programmasy 60 s içinde jogap bermek üçin gaty haýal bolup, system_server togtadylanda (“Error granting/upgrading runtime permissions”). Programma üpjünçiliginiň services.jar faýlyny ýamaýar, şeýdip ýüklenme adaty işleýiş wagty rugsatlarynyň berilmegine garaşmaýar; öňünden guralan programmalar bu rugsatlary ýüklenmede almaýar. dex2oat ýamalan jar faýlyny gaýtadan kompilirlemekden saklanýar. Öçürmek asyl jar faýlyny dikeldýär. Indiki doly ýüklenmede güýje girýär.</string>
-    <string name="catalog_download_checking">Baglanyşyk barlanýar…</string>
-    <string name="catalog_download_title">ROM ýüklenýär</string>
-    <string name="catalog_download_failed">Ýüklemek şowsuz boldy: %1$s</string>
+    <string name="market_download_checking">Baglanyşyk barlanýar…</string>
+    <string name="market_download_title">ROM ýüklenýär</string>
+    <string name="market_download_failed">Ýüklemek şowsuz boldy: %1$s</string>
     <string name="al_title">Activity başlatyjy</string>
     <string name="m_activities">Activity başlatyjy</string>
     <string name="al_search_packages">Paketleri gözle</string>
@@ -543,7 +518,6 @@
     <string name="al_no_activities">Activity tapylmady</string>
     <string name="al_not_exported">eksport edilmedik</string>
     <string name="al_starting">%1$s başladylýar…</string>
-    <string name="catalog_share_rom">%1$s üçin göçürme baglanyşyny paýlaş</string>
     <string name="m_battery_old_note">Bu Android wersiýasy batareýany diňe başlanýarka okýar. Sazlanan derejä we zaryad ýagdaýy ýatda saklanýar we VM-iň indiki başlanyşynda ulanylýar.</string>
     <string name="vs_no_dex2oat">dex2oat öçür (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Programmalar we ulgam kody myhmonda hiç wagt kompillelenýär: dex2oat-yň her bir işe girizişi derrew şowsuz gutarýar. Duýduryş: bu döwülmelere, näsazlyklara we beýleki islenmedik hereketlere sebäp bolup biler (programmalar haýal işleýär, käbir firmware kompillesiz başlanmaýar). Standart boýunça öçürilen. Indiki doly başlatmakda giltutarýar.</string>
@@ -799,15 +773,10 @@
 
     <string name="m_install_abi_hint">Programyň native kitaphanalary (%1$s) bu sistema laýyk däl, şonuň üçin işlemäp biler.</string>
 
-    <string name="catalog_search">ROM gözlemek</string>
 
-    <string name="catalog_search_hint">At, wersiýa, awtor, düşündiriş</string>
 
-    <string name="catalog_search_close">Gözlegi ýap</string>
 
-    <string name="catalog_search_clear">Gözlegi arassala</string>
 
-    <string name="catalog_search_empty">Gözlegiňize gabat gelýän ROM ýok.</string>
 
     <string name="vmf_add_from_device">Enjamdan faýl goşmak</string>
 
@@ -831,10 +800,6 @@
 
     <string name="vi_xperia_play_sub">Xperia Play süýrüji geçirijisini myhmanda hasaba alýar we nawigasiýa panelinde san klawiaturasyny çykarýan-içerýän düwme goşýar. Çykarylan mahaly ýüzýän oýun pulty düwmelerini myhmana iberýär we proşiwka süýrüjini açyk görýär (ekran gulpy aýlanyp geçilýär). Analol touchpad-ler emulirlenmeýär. Diňe R800 üçin; VM-i doly täzeden açmak gerek.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d netije</item>
-        <item quantity="other">%d netije</item>
-    </plurals>
 
     <string name="sk_help_4">⋮ menýusyndan "Apparat düwmesi goşmak" saýlaň: Back, Home, klawiatura, san klawiaturasy, oýun pulty ýa-da S-Pen açary. Ekranyň aşagynda sary kutu peýda bolýar: ony suratdaky düwmäniň üstüne süýräň we ölçegini üýtgediň. VM-de şol ýere degmek düwmäni basýar we onuň ýüzýän penjiresi görünmeýär. Saýlamak üçin kuta basyň, soň "Saýlanan düwmäni aýyrmak".</string>
 

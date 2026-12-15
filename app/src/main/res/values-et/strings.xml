@@ -278,31 +278,6 @@
     <string name="camera_permission_denied">Kaamera luba keelati. ROM käivitub ilma juurdepääsuta hosti kaamerale; andke luba Androidi rakenduste seadetes ja taaskäivitage virtuaalmasin täielikult, et uuesti proovida.</string>
     <string name="vs_skip_setup">Jäta seadistusviisard vahele</string>
     <string name="vs_skip_setup_sub">Märgib seadistuse lõpetatuks ja keelab järgmisel täielikul käivitusel tuvastatud seadistusrakendused. Väljalülitamine ei lähtesta lõpetatud seadistust. Tootjate tugi võib erineda.</string>
-    <string name="catalog_title">ROM-ide kataloog</string>
-    <string name="catalog_open">Ava ROM-ide kataloog</string>
-    <string name="catalog_roms">ROM-id</string>
-    <string name="catalog_source">Kataloogi allikas</string>
-    <string name="catalog_url">rom.list URL</string>
-    <string name="catalog_url_hint">HTTP või HTTPS URL. Soovitatav on HTTPS.</string>
-    <string name="catalog_reset_source">Taasta vaike-URL</string>
-    <string name="catalog_refresh">Värskenda</string>
-    <string name="catalog_retry">Proovi uuesti</string>
-    <string name="catalog_section_source">Ava jaotise allikas</string>
-    <string name="catalog_download_rom">Laadi alla %1$s</string>
-    <string name="catalog_back_sections">Tagasi jaotiste juurde</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM-i</item>
-    </plurals>
-    <string name="catalog_reported">Rakendus ei kontrolli ROM-ide ühilduvusstaatust.</string>
-    <string name="catalog_no_roms">Praegu ROM-e pole.</string>
-    <string name="catalog_no_url">ROM-i allalaadimise URL pole praegu saadaval.</string>
-    <string name="catalog_status_unknown">Teadmata</string>
-    <string name="catalog_status_no_boot">Ei käivitu</string>
-    <string name="catalog_status_issues">Käivitub, kuid probleemidega</string>
-    <string name="catalog_status_works">Töötab</string>
-    <string name="catalog_load_failed">Kataloogi laadimine ebaõnnestus: %1$s</string>
-    <string name="catalog_warnings">Kehtetud või mittetäielikud kataloogiandmed ridades: %1$s</string>
     <string name="browser_unavailable">Selle lingi avamiseks pole brauserit.</string>
     <string name="m_minimize">Minimeeri</string>
     <string name="boot_minimize">Minimeeri käivituskuva (puudutage pilli, et see uuesti näidata)</string>
@@ -529,9 +504,9 @@
     <string name="m_netdebug">HTTP-silur</string>
     <string name="vs_skip_perm_wait">Jäta lubade kontrolleri ootamine vahele (Android 10–13)</string>
     <string name="vs_skip_perm_wait_sub">x86 püsivara jaoks ARM-telefonis, kus lubade kontrolleri rakendus on liiga aeglane, et 60 s jooksul vastata, ja system_server lõpetatakse („Error granting/upgrading runtime permissions”). Paigab püsivara services.jar-i nii, et käivitus ei ootaks vaikimisi käitusaegseid lube; eelinstallitud rakendused ei saa neid lube siis käivitusel. dex2oat-i takistatakse paigatud jar-i uuesti kompileerimast. Väljalülitamine taastab algse jar-i. Rakendub järgmisel täielikul käivitusel.</string>
-    <string name="catalog_download_checking">Lingi kontrollimine…</string>
-    <string name="catalog_download_title">ROM-i allalaadimine</string>
-    <string name="catalog_download_failed">Allalaadimine ebaõnnestus: %1$s</string>
+    <string name="market_download_checking">Lingi kontrollimine…</string>
+    <string name="market_download_title">ROM-i allalaadimine</string>
+    <string name="market_download_failed">Allalaadimine ebaõnnestus: %1$s</string>
     <string name="al_title">Activity käivitaja</string>
     <string name="m_activities">Activity käivitaja</string>
     <string name="al_search_packages">Otsi pakette</string>
@@ -540,7 +515,6 @@
     <string name="al_no_activities">Activity-sid ei leitud</string>
     <string name="al_not_exported">pole eksportitud</string>
     <string name="al_starting">Käivitatakse %1$s…</string>
-    <string name="catalog_share_rom">Jaga %1$s allalaadimise linki</string>
     <string name="m_battery_old_note">See Androidi versioon loeb akut ainult käivitumise ajal. Sinu määratud tase ja laadimisolek salvestatakse ja kasutatakse VM-i järgmisel käivitumisel.</string>
     <string name="vs_no_dex2oat">Keela dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Rakendusi ja süsteemikoodi külalises kunagi ei kompileerita: iga dex2oat-i käivitamine nurjub kohe. Hoiatus: see võib põhjustada krahhe, vigu ja muud tahtmatut käitumist (rakendused töötavad aeglasemalt, mõni firmware ei käivitu kompileerimiseta). Vaikimisi keelatud. Rakendub järgmisel täiel käivitusel.</string>
@@ -796,15 +770,10 @@
 
     <string name="m_install_abi_hint">Rakenduse natiivsed teegid (%1$s) ei sobi selle süsteemiga, seega ei pruugi see töötada.</string>
 
-    <string name="catalog_search">Otsi ROM-e</string>
 
-    <string name="catalog_search_hint">Nimi, versioon, autor, kirjeldus</string>
 
-    <string name="catalog_search_close">Sulge otsing</string>
 
-    <string name="catalog_search_clear">Tühjenda otsing</string>
 
-    <string name="catalog_search_empty">Ükski ROM ei vasta sinu otsingule.</string>
 
     <string name="vmf_add_from_device">Lisa fail seadmest</string>
 
@@ -828,10 +797,6 @@
 
     <string name="vi_xperia_play_sub">Registreerib külalises Xperia Play liuglüliti ja lisab navigeerimisribale nupu, mis lükkab klahvistiku välja ja sisse. Kui see on väljas, saadab ujuv mängupult (D-pad, Rist, Ring, Ruut, Kolmnurk, L, R, Start, Select, Menu, Play) oma klahvid külalisele ning püsivara näeb liuguri avatuna (ekraanilukk jäetakse vahele). Analoogpuuteplaate ei emuleerita. Ainult R800 masinale (R800i, R800a, R800at, R800x); vajab virtuaalmasina täielikku taaskäivitamist.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d tulemus</item>
-        <item quantity="other">%d tulemust</item>
-    </plurals>
 
     <string name="sk_help_4">Menüü ⋮ › „Lisa riistvaraklahv“: vali Tagasi, Avaleht, klaviatuuri, numbriklaviatuuri või mängupuldi klahv või S-Peni lüliti. Ekraani alla ilmub kollane kast: lohista see pildil olevale nupule ja muuda selle suurust. Selle koha puudutamine virtuaalmasinas vajutab klahvi ning selle ujuvat akent enam ei kuvata. Kasti valimiseks puuduta seda, kustutamiseks kasuta „Eemalda valitud klahv“.</string>
 

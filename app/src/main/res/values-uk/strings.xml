@@ -233,27 +233,6 @@
     <string name="camera_permission_denied">Дозвіл на камеру відхилено. ROM завантажиться без доступу до камери хоста; надайте дозвіл у налаштуваннях застосунку Android і повністю перезапустіть ВМ, щоб спробувати знову.</string>
     <string name="vs_skip_setup">Пропустити майстер налаштування</string>
     <string name="vs_skip_setup_sub">Позначити налаштування завершеним і вимкнути розпізнані застосунки налаштування під час наступного повного завантаження. Вимкнення не скасовує вже завершене налаштування. Підтримка OEM може відрізнятися.</string>
-    <string name="catalog_title">Каталог ROM</string>
-    <string name="catalog_open">Відкрити каталог ROM</string>
-    <string name="catalog_roms">ROM</string>
-    <string name="catalog_source">Джерело каталогу</string>
-    <string name="catalog_url">URL rom.list</string>
-    <string name="catalog_url_hint">URL-адреса HTTP або HTTPS. Рекомендовано HTTPS.</string>
-    <string name="catalog_reset_source">Відновити URL за замовчуванням</string>
-    <string name="catalog_refresh">Оновити</string>
-    <string name="catalog_retry">Повторити</string>
-    <string name="catalog_section_source">Відкрити джерело розділу</string>
-    <string name="catalog_download_rom">Завантажити %1$s</string>
-    <string name="catalog_back_sections">Назад до розділів</string>
-    <string name="catalog_reported">Статуси сумісності ROM не перевіряються застосунком.</string>
-    <string name="catalog_no_roms">Наразі немає ROM.</string>
-    <string name="catalog_no_url">Посилання для завантаження ROM наразі недоступне.</string>
-    <string name="catalog_status_unknown">Невідомо</string>
-    <string name="catalog_status_no_boot">Не завантажується</string>
-    <string name="catalog_status_issues">Завантажується, але з проблемами</string>
-    <string name="catalog_status_works">Працює</string>
-    <string name="catalog_load_failed">Не вдалося завантажити каталог: %1$s</string>
-    <string name="catalog_warnings">Недійсні або неповні дані каталогу в рядках: %1$s</string>
     <string name="browser_unavailable">Немає браузера, щоб відкрити це посилання.</string>
     <string name="m_minimize">Згорнути</string>
     <string name="open_vm">Відкрити</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">HTTP-налагоджувач</string>
     <string name="vs_skip_perm_wait">Не чекати на контролер дозволів (Android 10–13)</string>
     <string name="vs_skip_perm_wait_sub">Для прошивки x86 на ARM-телефоні, де застосунок контролера дозволів відповідає надто повільно (понад 60 с) і system_server завершується («Error granting/upgrading runtime permissions»). Змінює services.jar прошивки, щоб завантаження не чекало на видачу стандартних дозволів часу виконання; попередньо встановлені застосунки тоді не отримують ці дозволи під час завантаження. dex2oat не дає перекомпілювати змінений jar. Вимкнення відновлює початковий jar. Набуває чинності під час наступного повного завантаження.</string>
-    <string name="catalog_download_checking">Перевірка посилання…</string>
-    <string name="catalog_download_title">Завантаження ROM</string>
-    <string name="catalog_download_failed">Не вдалося завантажити: %1$s</string>
+    <string name="market_download_checking">Перевірка посилання…</string>
+    <string name="market_download_title">Завантаження ROM</string>
+    <string name="market_download_failed">Не вдалося завантажити: %1$s</string>
     <string name="al_title">Запускач Activity</string>
     <string name="m_activities">Запускач Activity</string>
     <string name="al_search_packages">Пошук пакетів</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">Activity не знайдено</string>
     <string name="al_not_exported">не експортовано</string>
     <string name="al_starting">Запускається %1$s…</string>
-    <string name="catalog_share_rom">Поділитися посиланням для завантаження %1$s</string>
     <string name="m_battery_old_note">Ця версія Android зчитує батарею лише під час запуску. Задані вами рівень та стан заряджання зберігаються й використовуються під час наступного запуску VM.</string>
     <string name="vs_no_dex2oat">Вимкнути dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Програми та системний код ніколи не компілюються в гостьовій системі: кожен запуск dex2oat одразу зазнає невдачі. Увага: можливі збої, дефекти зображення та інша непередбачувана поведінка (програми працюють повільніше, деякі прошивки не завантажуються без компіляції). Типово вимкнено. Застосовується при наступному повному запуску.</string>
@@ -737,10 +715,6 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
 
 

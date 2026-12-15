@@ -34,7 +34,7 @@ import androidx.compose.material.icons.rounded.CreateNewFolder
 import androidx.compose.material.icons.rounded.FileOpen
 import androidx.compose.material.icons.rounded.FolderOpen
 import androidx.compose.material.icons.rounded.Inventory2
-import androidx.compose.material.icons.rounded.List
+import androidx.compose.material.icons.rounded.Storefront
 import androidx.compose.material.icons.rounded.MoreVert
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Tune
@@ -195,7 +195,7 @@ fun MachineCard(
 
 /** "+": an M3 Expressive FAB menu — import a firmware file, open the firmware library, or make a folder. */
 @Composable
-fun HomeFab(expanded: Boolean, onToggle: (Boolean) -> Unit, onImport: () -> Unit, onCatalog: () -> Unit, onLibrary: () -> Unit, onNewFolder: () -> Unit) {
+fun HomeFab(expanded: Boolean, onToggle: (Boolean) -> Unit, onImport: () -> Unit, onMarket: () -> Unit, onLibrary: () -> Unit, onNewFolder: () -> Unit) {
     FloatingActionButtonMenu(
         expanded = expanded,
         button = {
@@ -207,8 +207,8 @@ fun HomeFab(expanded: Boolean, onToggle: (Boolean) -> Unit, onImport: () -> Unit
     ) {
         FloatingActionButtonMenuItem(onClick = { onToggle(false); onImport() }, icon = { Icon(Icons.Rounded.FileOpen, null) },
             text = { Text(stringResource(R.string.add_import)) })
-        FloatingActionButtonMenuItem(onClick = { onToggle(false); onCatalog() }, icon = { Icon(Icons.Rounded.List, null) },
-            text = { Text(stringResource(R.string.catalog_title)) })
+        FloatingActionButtonMenuItem(onClick = { onToggle(false); onMarket() }, icon = { Icon(Icons.Rounded.Storefront, null) },
+            text = { Text(stringResource(R.string.market_title)) })
         FloatingActionButtonMenuItem(onClick = { onToggle(false); onLibrary() }, icon = { Icon(Icons.Rounded.Inventory2, null) },
             text = { Text(stringResource(R.string.lib_title)) })
         FloatingActionButtonMenuItem(onClick = { onToggle(false); onNewFolder() }, icon = { Icon(Icons.Rounded.CreateNewFolder, null) },

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM-маркет</string>
+    <string name="market_subtitle">Знайдіть свою наступну систему</string>
+    <string name="market_open">Відкрити ROM-маркет</string>
+    <string name="market_search_hint">Пошук за назвою системи</string>
+    <string name="market_all">Усі</string>
+    <string name="market_all_systems">Усі системи</string>
+    <plurals name="market_rom_count">
+        <item quantity="one">%1$d ROM</item>
+        <item quantity="few">%1$d ROM</item>
+        <item quantity="many">%1$d ROM</item>
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Популярність</string>
+    <string name="market_sort_newest">Найновіші</string>
+    <string name="market_sort_name">Назва</string>
+    <string name="market_sort_size">Розмір</string>
+    <string name="market_refresh">Оновити</string>
+    <string name="market_download">Завантажити</string>
+    <string name="market_download_rom">Завантажити %1$s</string>
+    <string name="market_share_rom">Поділитися посиланням на %1$s</string>
+    <string name="market_details">Опис і встановлення</string>
+    <string name="market_details_title">Відомості про ROM</string>
+    <string name="market_version">Версія %1$s</string>
+    <string name="market_device">Пристрій: %1$s</string>
+    <string name="market_source">Джерело: %1$s</string>
+    <string name="market_open_source">Відкрити сторінку джерела</string>
+    <string name="market_install_notes">Встановлення</string>
+    <string name="market_install_generic">Спочатку завантажте пакет ROM, потім імпортуйте його як мікропрограму на головному екрані.</string>
+    <string name="market_files">Файли</string>
+    <string name="market_mirror">Дзеркало завантаження</string>
+    <string name="market_load_more">Показати ще</string>
+    <string name="market_load_failed">Не вдалося завантажити деякі джерела: %1$s</string>
+    <string name="market_retry">Повторити</string>
+    <string name="market_no_roms">Зараз немає доступних ROM.</string>
+    <string name="market_proxy">Прискорення SourceForge</string>
+    <string name="market_proxy_direct">Напряму</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Офіційний</string>
+    <string name="market_status_community">Спільнота</string>
+    <string name="market_status_discontinued">Припинено</string>
+    <string name="market_downloads">Завантажень: %1$s</string>
+</resources>

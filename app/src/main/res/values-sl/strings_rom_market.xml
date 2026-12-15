@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM tržnica</string>
+    <string name="market_subtitle">Odkrijte svoj naslednji sistem</string>
+    <string name="market_open">Odpri ROM tržnico</string>
+    <string name="market_search_hint">Iskanje imena sistema</string>
+    <string name="market_all">Vsi</string>
+    <string name="market_all_systems">Vsi sistemi</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Priljubljenost</string>
+    <string name="market_sort_newest">Najnovejše</string>
+    <string name="market_sort_name">Ime</string>
+    <string name="market_sort_size">Velikost</string>
+    <string name="market_refresh">Osveži</string>
+    <string name="market_download">Prenesi</string>
+    <string name="market_download_rom">Prenesi %1$s</string>
+    <string name="market_share_rom">Deli povezavo za %1$s</string>
+    <string name="market_details">Oglejte si uvod in navodila za namestitev</string>
+    <string name="market_details_title">Podrobnosti ROM</string>
+    <string name="market_version">Različica %1$s</string>
+    <string name="market_device">Naprava: %1$s</string>
+    <string name="market_source">Vir: %1$s</string>
+    <string name="market_open_source">Odpri stran vira</string>
+    <string name="market_install_notes">Navodila za namestitev</string>
+    <string name="market_install_generic">Najprej prenesite paket ROM, nato ga uvozite kot vdelano programsko opremo na začetnem zaslonu.</string>
+    <string name="market_files">Datoteke</string>
+    <string name="market_mirror">Zrcalo za prenos</string>
+    <string name="market_load_more">Naloži več</string>
+    <string name="market_load_failed">Nekaterih virov ni bilo mogoče naložiti: %1$s</string>
+    <string name="market_retry">Poskusi znova</string>
+    <string name="market_no_roms">Trenutno ni na voljo ROM-ov.</string>
+    <string name="market_proxy">Pospešitev SourceForge</string>
+    <string name="market_proxy_direct">Neposredno</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Uradno</string>
+    <string name="market_status_community">Skupnost</string>
+    <string name="market_status_discontinued">Ukinjeno</string>
+    <string name="market_downloads">%1$s prenosov</string>
+</resources>

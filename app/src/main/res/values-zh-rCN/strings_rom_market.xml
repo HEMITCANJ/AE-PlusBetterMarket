@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM 市场</string>
+    <string name="market_subtitle">发现你的下一个系统</string>
+    <string name="market_open">打开 ROM 市场</string>
+    <string name="market_search_hint">搜索系统名称</string>
+    <string name="market_all">全部</string>
+    <string name="market_all_systems">全部系统</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d 个 ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">热度</string>
+    <string name="market_sort_newest">最新</string>
+    <string name="market_sort_name">名称</string>
+    <string name="market_sort_size">大小</string>
+    <string name="market_refresh">刷新</string>
+    <string name="market_download">下载</string>
+    <string name="market_download_rom">下载 %1$s</string>
+    <string name="market_share_rom">分享 %1$s 的下载链接</string>
+    <string name="market_details">查看介绍与安装说明</string>
+    <string name="market_details_title">ROM 详情</string>
+    <string name="market_version">版本 %1$s</string>
+    <string name="market_device">设备：%1$s</string>
+    <string name="market_source">来源：%1$s</string>
+    <string name="market_open_source">打开来源页面</string>
+    <string name="market_install_notes">安装说明</string>
+    <string name="market_install_generic">先下载 ROM 包，再回到主页将其作为固件导入。</string>
+    <string name="market_files">文件列表</string>
+    <string name="market_mirror">下载镜像</string>
+    <string name="market_load_more">加载更多</string>
+    <string name="market_load_failed">部分来源加载失败：%1$s</string>
+    <string name="market_retry">重试</string>
+    <string name="market_no_roms">暂时没有可用的 ROM。</string>
+    <string name="market_proxy">SourceForge 加速</string>
+    <string name="market_proxy_direct">直连</string>
+    <string name="market_proxy_v6">gh-proxy V6 加速</string>
+    <string name="market_proxy_cdn">gh-proxy 自建站台加速</string>
+    <string name="market_status_official">官方</string>
+    <string name="market_status_community">社区</string>
+    <string name="market_status_discontinued">已停止维护</string>
+    <string name="market_downloads">%s 次下载</string>
+</resources>

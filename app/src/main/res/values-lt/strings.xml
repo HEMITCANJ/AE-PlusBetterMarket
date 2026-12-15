@@ -278,33 +278,6 @@
     <string name="camera_permission_denied">Kameros leidimas atmestas. ROM bus paleistas be prieigos prie šeimininko kameros; suteikite leidimą „Android“ programų nustatymuose ir visiškai iš naujo paleiskite virtualią mašiną, kad bandytumėte dar kartą.</string>
     <string name="vs_skip_setup">Praleisti sąrankos vedlį</string>
     <string name="vs_skip_setup_sub">Pažymi sąranką kaip baigtą ir kitą kartą visiškai paleidus išjungia atpažintas sąrankos programas. Išjungus baigta sąranka neatkuriama. Gamintojų palaikymas gali skirtis.</string>
-    <string name="catalog_title">ROM katalogas</string>
-    <string name="catalog_open">Atidaryti ROM katalogą</string>
-    <string name="catalog_roms">ROM</string>
-    <string name="catalog_source">Katalogo šaltinis</string>
-    <string name="catalog_url">rom.list URL</string>
-    <string name="catalog_url_hint">HTTP arba HTTPS URL. Rekomenduojama HTTPS.</string>
-    <string name="catalog_reset_source">Atkurti numatytąjį URL</string>
-    <string name="catalog_refresh">Atnaujinti</string>
-    <string name="catalog_retry">Bandyti dar kartą</string>
-    <string name="catalog_section_source">Atidaryti skyriaus šaltinį</string>
-    <string name="catalog_download_rom">Atsisiųsti %1$s</string>
-    <string name="catalog_back_sections">Atgal į skyrius</string>
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="few">%1$d ROM</item>
-        <item quantity="many">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
-    <string name="catalog_reported">Programa netikrina ROM suderinamumo būsenų.</string>
-    <string name="catalog_no_roms">Šiuo metu ROM nėra.</string>
-    <string name="catalog_no_url">ROM atsisiuntimo URL šiuo metu nepasiekiamas.</string>
-    <string name="catalog_status_unknown">Nežinoma</string>
-    <string name="catalog_status_no_boot">Nepasileidžia</string>
-    <string name="catalog_status_issues">Pasileidžia, bet su problemomis</string>
-    <string name="catalog_status_works">Veikia</string>
-    <string name="catalog_load_failed">Nepavyko įkelti katalogo: %1$s</string>
-    <string name="catalog_warnings">Netinkami arba neišsamūs katalogo duomenys eilutėse: %1$s</string>
     <string name="browser_unavailable">Nėra naršyklės šiai nuorodai atidaryti.</string>
     <string name="m_minimize">Sutraukti</string>
     <string name="boot_minimize">Sutraukti paleidimo ekraną (palieskite piliulę, kad vėl jį parodytumėte)</string>
@@ -533,9 +506,9 @@
     <string name="m_netdebug">HTTP derintuvas</string>
     <string name="vs_skip_perm_wait">Praleisti leidimų valdiklio laukimą („Android 10–13“)</string>
     <string name="vs_skip_perm_wait_sub">Skirta x86 programinei įrangai ARM telefone, kai leidimų valdiklio programa per lėta, kad atsakytų per 60 s, ir „system_server“ nutraukiamas („Error granting/upgrading runtime permissions“). Pataiso programinės įrangos „services.jar“, kad paleidimas nelauktų numatytųjų vykdymo laiko leidimų suteikimo; iš anksto įdiegtos programos tada paleidžiant tų leidimų negauna. „dex2oat“ neleidžiama iš naujo kompiliuoti pataisyto jar failo. Išjungus atkuriamas originalus jar failas. Įsigalioja kitą kartą visiškai paleidus.</string>
-    <string name="catalog_download_checking">Tikrinama nuoroda…</string>
-    <string name="catalog_download_title">Atsisiunčiamas ROM</string>
-    <string name="catalog_download_failed">Atsisiųsti nepavyko: %1$s</string>
+    <string name="market_download_checking">Tikrinama nuoroda…</string>
+    <string name="market_download_title">Atsisiunčiamas ROM</string>
+    <string name="market_download_failed">Atsisiųsti nepavyko: %1$s</string>
     <string name="al_title">Activity paleidėjas</string>
     <string name="m_activities">Activity paleidėjas</string>
     <string name="al_search_packages">Ieškoti paketų</string>
@@ -544,7 +517,6 @@
     <string name="al_no_activities">Activity nerasta</string>
     <string name="al_not_exported">neeksportuota</string>
     <string name="al_starting">Paleidžiama %1$s…</string>
-    <string name="catalog_share_rom">Bendrinti %1$s atsisiuntimo nuorodą</string>
     <string name="m_battery_old_note">Ši Android versija akumuliatorių skaito tik paleidimo metu. Jūsų nustatytas lygis ir įkrovos būsena išsaugomi ir naudojami kitą kartą paleidus VM.</string>
     <string name="vs_no_dex2oat">Išjungti dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Programos ir sistemos kodas svečio sistemoje niekada nekompiliuojami: kiekvienas dex2oat paleidimas iškart nepavyksta. Įspėjimas: tai gali sukelti gedimus, vizualius trikdžius ir kitą nepageidaujamą elgesį (programos veikia lėčiau, kai kurios firmware nepaleidžiamos be kompiliavimo). Pagal numatymą išjungta. Įsigalioja kitą kartą paleidus iš naujo.</string>
@@ -800,15 +772,10 @@
 
     <string name="m_install_abi_hint">Programos vietinės bibliotekos (%1$s) neatitinka šios sistemos, todėl ji gali neveikti.</string>
 
-    <string name="catalog_search">Ieškoti ROM</string>
 
-    <string name="catalog_search_hint">Pavadinimas, versija, autorius, aprašymas</string>
 
-    <string name="catalog_search_close">Uždaryti paiešką</string>
 
-    <string name="catalog_search_clear">Išvalyti paiešką</string>
 
-    <string name="catalog_search_empty">Joks ROM neatitinka paieškos.</string>
 
     <string name="vmf_add_from_device">Pridėti failą iš įrenginio</string>
 
@@ -832,10 +799,6 @@
 
     <string name="vi_xperia_play_sub">Užregistruoja Xperia Play slankiklio jungiklį svečio viduje ir prideda navigacijos juostoje mygtuką, kuris išstumia ir įstumia skaičių klaviatūrą. Kol ji išstumta, slankusis žaidimų pultas siunčia savo klavišus svečiui ir programinė įranga mato slankiklį atidarytą (spyną apeinama). Analoginiai jutikliniai kilimėliai nemodeliuojami. Tik R800; reikia visiško VM perkrovimo.</string>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d rezultatas</item>
-        <item quantity="other">%d rezultatų</item>
-    </plurals>
 
     <string name="sk_help_4">⋮ meniu pasirinkite „Pridėti aparatinės įrangos klavišą“: Back, Home, klaviatūra, skaičių klaviatūra, žaidimų pultas arba S-Pen jungiklis. Po ekranu atsiranda geltonas rėmelis: tempkite jį ant paveikslėlyje esančio mygtuko ir pakeiskite dydį. Palietus tą vietą VM, paspaudžiamas klavišas, o jo slankusis langas nerodomas. Bakstelėkite rėmelį, kad pasirinktumėte, tada „Pašalinti pasirinktą klavišą“.</string>
 

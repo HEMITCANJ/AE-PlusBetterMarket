@@ -115,7 +115,7 @@ import app.aemu.AppPrefs
 import app.aemu.R
 import androidx.compose.ui.res.stringResource
 import androidx.compose.material.icons.rounded.Settings
-import androidx.compose.material.icons.rounded.List
+import androidx.compose.material.icons.rounded.Storefront
 import android.content.Context
 import androidx.compose.foundation.border
 import androidx.compose.foundation.lazy.grid.GridItemSpan
@@ -315,8 +315,8 @@ fun Library(model: LibraryModel) {
             LargeFlexibleTopAppBar(
                 title = { SunsetTitle() },
                 actions = {
-                    IconButton(onClick = { ctx.startActivity(Intent(ctx, RomCatalogActivity::class.java)) }) {
-                        Icon(Icons.Rounded.List, stringResource(R.string.catalog_title))
+                    IconButton(onClick = { ctx.startActivity(Intent(ctx, RomMarketActivity::class.java)) }) {
+                        Icon(Icons.Rounded.Storefront, stringResource(R.string.market_title))
                     }
                     IconButton(onClick = { help = true }) { Icon(Icons.Rounded.Info, stringResource(R.string.help)) }
                     IconButton(onClick = { ctx.startActivity(Intent(ctx, AppSettingsActivity::class.java)) }) { Icon(Icons.Rounded.Settings, stringResource(R.string.settings)) } },
@@ -326,7 +326,7 @@ fun Library(model: LibraryModel) {
         floatingActionButton = {
             if (newHome) HomeFab(expanded = addMenu, onToggle = { addMenu = it },
                 onImport = { pick.launch(arrayOf("*/*")) },
-                onCatalog = { ctx.startActivity(Intent(ctx, RomCatalogActivity::class.java)) },
+                onMarket = { ctx.startActivity(Intent(ctx, RomMarketActivity::class.java)) },
                 onLibrary = { library = true }, onNewFolder = { openNewFolder() })
             else ExtendedFloatingActionButton(
                 onClick = { if (images.isEmpty()) pick.launch(arrayOf("*/*")) else addMenu = true },
@@ -562,7 +562,7 @@ fun Library(model: LibraryModel) {
     if (help) HelpDialog(onDismiss = { help = false })
     if (!newHome && addMenu) AddSheet(images, onDismiss = { addMenu = false },
         onImport = { addMenu = false; pick.launch(arrayOf("*/*")) },
-        onCatalog = { addMenu = false; ctx.startActivity(Intent(ctx, RomCatalogActivity::class.java)) },
+        onMarket = { addMenu = false; ctx.startActivity(Intent(ctx, RomMarketActivity::class.java)) },
         onContainer = { addMenu = false; containerFrom = it },
         onNewFolder = { addMenu = false; openNewFolder() })
     if (newHome && library) LibrarySheet(images.filter { it.baseId.isEmpty() }, onDismiss = { library = false },
@@ -590,7 +590,7 @@ fun Library(model: LibraryModel) {
 /** The classic "+" menu: a firmware file, or a new container of a firmware already here. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun AddSheet(images: List<GuestImage>, onDismiss: () -> Unit, onImport: () -> Unit, onCatalog: () -> Unit, onContainer: (GuestImage) -> Unit, onNewFolder: (() -> Unit)? = null) {
+private fun AddSheet(images: List<GuestImage>, onDismiss: () -> Unit, onImport: () -> Unit, onMarket: () -> Unit, onContainer: (GuestImage) -> Unit, onNewFolder: (() -> Unit)? = null) {
     // Modified for AEmulator Plus (2026-11-04): "New container" always took images.first(), so a container of any
     // other VM could not be made from this menu. With more than one VM the menu now asks which one to copy.
     var choosing by remember { mutableStateOf(false) }
@@ -613,9 +613,9 @@ private fun AddSheet(images: List<GuestImage>, onDismiss: () -> Unit, onImport: 
                 supportingContent = { Text(stringResource(R.string.add_import_sub)) },
                 leadingContent = { Icon(Icons.Rounded.FileOpen, null) },
                 modifier = Modifier.clip(MaterialTheme.shapes.large).clickable(onClick = onImport))
-            ListItem(headlineContent = { Text(stringResource(R.string.catalog_title)) },
-                leadingContent = { Icon(Icons.Rounded.List, null) },
-                modifier = Modifier.clip(MaterialTheme.shapes.large).clickable(onClick = onCatalog))
+            ListItem(headlineContent = { Text(stringResource(R.string.market_title)) },
+                leadingContent = { Icon(Icons.Rounded.Storefront, null) },
+                modifier = Modifier.clip(MaterialTheme.shapes.large).clickable(onClick = onMarket))
             ListItem(headlineContent = { Text(stringResource(R.string.add_container)) },
                 supportingContent = { Text(stringResource(R.string.add_container_sub)) },
                 leadingContent = { Icon(Icons.Rounded.ContentCopy, null) },

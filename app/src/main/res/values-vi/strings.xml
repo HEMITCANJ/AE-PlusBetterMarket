@@ -229,27 +229,6 @@
     <string name="camera_permission_denied">Quyền camera bị từ chối. ROM sẽ khởi động mà không có quyền truy cập camera máy chủ; hãy cấp quyền trong cài đặt ứng dụng Android và khởi động lại hoàn toàn máy ảo để thử lại.</string>
     <string name="vs_skip_setup">Bỏ qua trình hướng dẫn thiết lập</string>
     <string name="vs_skip_setup_sub">Đánh dấu thiết lập đã hoàn tất và tắt các ứng dụng thiết lập được nhận diện ở lần khởi động đầy đủ tiếp theo. Tắt tùy chọn này không đặt lại thiết lập đã hoàn tất. Mức hỗ trợ OEM có thể khác nhau.</string>
-    <string name="catalog_title">Danh mục ROM</string>
-    <string name="catalog_open">Mở danh mục ROM</string>
-    <string name="catalog_roms">ROM</string>
-    <string name="catalog_source">Nguồn danh mục</string>
-    <string name="catalog_url">URL rom.list</string>
-    <string name="catalog_url_hint">URL HTTP hoặc HTTPS. Nên dùng HTTPS.</string>
-    <string name="catalog_reset_source">Khôi phục URL mặc định</string>
-    <string name="catalog_refresh">Làm mới</string>
-    <string name="catalog_retry">Thử lại</string>
-    <string name="catalog_section_source">Mở nguồn của mục</string>
-    <string name="catalog_download_rom">Tải %1$s</string>
-    <string name="catalog_back_sections">Quay lại các mục</string>
-    <string name="catalog_reported">Ứng dụng không xác minh trạng thái tương thích của ROM.</string>
-    <string name="catalog_no_roms">Hiện chưa có ROM nào.</string>
-    <string name="catalog_no_url">URL tải ROM hiện không khả dụng.</string>
-    <string name="catalog_status_unknown">Không rõ</string>
-    <string name="catalog_status_no_boot">Không khởi động được</string>
-    <string name="catalog_status_issues">Khởi động được nhưng có lỗi</string>
-    <string name="catalog_status_works">Hoạt động tốt</string>
-    <string name="catalog_load_failed">Không thể tải danh mục: %1$s</string>
-    <string name="catalog_warnings">Dữ liệu danh mục không hợp lệ hoặc chưa đầy đủ ở các dòng: %1$s</string>
     <string name="browser_unavailable">Không có trình duyệt nào để mở liên kết này.</string>
     <string name="m_minimize">Thu nhỏ</string>
     <string name="open_vm">Mở</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">Trình gỡ lỗi HTTP</string>
     <string name="vs_skip_perm_wait">Bỏ qua việc chờ bộ điều khiển quyền (Android 10-13)</string>
     <string name="vs_skip_perm_wait_sub">Dành cho firmware x86 trên điện thoại ARM, khi ứng dụng bộ điều khiển quyền quá chậm nên không phản hồi trong 60 giây và system_server bị dừng (\"Error granting/upgrading runtime permissions\"). Vá services.jar của firmware để quá trình khởi động không chờ cấp các quyền thời gian chạy mặc định; các ứng dụng cài sẵn khi đó sẽ không nhận được các quyền này lúc khởi động. dex2oat bị chặn biên dịch lại jar đã vá. Tắt đi sẽ khôi phục jar gốc. Có hiệu lực ở lần khởi động đầy đủ tiếp theo.</string>
-    <string name="catalog_download_checking">Đang kiểm tra liên kết…</string>
-    <string name="catalog_download_title">Đang tải ROM</string>
-    <string name="catalog_download_failed">Tải xuống không thành công: %1$s</string>
+    <string name="market_download_checking">Đang kiểm tra liên kết…</string>
+    <string name="market_download_title">Đang tải ROM</string>
+    <string name="market_download_failed">Tải xuống không thành công: %1$s</string>
     <string name="al_title">Trình khởi chạy Activity</string>
     <string name="m_activities">Trình khởi chạy Activity</string>
     <string name="al_search_packages">Tìm gói</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">Không tìm thấy Activity nào</string>
     <string name="al_not_exported">không xuất</string>
     <string name="al_starting">Đang khởi động %1$s…</string>
-    <string name="catalog_share_rom">Chia sẻ liên kết tải xuống của %1$s</string>
     <string name="m_battery_old_note">Phiên bản Android này chỉ đọc pin khi khởi động. Mức pin và trạng thái sạc bạn đặt sẽ được lưu và dùng ở lần khởi động VM tiếp theo.</string>
     <string name="vs_no_dex2oat">Tắt dex2oat (Android 5.0+)</string>
     <string name="vs_no_dex2oat_sub">Ứng dụng và mã hệ thống không bao giờ được biên dịch trong hệ điều hành khách: mỗi lần chạy dex2oat đều thất bại ngay. Cảnh báo: điều này có thể gây sự cố, lỗi hiển thị và hành vi ngoài ý muốn (ứng dụng chạy chậm hơn, một số firmware không boot nếu không biên dịch). Tắt theo mặc định. Có hiệu lực ở lần khởi động đầy đủ tiếp theo.</string>
@@ -788,15 +766,10 @@
 
     <string name="m_install_abi_hint">Thư viện native của ứng dụng (%1$s) không khớp với hệ thống này nên có thể không chạy.</string>
 
-    <string name="catalog_search">Tìm ROM</string>
 
-    <string name="catalog_search_hint">Tên, phiên bản, tác giả, mô tả</string>
 
-    <string name="catalog_search_close">Đóng tìm kiếm</string>
 
-    <string name="catalog_search_clear">Xóa tìm kiếm</string>
 
-    <string name="catalog_search_empty">Không có ROM nào khớp với tìm kiếm.</string>
 
     <string name="vmf_add_from_device">Thêm tệp từ thiết bị</string>
 
@@ -825,15 +798,7 @@
         <item quantity="other">%1$d ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d ROM</item>
-        <item quantity="other">%1$d ROM</item>
-    </plurals>
 
-    <plurals name="catalog_search_results">
-        <item quantity="one">%d kết quả</item>
-        <item quantity="other">%d kết quả</item>
-    </plurals>
 
     <string name="sk_help_4">Trong menu ⋮ chọn "Thêm phím phần cứng": Back, Home, bàn phím, bàn phím số, tay cầm hoặc công tắc S-Pen. Một khung vàng hiện dưới màn hình: kéo nó lên nút trong ảnh và chỉnh kích thước. Chạm vào điểm đó trong VM sẽ nhấn phím và cửa sổ nổi của nó không hiện. Chạm vào khung để chọn, rồi "Xóa phím đã chọn".</string>
 

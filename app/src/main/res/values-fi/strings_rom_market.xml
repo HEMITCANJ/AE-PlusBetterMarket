@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM-kauppa</string>
+    <string name="market_subtitle">Löydä seuraava järjestelmäsi</string>
+    <string name="market_open">Avaa ROM-kauppa</string>
+    <string name="market_search_hint">Hae järjestelmän nimellä</string>
+    <string name="market_all">Kaikki</string>
+    <string name="market_all_systems">Kaikki järjestelmät</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Suosio</string>
+    <string name="market_sort_newest">Uusimmat</string>
+    <string name="market_sort_name">Nimi</string>
+    <string name="market_sort_size">Koko</string>
+    <string name="market_refresh">Päivitä</string>
+    <string name="market_download">Lataa</string>
+    <string name="market_download_rom">Lataa %1$s</string>
+    <string name="market_share_rom">Jaa latauslinkki %1$s</string>
+    <string name="market_details">Katso esittely ja asennusohjeet</string>
+    <string name="market_details_title">ROM-tiedot</string>
+    <string name="market_version">Versio %1$s</string>
+    <string name="market_device">Laite: %1$s</string>
+    <string name="market_source">Lähde: %1$s</string>
+    <string name="market_open_source">Avaa lähdesivu</string>
+    <string name="market_install_notes">Asennusohjeet</string>
+    <string name="market_install_generic">Lataa ensin ROM-paketti ja tuo se sitten laiteohjelmistonä kotinäytöllä.</string>
+    <string name="market_files">Tiedostot</string>
+    <string name="market_mirror">Latauspeili</string>
+    <string name="market_load_more">Lataa lisää</string>
+    <string name="market_load_failed">Joitakin lähteitä ei voitu ladata: %1$s</string>
+    <string name="market_retry">Yritä uudelleen</string>
+    <string name="market_no_roms">Ei ROM-tiedostoja juuri nyt.</string>
+    <string name="market_proxy">SourceForge-kiihdytys</string>
+    <string name="market_proxy_direct">Suora</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Virallinen</string>
+    <string name="market_status_community">Yhteisö</string>
+    <string name="market_status_discontinued">Lopetettu</string>
+    <string name="market_downloads">%1$s latausta</string>
+</resources>

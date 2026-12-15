@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">Mercato ROM</string>
+    <string name="market_subtitle">Scopri il tuo prossimo sistema</string>
+    <string name="market_open">Apri il mercato ROM</string>
+    <string name="market_search_hint">Cerca nome di sistema</string>
+    <string name="market_all">Tutti</string>
+    <string name="market_all_systems">Tutti i sistemi</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">Popolarità</string>
+    <string name="market_sort_newest">Più recenti</string>
+    <string name="market_sort_name">Nome</string>
+    <string name="market_sort_size">Dimensione</string>
+    <string name="market_refresh">Aggiorna</string>
+    <string name="market_download">Scarica</string>
+    <string name="market_download_rom">Scarica %1$s</string>
+    <string name="market_share_rom">Condividi il link di %1$s</string>
+    <string name="market_details">Vedi introduzione e note di installazione</string>
+    <string name="market_details_title">Dettagli ROM</string>
+    <string name="market_version">Versione %1$s</string>
+    <string name="market_device">Dispositivo: %1$s</string>
+    <string name="market_source">Fonte: %1$s</string>
+    <string name="market_open_source">Apri la pagina della fonte</string>
+    <string name="market_install_notes">Note di installazione</string>
+    <string name="market_install_generic">Scarica prima il pacchetto ROM, poi importalo come firmware nella schermata iniziale.</string>
+    <string name="market_files">File</string>
+    <string name="market_mirror">Mirror di download</string>
+    <string name="market_load_more">Carica altri</string>
+    <string name="market_load_failed">Alcune fonti non sono state caricate: %1$s</string>
+    <string name="market_retry">Riprova</string>
+    <string name="market_no_roms">Nessuna ROM disponibile al momento.</string>
+    <string name="market_proxy">Accelerazione SourceForge</string>
+    <string name="market_proxy_direct">Diretta</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">Ufficiale</string>
+    <string name="market_status_community">Community</string>
+    <string name="market_status_discontinued">Interrotto</string>
+    <string name="market_downloads">%1$s download</string>
+</resources>

@@ -268,27 +268,6 @@
     <string name="camera_permission_denied">相機權限遭拒。ROM 將在沒有主機相機存取權的情況下開機；請在 Android 應用程式設定中授予權限，並完整重新啟動虛擬機器後重試。</string>
     <string name="vs_skip_setup">略過設定精靈</string>
     <string name="vs_skip_setup_sub">在下次完整開機時，將設定標記為完成，並停用已識別的設定應用程式。關閉此選項不會重設已完成的設定。各家 OEM 的支援情況可能不同。</string>
-    <string name="catalog_title">ROM 目錄</string>
-    <string name="catalog_open">開啟 ROM 目錄</string>
-    <string name="catalog_roms">ROM</string>
-    <string name="catalog_source">目錄來源</string>
-    <string name="catalog_url">rom.list 網址</string>
-    <string name="catalog_url_hint">HTTP 或 HTTPS 網址。建議使用 HTTPS。</string>
-    <string name="catalog_reset_source">還原預設網址</string>
-    <string name="catalog_refresh">重新整理</string>
-    <string name="catalog_retry">重試</string>
-    <string name="catalog_section_source">開啟分類來源</string>
-    <string name="catalog_download_rom">下載 %1$s</string>
-    <string name="catalog_back_sections">返回分類</string>
-    <string name="catalog_reported">ROM 相容性狀態未經應用程式驗證。</string>
-    <string name="catalog_no_roms">目前沒有 ROM。</string>
-    <string name="catalog_no_url">ROM 下載網址目前無法使用。</string>
-    <string name="catalog_status_unknown">未知</string>
-    <string name="catalog_status_no_boot">無法開機</string>
-    <string name="catalog_status_issues">可開機但有問題</string>
-    <string name="catalog_status_works">正常運作</string>
-    <string name="catalog_load_failed">無法載入目錄：%1$s</string>
-    <string name="catalog_warnings">目錄資料無效或不完整，位於第 %1$s 行</string>
     <string name="browser_unavailable">沒有可用來開啟此連結的瀏覽器。</string>
     <string name="m_minimize">最小化</string>
     <string name="open_vm">開啟</string>
@@ -521,9 +500,9 @@
     <string name="m_netdebug">HTTP 偵錯工具</string>
     <string name="vs_skip_perm_wait">略過等待權限控制器（Android 10-13）</string>
     <string name="vs_skip_perm_wait_sub">適用於 ARM 手機上的 x86 韌體：權限控制器應用程式回應太慢，無法在 60 秒內回應，導致 system_server 被終止（「Error granting/upgrading runtime permissions」）。會修補韌體的 services.jar，讓開機時不再等待預設執行階段權限的授予；預先安裝的應用程式因此不會在開機時取得這些權限。dex2oat 不會重新編譯已修補的 jar。關閉後會還原原始 jar。下次完整開機時生效。</string>
-    <string name="catalog_download_checking">正在檢查連結…</string>
-    <string name="catalog_download_title">正在下載 ROM</string>
-    <string name="catalog_download_failed">下載失敗：%1$s</string>
+    <string name="market_download_checking">正在檢查連結…</string>
+    <string name="market_download_title">正在下載 ROM</string>
+    <string name="market_download_failed">下載失敗：%1$s</string>
     <string name="al_title">Activity 啟動器</string>
     <string name="m_activities">Activity 啟動器</string>
     <string name="al_search_packages">搜尋應用程式套件</string>
@@ -532,7 +511,6 @@
     <string name="al_no_activities">找不到 Activity</string>
     <string name="al_not_exported">未匯出</string>
     <string name="al_starting">正在啟動 %1$s…</string>
-    <string name="catalog_share_rom">分享 %1$s 的下載連結</string>
     <string name="m_battery_old_note">此 Android 版本僅在啟動時讀取電池。您設定的電量與充電狀態會被儲存，並在虛擬機器下次啟動時使用。</string>
     <string name="vs_no_dex2oat">停用 dex2oat（Android 5.0+）</string>
     <string name="vs_no_dex2oat_sub">應用程式與系統程式碼永遠不會在客體中編譯：每次 dex2oat 執行都會立即失敗。警告：可能導致當機、畫面異常等非預期行為（應用程式變慢，部分韌體無編譯則無法開機）。預設關閉。下次完整啟動時生效。</string>
@@ -737,10 +715,6 @@
         <item quantity="other">%1$d 個 ROM</item>
     </plurals>
 
-    <plurals name="catalog_rom_count">
-        <item quantity="one">%1$d 個 ROM</item>
-        <item quantity="other">%1$d 個 ROM</item>
-    </plurals>
 
 
 

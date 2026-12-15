@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="market_title">ROM ბაზარი</string>
+    <string name="market_subtitle">აღმოაჩინეთ თქვენი შემდეგი სისტემა</string>
+    <string name="market_open">ROM ბაზრის გახსნა</string>
+    <string name="market_search_hint">სისტემის სახელის ძებნა</string>
+    <string name="market_all">ყველა</string>
+    <string name="market_all_systems">ყველა სისტემა</string>
+    <plurals name="market_rom_count">
+        <item quantity="other">%1$d ROM</item>
+    </plurals>
+    <string name="market_sort_popularity">პოპულარობა</string>
+    <string name="market_sort_newest">უახლესი</string>
+    <string name="market_sort_name">სახელი</string>
+    <string name="market_sort_size">ზომა</string>
+    <string name="market_refresh">განახლება</string>
+    <string name="market_download">ჩამოტვირთვა</string>
+    <string name="market_download_rom">%1$s-ის ჩამოტვირთვა</string>
+    <string name="market_share_rom">%1$s-ის ჩამოტვირთვის ბმულის გაზიარება</string>
+    <string name="market_details">ნახეთ შესავალი და ინსტალაციის შენიშვნები</string>
+    <string name="market_details_title">ROM დეტალები</string>
+    <string name="market_version">ვერსია %1$s</string>
+    <string name="market_device">მოწყობილობა: %1$s</string>
+    <string name="market_source">წყარო: %1$s</string>
+    <string name="market_open_source">წყაროს გვერდის გახსნა</string>
+    <string name="market_install_notes">ინსტალაციის შენიშვნები</string>
+    <string name="market_install_generic">ჯერ ჩამოტვირთეთ ROM პაკეტი, შემდეგ შეიტანეთ იგი მთავარ ეკრანზე პროგრამული უზრუნველყოფის სახით.</string>
+    <string name="market_files">ფაილები</string>
+    <string name="market_mirror">ჩამოტვირთვის სარკე</string>
+    <string name="market_load_more">მეტის ჩატვირთვა</string>
+    <string name="market_load_failed">ზოგიერთი წყაროს ჩატვირთვა ვერ მოხერხდა: %1$s</string>
+    <string name="market_retry">თავიდან ცდა</string>
+    <string name="market_no_roms">ამჟამად ხელმისაწვდომი ROM არ არის.</string>
+    <string name="market_proxy">SourceForge აჩქარება</string>
+    <string name="market_proxy_direct">პირდაპირ</string>
+    <string name="market_proxy_v6">gh-proxy V6</string>
+    <string name="market_proxy_cdn">gh-proxy CDN</string>
+    <string name="market_status_official">ოფიციალური</string>
+    <string name="market_status_community">საზოგადოება</string>
+    <string name="market_status_discontinued">შეწყვეტილი</string>
+    <string name="market_downloads">%1$s ჩამოტვირთვა</string>
+</resources>
