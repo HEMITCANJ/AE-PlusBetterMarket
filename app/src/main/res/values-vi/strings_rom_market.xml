@@ -38,5 +38,5 @@
     <string name="market_status_official">Chính thức</string>
     <string name="market_status_community">Cộng đồng</string>
     <string name="market_status_discontinued">Ngừng phát triển</string>
-    <string name="market_downloads">%1 lượt tải xuống</string>
+    <string name="market_downloads">%1$s lượt tải xuống</string>
 </resources>

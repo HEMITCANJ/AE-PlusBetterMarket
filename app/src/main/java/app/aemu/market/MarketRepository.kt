@@ -3,10 +3,13 @@ package app.aemu.market
 import android.content.Context
 import app.aemu.core.userMessage
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.withContext
+import java.util.concurrent.CopyOnWriteArrayList
 
 /** What the market screen shows: the merged ROM list plus loading state and per-source failures. */
 data class MarketUiState(
@@ -25,36 +28,55 @@ object MarketRepository {
     private val sources: List<MarketSource> = listOf(CustomrombaySource, CustomromWorldSource,
         LineageMirrorSource, SourceforgeSource)
 
-    /** Pulls every source at once. A source that fails only adds a line to [MarketUiState.errors]. */
+    /**
+     * Pulls every source at once. A source that fails only adds a line to [MarketUiState.errors]; nothing
+     * escapes this function, so a dead source can never take the screen down with it. Every source that
+     * answers publishes its cards right away, so a slow source never holds the fast ones back.
+     */
     suspend fun refresh(ctx: Context) {
         _state.value = _state.value.copy(loading = true, errors = emptyList())
-        val roms = mutableListOf<MarketRom>()
-        val errors = mutableListOf<String>()
-        coroutineScope {
-            sources.map { source ->
-                async {
-                    try { roms.addAll(source.fetchIndex()) }
-                    catch (e: CancellationException) { throw e }
-                    catch (e: Exception) { errors += "${source.label}: ${e.userMessage(ctx)}" }
-                }
-            }.forEach { it.await() }
+        // the sources answer side by side on IO threads: plain lists would be corrupted by concurrent adds
+        val roms = CopyOnWriteArrayList<MarketRom>()
+        val errors = CopyOnWriteArrayList<String>()
+        val lock = Any()
+        fun publish(loading: Boolean) = synchronized(lock) {
+            _state.value = MarketUiState(loading = loading, roms = roms.toList(), errors = errors.toList(),
+                hasMore = CustomrombaySource.hasMore)
         }
-        _state.value = MarketUiState(loading = false, roms = roms.toList(), errors = errors.toList(),
-            hasMore = CustomrombaySource.hasMore)
+        try {
+            // parsing a mirror listing is heavy work: keep it off the main thread
+            withContext(Dispatchers.IO) {
+                coroutineScope {
+                    sources.map { source ->
+                        async {
+                            try { roms.addAll(source.fetchIndex()) }
+                            catch (e: CancellationException) { throw e }
+                            catch (e: Throwable) { errors += "${source.label}: ${e.userMessage(ctx)}" }
+                            publish(loading = true)
+                        }
+                    }.forEach { it.await() }
+                }
+            }
+        } catch (e: CancellationException) { throw e }
+        catch (e: Throwable) { errors += e.userMessage(ctx) }
+        publish(loading = false)
     }
 
     /** The next customrombay batch: more device pages pulled live, appended to the list. */
     suspend fun loadMore() {
         if (_state.value.loadingMore || !CustomrombaySource.hasMore) return
         _state.value = _state.value.copy(loadingMore = true)
-        val more = runCatching { CustomrombaySource.nextBatch() }.getOrNull().orEmpty()
+        val more = try {
+            withContext(Dispatchers.IO) { CustomrombaySource.nextBatch() }.orEmpty()
+        } catch (e: CancellationException) { throw e }
+        catch (e: Throwable) { emptyList() }
         _state.value = _state.value.copy(loadingMore = false,
             roms = _state.value.roms + more, hasMore = CustomrombaySource.hasMore)
     }
 
     /** Long description and downloadable files for one card, fetched live on open. */
-    suspend fun detail(ctx: Context, rom: MarketRom): MarketDetail {
-        return when (rom.sourceId) {
+    suspend fun detail(ctx: Context, rom: MarketRom): MarketDetail = withContext(Dispatchers.IO) {
+        when (rom.sourceId) {
             LineageMirrorSource.id -> {
                 val files = LineageMirrorSource.detail(rom.detailKey ?: rom.device)
                 val (version, android) = files.firstOrNull()?.let { LineageMirrorSource.versionInfo(it.name) }

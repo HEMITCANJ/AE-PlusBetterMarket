@@ -7,8 +7,8 @@
     <string name="market_all">הכול</string>
     <string name="market_all_systems">כל המערכות</string>
     <plurals name="market_rom_count">
-        <item quantity="one">ROM אחד</item>
-        <item quantity="two">שני ROM</item>
+        <item quantity="one">ROM %1$d</item>
+        <item quantity="two">%1$d ROM</item>
         <item quantity="many">%1$d ROM</item>
         <item quantity="other">%1$d ROM</item>
     </plurals>

@@ -87,7 +87,12 @@ private fun MarketScreen(onBack: () -> Unit) {
     var detailRom by remember { mutableStateOf<MarketRom?>(null) }
     var proxyDialog by rememberSaveable { mutableStateOf(false) }
 
-    LaunchedEffect(revision) { MarketRepository.refresh(ctx) }
+    // the repository reports every failure in its state; nothing it throws may reach the composition
+    LaunchedEffect(revision) {
+        try { MarketRepository.refresh(ctx) }
+        catch (e: CancellationException) { throw e }
+        catch (_: Throwable) { }
+    }
 
     // a download button first checks the link: a file is handed to the importer, a web page opens in the browser
     val status by RomDownloadService.status.collectAsState()
@@ -239,7 +244,11 @@ private fun MarketScreen(onBack: () -> Unit) {
             if (state.hasMore) item(span = { GridItemSpan(maxLineSpan) }) {
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) {
                     if (state.loadingMore) CircularProgressIndicator(Modifier.size(24.dp))
-                    else TextButton(onClick = { scope.launch { MarketRepository.loadMore() } }) {
+                    else TextButton(onClick = { scope.launch {
+                        try { MarketRepository.loadMore() }
+                        catch (e: CancellationException) { throw e }
+                        catch (_: Throwable) { }
+                    } }) {
                         Text(stringResource(R.string.market_load_more))
                     }
                 }
@@ -400,7 +409,7 @@ private fun MarketDetailSheet(rom: MarketRom, onDismiss: () -> Unit, onDownload:
         failure = null
         detail = try { MarketRepository.detail(ctx, rom) }
         catch (e: CancellationException) { throw e }
-        catch (e: Exception) { failure = e.userMessage(ctx); null }
+        catch (e: Throwable) { failure = e.userMessage(ctx); null }
     }
     val d = detail
     val mirrorOptions = d?.files?.firstOrNull()?.mirrors.orEmpty()
