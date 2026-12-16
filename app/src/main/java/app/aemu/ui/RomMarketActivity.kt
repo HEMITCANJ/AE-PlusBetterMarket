@@ -88,6 +88,9 @@ private fun MarketScreen(onBack: () -> Unit) {
     var detailRom by remember { mutableStateOf<MarketRom?>(null) }
     var proxyDialog by rememberSaveable { mutableStateOf(false) }
     var showLog by rememberSaveable { mutableStateOf(false) }
+    // the in-app browser page and the card it pops up for a sourceforge link
+    var browserOpen by rememberSaveable { mutableStateOf(false) }
+    var browserRom by remember { mutableStateOf<MarketRom?>(null) }
 
     // the repository reports every failure in its state; nothing it throws may reach the composition
     LaunchedEffect(revision) {
@@ -157,101 +160,109 @@ private fun MarketScreen(onBack: () -> Unit) {
             .sortedWith(sortMode.comparator()).toList()
     }
 
-    BackHandler(enabled = filter.isNotEmpty() || query.isNotEmpty()) {
+    BackHandler(enabled = !browserOpen && (filter.isNotEmpty() || query.isNotEmpty())) {
         if (filter.isNotEmpty()) filter = "" else query = ""
     }
 
-    Scaffold(topBar = {
-        TopAppBar(title = {
-            Column {
-                Text(stringResource(R.string.market_title), style = MaterialTheme.typography.titleLarge)
-                Text(stringResource(R.string.market_subtitle), style = MaterialTheme.typography.labelMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant)
-            }
-        }, navigationIcon = {
-            IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.back)) }
-        }, actions = {
-            IconButton(onClick = { showLog = true }) { Icon(Icons.Rounded.Terminal, stringResource(R.string.log)) }
-            IconButton(onClick = { proxyDialog = true }) { Icon(Icons.Rounded.Tune, stringResource(R.string.market_proxy)) }
-            IconButton(onClick = { revision++ }, enabled = !state.loading) {
-                Icon(Icons.Rounded.Refresh, stringResource(R.string.market_refresh))
-            }
-        })
-    }) { pad ->
-        LazyVerticalGrid(columns = GridCells.Adaptive(minSize = 320.dp),
-            modifier = Modifier.fillMaxSize().padding(pad),
-            contentPadding = PaddingValues(16.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
-            horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            item(span = { GridItemSpan(maxLineSpan) }) {
-                TextField(value = query, onValueChange = { query = it }, singleLine = true,
-                    placeholder = { Text(stringResource(R.string.market_search_hint)) },
-                    leadingIcon = { Icon(Icons.Rounded.Search, null) },
-                    shape = RoundedCornerShape(28.dp),
-                    colors = TextFieldDefaults.colors(
-                        focusedContainerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
-                        unfocusedContainerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
-                        focusedIndicatorColor = Color.Transparent, unfocusedIndicatorColor = Color.Transparent),
-                    modifier = Modifier.fillMaxWidth())
-            }
-            item(span = { GridItemSpan(maxLineSpan) }) {
-                LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    item {
-                        FilterChip(selected = filter.isEmpty(), onClick = { filter = "" },
-                            label = { Text(stringResource(R.string.market_all)) },
-                            leadingIcon = if (filter.isEmpty()) {
-                                { Icon(Icons.Rounded.Search, null, Modifier.size(16.dp)) }
-                            } else null)
-                    }
-                    items(chips.size) { i ->
-                        val chip = chips[i]
-                        FilterChip(selected = filter == chip, onClick = { filter = if (filter == chip) "" else chip },
-                            label = { Text(tagLabel(ctx, chip)) })
-                    }
+    if (browserOpen) {
+        MarketBrowserScreen(MARKET_BROWSER_URL, onClose = { browserOpen = false },
+            onRom = { browserRom = it })
+    } else {
+        Scaffold(topBar = {
+            TopAppBar(title = {
+                Column {
+                    Text(stringResource(R.string.market_title), style = MaterialTheme.typography.titleLarge)
+                    Text(stringResource(R.string.market_subtitle), style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
-            }
-            item(span = { GridItemSpan(maxLineSpan) }) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Column(Modifier.weight(1f)) {
-                        Text(stringResource(R.string.market_all_systems), style = MaterialTheme.typography.titleLarge)
-                        Text(pluralStringResource(R.plurals.market_rom_count, visible.size, visible.size),
-                            style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    }
-                    SortMenu(sortMode) { sort = it.name }
+            }, navigationIcon = {
+                IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Rounded.ArrowBack, stringResource(R.string.back)) }
+            }, actions = {
+                IconButton(onClick = { showLog = true }) { Icon(Icons.Rounded.Terminal, stringResource(R.string.log)) }
+                IconButton(onClick = { proxyDialog = true }) { Icon(Icons.Rounded.Tune, stringResource(R.string.market_proxy)) }
+                IconButton(onClick = { revision++ }, enabled = !state.loading) {
+                    Icon(Icons.Rounded.Refresh, stringResource(R.string.market_refresh))
                 }
-            }
-            if (state.loading) item(span = { GridItemSpan(maxLineSpan) }) {
-                LinearProgressIndicator(Modifier.fillMaxWidth())
-            }
-            if (state.errors.isNotEmpty()) item(span = { GridItemSpan(maxLineSpan) }) {
-                Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer)) {
-                    Column(Modifier.padding(16.dp)) {
-                        Text(stringResource(R.string.market_load_failed, state.errors.joinToString(" · ")),
-                            color = MaterialTheme.colorScheme.onErrorContainer, style = MaterialTheme.typography.bodySmall)
-                        TextButton(onClick = { revision++ }, enabled = !state.loading) {
-                            Text(stringResource(R.string.market_retry))
+            })
+        }) { pad ->
+            LazyVerticalGrid(columns = GridCells.Adaptive(minSize = 320.dp),
+                modifier = Modifier.fillMaxSize().padding(pad),
+                contentPadding = PaddingValues(16.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp),
+                horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                item(span = { GridItemSpan(maxLineSpan) }) {
+                    MarketBrowserEntry(onOpen = { browserOpen = true })
+                }
+                item(span = { GridItemSpan(maxLineSpan) }) {
+                    TextField(value = query, onValueChange = { query = it }, singleLine = true,
+                        placeholder = { Text(stringResource(R.string.market_search_hint)) },
+                        leadingIcon = { Icon(Icons.Rounded.Search, null) },
+                        shape = RoundedCornerShape(28.dp),
+                        colors = TextFieldDefaults.colors(
+                            focusedContainerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+                            unfocusedContainerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+                            focusedIndicatorColor = Color.Transparent, unfocusedIndicatorColor = Color.Transparent),
+                        modifier = Modifier.fillMaxWidth())
+                }
+                item(span = { GridItemSpan(maxLineSpan) }) {
+                    LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        item {
+                            FilterChip(selected = filter.isEmpty(), onClick = { filter = "" },
+                                label = { Text(stringResource(R.string.market_all)) },
+                                leadingIcon = if (filter.isEmpty()) {
+                                    { Icon(Icons.Rounded.Search, null, Modifier.size(16.dp)) }
+                                } else null)
+                        }
+                        items(chips.size) { i ->
+                            val chip = chips[i]
+                            FilterChip(selected = filter == chip, onClick = { filter = if (filter == chip) "" else chip },
+                                label = { Text(tagLabel(ctx, chip)) })
                         }
                     }
                 }
-            }
-            if (!state.loading && visible.isEmpty()) item(span = { GridItemSpan(maxLineSpan) }) {
-                Text(stringResource(R.string.market_no_roms), Modifier.padding(vertical = 8.dp),
-                    color = MaterialTheme.colorScheme.onSurfaceVariant)
-            }
-            items(visible, span = { GridItemSpan(1) }) { rom ->
-                MarketRomCard(rom,
-                    onDetails = { detailRom = rom },
-                    onDownload = { rom.downloadUrl?.let(startDownload) })
-            }
-            if (state.hasMore) item(span = { GridItemSpan(maxLineSpan) }) {
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) {
-                    if (state.loadingMore) CircularProgressIndicator(Modifier.size(24.dp))
-                    else TextButton(onClick = { scope.launch {
-                        try { MarketRepository.loadMore() }
-                        catch (e: CancellationException) { throw e }
-                        catch (_: Throwable) { }
-                    } }) {
-                        Text(stringResource(R.string.market_load_more))
+                item(span = { GridItemSpan(maxLineSpan) }) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) {
+                            Text(stringResource(R.string.market_all_systems), style = MaterialTheme.typography.titleLarge)
+                            Text(pluralStringResource(R.plurals.market_rom_count, visible.size, visible.size),
+                                style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        }
+                        SortMenu(sortMode) { sort = it.name }
+                    }
+                }
+                if (state.loading) item(span = { GridItemSpan(maxLineSpan) }) {
+                    LinearProgressIndicator(Modifier.fillMaxWidth())
+                }
+                if (state.errors.isNotEmpty()) item(span = { GridItemSpan(maxLineSpan) }) {
+                    Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer)) {
+                        Column(Modifier.padding(16.dp)) {
+                            Text(stringResource(R.string.market_load_failed, state.errors.joinToString(" · ")),
+                                color = MaterialTheme.colorScheme.onErrorContainer, style = MaterialTheme.typography.bodySmall)
+                            TextButton(onClick = { revision++ }, enabled = !state.loading) {
+                                Text(stringResource(R.string.market_retry))
+                            }
+                        }
+                    }
+                }
+                if (!state.loading && visible.isEmpty()) item(span = { GridItemSpan(maxLineSpan) }) {
+                    Text(stringResource(R.string.market_no_roms), Modifier.padding(vertical = 8.dp),
+                        color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+                items(visible, span = { GridItemSpan(1) }) { rom ->
+                    MarketRomCard(rom,
+                        onDetails = { detailRom = rom },
+                        onDownload = { rom.downloadUrl?.let(startDownload) })
+                }
+                if (state.hasMore) item(span = { GridItemSpan(maxLineSpan) }) {
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) {
+                        if (state.loadingMore) CircularProgressIndicator(Modifier.size(24.dp))
+                        else TextButton(onClick = { scope.launch {
+                            try { MarketRepository.loadMore() }
+                            catch (e: CancellationException) { throw e }
+                            catch (_: Throwable) { }
+                        } }) {
+                            Text(stringResource(R.string.market_load_more))
+                        }
                     }
                 }
             }
@@ -259,6 +270,20 @@ private fun MarketScreen(onBack: () -> Unit) {
     }
 
     detailRom?.let { rom -> MarketDetailSheet(rom, onDismiss = { detailRom = null }, onDownload = startDownload) }
+
+    // a sourceforge link tapped in the in-app browser shows the market's own card instead of the website
+    browserRom?.let { rom ->
+        AlertDialog(
+            onDismissRequest = { browserRom = null },
+            title = { Text(stringResource(R.string.market_browser_card_title)) },
+            text = {
+                MarketRomCard(rom,
+                    onDetails = { browserRom = null; detailRom = rom },
+                    onDownload = { rom.downloadUrl?.let(startDownload) })
+            },
+            confirmButton = { TextButton(onClick = { browserRom = null }) { Text(stringResource(R.string.close)) } },
+        )
+    }
 
     if (proxyDialog) ProxyDialog(onDismiss = { proxyDialog = false })
 

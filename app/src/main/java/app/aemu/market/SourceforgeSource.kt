@@ -125,9 +125,38 @@ object SourceforgeSource : MarketSource {
     }
 
     /** The project's file tree: every entry is downloadable (folders download as an archive). */
-    suspend fun detail(slug: String): List<MarketFile> {
-        val html = MarketHttp.textFallback(
-            SfProxy.fallbacks("https://sourceforge.net/projects/$slug/files/"), 2 * 1024 * 1024)
+    suspend fun detail(slug: String, path: String = ""): List<MarketFile> {
+        if (slug.isEmpty()) return emptyList()
+        val folder = path.split('/').filter { it.isNotEmpty() }
+            .joinToString("/") { SourceforgeLinkParser.encodeSegment(it) }
+        val url = "https://sourceforge.net/projects/$slug/files/" + if (folder.isEmpty()) "" else "$folder/"
+        val html = MarketHttp.textFallback(SfProxy.fallbacks(url), 2 * 1024 * 1024)
         return SourceforgeParser.parseFiles(html)
+    }
+
+    /**
+     * The card of a sourceforge link the in-app browser intercepted: the file itself when the link is a download,
+     * otherwise the folder it points at (its files are listed when the detail sheet opens).
+     */
+    fun romOf(link: SfLink): MarketRom {
+        val folderName = link.folder.substringAfterLast('/')
+        val name = link.fileName ?: folderName.ifEmpty { link.slug }
+        return MarketRom(
+            id = "$id:${link.slug}:${link.folder}:${link.fileName.orEmpty()}",
+            name = name,
+            vendor = link.slug,
+            device = listOf(link.slug, link.folder).filter { it.isNotEmpty() }.joinToString(" / "),
+            version = "",
+            androidVersion = "",
+            sizeBytes = null,
+            tags = listOf("SourceForge", link.slug),
+            description = link.url,
+            infoUrl = link.url,
+            downloadUrl = link.downloadUrl,
+            sourceId = id,
+            sourceLabel = label,
+            detailKey = link.slug,
+            detailPath = link.folder,
+        )
     }
 }

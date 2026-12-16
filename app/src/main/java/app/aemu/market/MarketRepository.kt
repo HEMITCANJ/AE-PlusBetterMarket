@@ -26,8 +26,8 @@ object MarketRepository {
     private val _state = MutableStateFlow(MarketUiState())
     val state: StateFlow<MarketUiState> = _state
 
-    private val sources: List<MarketSource> = listOf(CustomrombaySource, CustomromWorldSource,
-        LineageMirrorSource, SourceforgeSource)
+    private val sources: List<MarketSource> = listOf(CustomrombaySource, LineageMirrorSource,
+        SourceforgeSource)
 
     /**
      * Pulls every source at once. A source that fails only adds a line to [MarketUiState.errors]; nothing
@@ -98,7 +98,8 @@ object MarketRepository {
                     description = rom.description, notes = "", files = files)
             }
             SourceforgeSource.id -> MarketDetail(rom,
-                description = rom.description, notes = "", files = SourceforgeSource.detail(rom.detailKey ?: ""))
+                description = rom.description, notes = "",
+                files = SourceforgeSource.detail(rom.detailKey ?: "", rom.detailPath.orEmpty()))
             else -> MarketDetail(rom, description = rom.description, notes = "", files = emptyList())
         }
     }

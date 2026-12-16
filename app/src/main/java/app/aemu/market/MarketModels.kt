@@ -26,6 +26,8 @@ data class MarketRom(
     val downloads: Long? = null,
     /** Opaque key the source understands for on-demand detail loading. */
     val detailKey: String? = null,
+    /** Folder inside the source's file tree the detail sheet lists; empty or null means the root. */
+    val detailPath: String? = null,
 )
 
 /** A download inside a ROM's detail: one file or folder archive. [mirrors] lists every origin, primary first. */

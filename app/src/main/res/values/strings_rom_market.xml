@@ -33,6 +33,10 @@
     <string name="market_load_failed">Some sources failed to load: %1$s</string>
     <string name="market_retry">Retry</string>
     <string name="market_no_roms">No ROMs available right now.</string>
+    <string name="market_browser_title">BlissRoms in the app</string>
+    <string name="market_browser_subtitle">Browse blissroms.org here; a download opens as a market card.</string>
+    <string name="market_browser_open">Open the in-app browser</string>
+    <string name="market_browser_card_title">Download from SourceForge</string>
     <string name="market_proxy">SourceForge acceleration</string>
     <string name="market_proxy_direct">Direct</string>
     <string name="market_proxy_v6">gh-proxy V6</string>

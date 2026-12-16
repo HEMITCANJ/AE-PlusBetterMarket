@@ -57,10 +57,12 @@ object LineageMirrorSource : MarketSource {
     override val label = "LineageOS mirrors"
     data class Mirror(val host: String, val base: String)
 
+    /**
+     * TUNA is the only mirror that still serves `lineage-rom/full/`: the LZU and Tencent Cloud copies answer 404
+     * for that path, so a card built from them would offer download links that go nowhere.
+     */
     val MIRRORS = listOf(
-        Mirror("mirrors.lzu.edu.cn", "https://mirrors.lzu.edu.cn/lineage-rom/full/"),
         Mirror("mirrors.tuna.tsinghua.edu.cn", "https://mirrors.tuna.tsinghua.edu.cn/lineage-rom/full/"),
-        Mirror("mirrors.cloud.tencent.com", "https://mirrors.cloud.tencent.com/lineage-rom/full/"),
     )
 
     /** device codename -> date of its newest build, per mirror. */
