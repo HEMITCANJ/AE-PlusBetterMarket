@@ -90,10 +90,11 @@ import app.aemu.BuildConfig
 import app.aemu.R
 
 /** Modified for AEmulator Sunset on 2026-09-30: fork links and attribution.
- * Modified for AEmulator Plus on 2026-10-04: Plus links; Sunset and original credited as upstream. */
+ * Modified for AEmulator Plus on 2026-10-04: Plus links; Sunset and original credited as upstream.
+ * Modified for AEmulator-PlusMarket on 2026-12-15: this fork's own repository and author. */
 object Links {
-    const val GITHUB = "https://github.com/somerandomusernam2/AEmulator-Plus"
-    const val AUTHOR = "https://github.com/somerandomusernam2"
+    const val GITHUB = "https://github.com/HEMITCANJ/AE-PlusBetterMarket/"
+    const val AUTHOR = "https://github.com/HEMITCANJ/"
     const val PLUS = "https://github.com/somerandomusernam2/AEmulator-Plus"
     const val SUNSET = "https://github.com/drel4/AEmulator-Sunset"
     const val UPSTREAM = "https://github.com/uxazu/AEmulator"
@@ -121,6 +122,7 @@ private fun AppSettings(onBack: () -> Unit, onRestyle: () -> Unit) {
     val scroll = TopAppBarDefaults.exitUntilCollapsedScrollBehavior()
     var langDialog by remember { mutableStateOf(false) }
     var legalDialog by remember { mutableStateOf(false) }
+    var thirdPartyDialog by remember { mutableStateOf(false) }
     var defaults by remember { mutableStateOf(AppPrefs.defaults(ctx)) }
     var theme by remember { mutableStateOf(AppPrefs.theme(ctx)) }
     var dynamic by remember { mutableStateOf(AppPrefs.dynamicColor(ctx)) }
@@ -315,13 +317,14 @@ private fun AppSettings(onBack: () -> Unit, onRestyle: () -> Unit) {
 
             item {
                 Section(stringResource(R.string.as_links)) {
-                    Row_(Icons.Rounded.Person, stringResource(R.string.as_author), "somerandomusername2") { open(Links.AUTHOR) }
+                    Row_(Icons.Rounded.Person, stringResource(R.string.as_author), "github.com/HEMITCANJ") { open(Links.AUTHOR) }
+                    Row_(Icons.Rounded.Code, stringResource(R.string.as_github), "github.com/HEMITCANJ/AE-PlusBetterMarket") { open(Links.GITHUB) }
                     Row_(Icons.Rounded.History, stringResource(R.string.as_orig), "t.me/istratiit_ech") { open(Links.ORIGINAL) }
-                    Row_(Icons.Rounded.Code, stringResource(R.string.as_github), "github.com/somerandomusernam2/AEmulator-Plus") { open(Links.GITHUB) }
                     Row_(Icons.Rounded.History, stringResource(R.string.as_upstream_row, "AEmulator Plus"), "github.com/somerandomusernam2/AEmulator-Plus") { open(Links.PLUS) }
                     Row_(Icons.Rounded.History, stringResource(R.string.as_upstream_row, "AEmulator Sunset"), "github.com/drel4/AEmulator-Sunset") { open(Links.SUNSET) }
                     Row_(Icons.Rounded.History, stringResource(R.string.as_original_row, "AEmulator"), "github.com/uxazu/AEmulator") { open(Links.UPSTREAM) }
                     Row_(Icons.Rounded.Code, stringResource(R.string.as_license_notices), "GPL-3.0") { legalDialog = true }
+                    Row_(Icons.Rounded.Code, stringResource(R.string.as_third_party), "GPL-3.0 · Apache-2.0 · MIT · BSD · 0BSD · UnRAR") { thirdPartyDialog = true }
                 }
             }
         }
@@ -342,6 +345,22 @@ private fun AppSettings(onBack: () -> Unit, onRestyle: () -> Unit) {
                 }
             },
             confirmButton = { TextButton(onClick = { legalDialog = false }) { Text(stringResource(R.string.cancel)) } })
+    }
+
+    // the licences of this application, of the projects it derives from and of every library built into it
+    if (thirdPartyDialog) {
+        val thirdParty = remember {
+            ctx.assets.open("legal/third-party-licenses.md").bufferedReader().use { it.readText() }
+        }
+        AlertDialog(onDismissRequest = { thirdPartyDialog = false },
+            title = { Text(stringResource(R.string.as_third_party)) },
+            text = {
+                SelectionContainer {
+                    Text(thirdParty, style = MaterialTheme.typography.bodySmall,
+                        modifier = Modifier.heightIn(max = 400.dp).verticalScroll(rememberScrollState()))
+                }
+            },
+            confirmButton = { TextButton(onClick = { thirdPartyDialog = false }) { Text(stringResource(R.string.cancel)) } })
     }
 
     if (langDialog) {
@@ -389,7 +408,9 @@ private fun AboutCard() {
             Image(painterResource(R.drawable.logo), null, Modifier.size(64.dp).clip(RoundedCornerShape(20.dp)))
             Spacer(Modifier.width(16.dp))
             Column(Modifier.weight(1f)) {
-                SunsetTitle(style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.onPrimaryContainer)
+                // this fork's own name, not the upstream title
+                Text(stringResource(R.string.app_name), style = MaterialTheme.typography.headlineSmall,
+                    color = MaterialTheme.colorScheme.onPrimaryContainer)
                 Text(stringResource(R.string.as_version, BuildConfig.VERSION_NAME), style = MaterialTheme.typography.labelLarge,
                     color = MaterialTheme.colorScheme.onPrimaryContainer)
                 Spacer(Modifier.height(4.dp))

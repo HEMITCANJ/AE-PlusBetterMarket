@@ -93,8 +93,9 @@ private fun MarketScreen(onBack: () -> Unit) {
     var browserRom by remember { mutableStateOf<MarketRom?>(null) }
 
     // the repository reports every failure in its state; nothing it throws may reach the composition
+    // revision 0 is the first open: the stored list is shown at once and only stale sources are pulled again
     LaunchedEffect(revision) {
-        try { MarketRepository.refresh(ctx) }
+        try { MarketRepository.refresh(ctx, force = revision > 0) }
         catch (e: CancellationException) { throw e }
         catch (_: Throwable) { }
     }
@@ -126,10 +127,11 @@ private fun MarketScreen(onBack: () -> Unit) {
         when (val s = status) {
             is DownloadStatus.Finished -> {
                 RomDownloadService.consume()
+                // the package stays in Download/AeDownload after the import: it is the user's file now
                 ctx.startActivity(Intent(ctx, MainActivity::class.java)
                     .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
                     .putExtra(EXTRA_IMPORT, s.file.absolutePath)
-                    .putExtra(EXTRA_IMPORT_DELETE, true))
+                    .putExtra(EXTRA_IMPORT_DELETE, false))
                 (ctx as? android.app.Activity)?.finish()
             }
             is DownloadStatus.OpenInBrowser -> { RomDownloadService.consume(); openBrowser(ctx, s.url) }
@@ -248,7 +250,9 @@ private fun MarketScreen(onBack: () -> Unit) {
                     Text(stringResource(R.string.market_no_roms), Modifier.padding(vertical = 8.dp),
                         color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
-                items(visible, span = { GridItemSpan(1) }) { rom ->
+                // a stable key per card: a card that is still in the list is reused instead of rebuilt when the
+                // list is re-sorted or another source publishes its cards
+                items(visible, key = { it.id }, span = { GridItemSpan(1) }) { rom ->
                     MarketRomCard(rom,
                         onDetails = { detailRom = rom },
                         onDownload = { rom.downloadUrl?.let(startDownload) })
@@ -257,7 +261,7 @@ private fun MarketScreen(onBack: () -> Unit) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) {
                         if (state.loadingMore) CircularProgressIndicator(Modifier.size(24.dp))
                         else TextButton(onClick = { scope.launch {
-                            try { MarketRepository.loadMore() }
+                            try { MarketRepository.loadMore(ctx) }
                             catch (e: CancellationException) { throw e }
                             catch (_: Throwable) { }
                         } }) {
@@ -397,11 +401,13 @@ private fun MarketRomCard(rom: MarketRom, onDetails: () -> Unit, onDownload: () 
 /** The big translucent month/day in the card corner, like a build stamp. */
 @Composable
 private fun DateWatermark(millis: Long) {
-    val date = Date(millis)
-    val month = SimpleDateFormat("MM", Locale.US).format(date)
-    val day = SimpleDateFormat("dd", Locale.US).format(date)
+    // the two formatters are built once per card instead of on every recomposition while the list scrolls
+    val stamp = remember(millis) {
+        val date = Date(millis)
+        SimpleDateFormat("MM", Locale.US).format(date) + "\n" + SimpleDateFormat("dd", Locale.US).format(date)
+    }
     Box(Modifier.fillMaxSize().padding(10.dp), contentAlignment = Alignment.BottomEnd) {
-        Text("$month\n$day", fontSize = 56.sp, lineHeight = 48.sp, fontWeight = FontWeight.Bold,
+        Text(stamp, fontSize = 56.sp, lineHeight = 48.sp, fontWeight = FontWeight.Bold,
             textAlign = TextAlign.End, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.05f))
     }
 }

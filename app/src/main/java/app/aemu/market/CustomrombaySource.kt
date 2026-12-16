@@ -78,12 +78,24 @@ object CustomrombaySource : MarketSource {
     /** True while device pages are left to pull. */
     val hasMore: Boolean get() = next < queue.size
 
+    /**
+     * Fills the device queue when the cards on screen came from the cache and the index was never pulled in
+     * this process, so "load more" still works after a cached start. The first batch is already on screen, so
+     * the queue resumes after it.
+     */
+    private suspend fun ensureQueue() {
+        if (queue.isNotEmpty()) return
+        queue = CustomrombayParser.parseDeviceIndex(MarketHttp.text(INDEX_URL, 512 * 1024))
+        next = minOf(BATCH, queue.size)
+    }
+
     /** The next [BATCH] device pages as ROM cards, or null when the index is exhausted. */
     suspend fun nextBatch(): List<MarketRom>? {
+        ensureQueue()
         if (!hasMore) return null
         val batch = queue.subList(next, minOf(next + BATCH, queue.size)).toList()
         next += batch.size
-        val roms = mapLimited(batch, 4) { device ->
+        val roms = mapLimited(batch, 8) { device ->
             runCatching {
                 val html = MarketHttp.text(BASE + device.permalink, 256 * 1024)
                 val (blurb, rows) = CustomrombayParser.parseDevicePage(html)

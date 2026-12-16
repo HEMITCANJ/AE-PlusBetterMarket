@@ -223,7 +223,8 @@ class RomDownloadService : Service() {
                 Intent(ctx, MainActivity::class.java)
                     .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
                     .putExtra(EXTRA_IMPORT, file.absolutePath)
-                    .putExtra(EXTRA_IMPORT_DELETE, true), mutable())
+                    // the package stays in Download/AeDownload after the import: it is the user's file now
+                    .putExtra(EXTRA_IMPORT_DELETE, false), mutable())
             post(ctx, Notification.Builder(ctx, CH_DONE).setSmallIcon(R.drawable.ic_stat_vm)
                 .setContentTitle(ctx.getString(R.string.rom_dl_done))
                 .setContentText(ctx.getString(R.string.rom_dl_done_text, file.name))

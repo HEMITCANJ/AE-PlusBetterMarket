@@ -11,7 +11,8 @@ plugins {
 val legalAssetsDir = layout.buildDirectory.dir("generated/legalAssets")
 val copyLegalNotices = tasks.register<Copy>("copyLegalNotices") {
     from(rootProject.file("LICENSE"), rootProject.file("NOTICE.md"),
-        rootProject.file("docs/build-source.md"), rootProject.file("docs/license-audit.md"))
+        rootProject.file("docs/build-source.md"), rootProject.file("docs/license-audit.md"),
+        rootProject.file("docs/third-party-licenses.md"))
     into(legalAssetsDir.map { it.dir("legal") })
 }
 

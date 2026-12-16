@@ -37,7 +37,19 @@ object RomDownloader {
         data class Saved(val file: File) : Outcome
     }
 
-    fun downloadsDir(ctx: Context): File = File(ctx.getExternalFilesDir(null) ?: ctx.filesDir, "downloads").apply { mkdirs() }
+    /**
+     * Where finished ROM packages go: `/sdcard/Download/AeDownload/`, so they stay visible in the phone's own
+     * Downloads app. Falls back to the app's private external folder when the shared one cannot be written to.
+     */
+    fun downloadsDir(ctx: Context): File {
+        val shared = runCatching {
+            @Suppress("DEPRECATION")
+            File(android.os.Environment.getExternalStoragePublicDirectory(
+                android.os.Environment.DIRECTORY_DOWNLOADS), "AeDownload")
+        }.getOrNull()
+        if (shared != null && (shared.isDirectory || shared.mkdirs()) && shared.canWrite()) return shared
+        return File(ctx.getExternalFilesDir(null) ?: ctx.filesDir, "downloads").apply { mkdirs() }
+    }
 
     private val ARCHIVE_EXT = setOf("zip", "rar", "7z", "tar", "gz", "tgz", "bz2", "tbz2", "xz", "txz", "zst", "lz4", "lzma",
         "img", "bin", "tar.gz", "ota", "sin", "kdz", "dz", "cab", "iso", "aessvm", "nb0", "ftf", "pac", "mbn", "sparse")
@@ -85,9 +97,11 @@ object RomDownloader {
 
     private const val BROWSER_UA = "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36"
     /** Files at least this big, from a server that accepts byte ranges, are fetched over several connections. */
-    private const val PARALLEL_MIN_BYTES = 16L * 1024 * 1024
-    private const val CONNECTIONS = 6
-    private const val CHUNK_BYTES = 8L * 1024 * 1024
+    private const val PARALLEL_MIN_BYTES = 8L * 1024 * 1024
+    /** Simultaneous ranged connections. 32 is what a phone's radio and the usual file hosts sustain. */
+    private const val CONNECTIONS = 32
+    /** Size of one work item; small enough that 32 workers always have something queued on a ROM-sized file. */
+    private const val CHUNK_BYTES = 4L * 1024 * 1024
 
     private class RangeUnsupported : IOException("Server does not honour byte ranges")
 
@@ -268,9 +282,14 @@ object RomDownloader {
             }
         }
 
-    /** Removes downloads left over from earlier sessions (a failed import keeps its file for a day). */
+    /**
+     * Removes `.part` leftovers of interrupted downloads. Finished files are never touched: the folder is the
+     * phone's shared Downloads folder, where the user keeps things of their own.
+     */
     fun purgeStale(ctx: Context, maxAgeMs: Long = 24L * 3600_000L) {
         val now = System.currentTimeMillis()
-        downloadsDir(ctx).listFiles()?.forEach { if (now - it.lastModified() > maxAgeMs) it.delete() }
+        downloadsDir(ctx).listFiles()?.forEach {
+            if (it.name.endsWith(".part") && now - it.lastModified() > maxAgeMs) it.delete()
+        }
     }
 }
