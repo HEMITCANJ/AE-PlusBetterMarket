@@ -7,9 +7,20 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+# a newer push to the same branch makes a run that is still going obsolete
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
 jobs:
   build:
+    name: Test and build the debug APK
     runs-on: ubuntu-latest
+    # the engine assets are about 520 MB, so packing them takes a while on a cold runner
+    timeout-minutes: 60
 
     steps:
       - name: Checkout
@@ -30,11 +41,35 @@ jobs:
       - name: Run market unit tests
         run: ./gradlew :app:testDebugUnitTest --tests 'app.aemu.market.*'
 
+      # kept only when the tests fail: the HTML report says which assertion broke
+      - name: Upload test reports
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: market-test-reports
+          path: app/build/reports/tests/
+          retention-days: 7
+          if-no-files-found: ignore
+
       - name: Build debug APK
         run: ./gradlew :app:assembleDebug
+
+      - name: Describe the APK
+        run: |
+          apk=$(ls app/build/outputs/apk/debug/*.apk | head -1)
+          size=$(du -h "$apk" | cut -f1)
+          {
+            echo "### Debug APK"
+            echo
+            echo "| File | Size | Commit |"
+            echo "| --- | --- | --- |"
+            echo "| \`$(basename "$apk")\` | $size | \`${GITHUB_SHA:0:7}\` |"
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: AEmulator-PlusMarket-debug-apk
           path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 30
