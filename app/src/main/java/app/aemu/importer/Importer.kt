@@ -109,6 +109,46 @@ class Importer(
      * Null (no screen to ask on): the first option is taken, the one in slot "a" or without a slot.
      */
     var chooser: PartitionChooser? = null
+
+    /**
+     * Added for AEmulator Plus (2026-12-16): the import wizard's second step. When true nothing is written: every place that
+     * would unpack a partition only records it in [scanned], so the package can be listed before it is imported.
+     */
+    @Volatile var scanOnly = false
+    /** What [scanOnly] found, in the order the import would read it. */
+    val scanned = ArrayList<ScannedPartition>()
+    /**
+     * The keys of the partitions to import (see [ScannedPartition.key]); null imports everything the importer would use.
+     * A partition that is not in the set is left out, exactly as if the package did not carry it.
+     */
+    @Volatile var selection: Set<String>? = null
+
+    /** True when [key] is to be imported. The system partition is always imported: the guest cannot start without it. */
+    private fun wanted(key: String): Boolean {
+        val set = selection ?: return true
+        return key == "system" || key in set
+    }
+
+    /** The partition a path in the guest tree belongs to: "system/product/lib/x" -> "system/product", "odm/x" -> "odm". */
+    private fun mountOfRel(rel: String): String {
+        val p = rel.trimStart('/')
+        val first = p.substringBefore('/')
+        val second = p.substringAfter('/', "").substringBefore('/')
+        return if (first == "system" && (second == "product" || second == "system_ext")) "system/$second" else first
+    }
+
+    /** Records a partition the scan found; a key seen twice keeps the larger entry and is flagged as a duplicate. */
+    private fun scanRecord(
+        key: String, label: String, size: Long, required: Boolean = false, optional: Boolean = false,
+        mount: String? = null, fromSuper: Boolean = false,
+    ) {
+        val existing = scanned.indexOfFirst { it.key == key }
+        val entry = ScannedPartition(key, label, size, required, optional, mount, fromSuper, duplicate = existing >= 0)
+        if (existing < 0) scanned.add(entry)
+        else if (size > scanned[existing].size) scanned[existing] = entry.copy(duplicate = true)
+        else scanned[existing] = scanned[existing].copy(duplicate = true)
+    }
+
     /** Progress text must follow the language picked in the app, which the application context does not know. */
     private val localized: Context by lazy { app.aemu.AppPrefs.wrap(ctx) }
     private fun lt(@androidx.annotation.StringRes id: Int, vararg args: Any?): String = localized.getString(id, *args)
@@ -117,6 +157,34 @@ class Importer(
     class Source(val uri: Uri, val name: String)
 
     fun import(uri: Uri, name: String): GuestImage = importAll(listOf(Source(uri, name)))
+
+    /**
+     * Added for AEmulator Plus (2026-12-16): walks [sources] without writing a machine and returns what they hold, so the
+     * wizard can list the partitions before the import starts. Same code path as [importAll] with [scanOnly] on, so a
+     * package the importer cannot read fails here with the message the import itself would give.
+     */
+    fun scan(sources: List<Source>): List<ScannedPartition> {
+        require(sources.isNotEmpty()) { "nothing to import" }
+        scanned.clear()
+        scanOnly = true
+        // nothing is written, but the pipeline still asks for paths and root: a scratch pair under the temp folder
+        val scratch = File(tmp, "scan-${System.nanoTime()}").apply { mkdirs() }
+        paths = VmPaths(ctx, "scan")
+        root = scratch
+        try {
+            val ordered = sources.sortedBy { PartitionNames.isBoot(it.name.replace('\\', '/').substringAfterLast('/')) }
+            for (s in ordered) {
+                if (cancelled) throw IOException("cancelled")
+                onProgress(lt(R.string.imp_opening, s.name), 0f)
+                readSource(s, s.name)
+            }
+            return scanned.toList()
+        } finally {
+            scanOnly = false
+            deleteTree(scratch)
+            tmp.listFiles()?.forEach { deleteTree(it) }
+        }
+    }
 
     /**
      * Imports one or several files into ONE machine, e.g. a system.img picked together with its boot.img.
@@ -294,7 +362,9 @@ class Importer(
             val picks = ArrayList<Pick>()
             val others = ArrayList<Staged>()
             for (s in items) expandInto(s, picks, others)
-            for (p in choose(picks)) {
+            // Added for AEmulator Plus (2026-12-16): a scan lists every candidate, also the ones a choice would have dropped,
+            // and never asks which of several images to take: the wizard shows them all and the import picks later.
+            for (p in if (scanOnly) picks else choose(picks)) {
                 if (cancelled) throw IOException("cancelled")
                 applyPick(p)
                 if (p.s.origin == 0) p.s.release()
@@ -334,6 +404,7 @@ class Importer(
         // (build.prop / framework in the file system); a userdata or cache image is not one
         if (part.kind == PartKind.OTHER && s.size > 4096) s.use { contentKind(it) }?.let { part = it }
         when (part.kind) {
+            // PartKind.SKIP is a name the guest root cannot hold at all (data, cache, vbmeta ...): it stays out, also of a scan.
             PartKind.SKIP -> { log("skipped ${s.name}: partition the guest does not use"); s.release() }
             PartKind.OTHER -> others.add(s)
             PartKind.SUPER -> expandSuper(s, picks)
@@ -389,7 +460,7 @@ class Importer(
             var best = g.minWithOrNull(better)!!
             if (contested(g)) {
                 val opts = direct(g)
-                val pick = chooser?.choose(PartitionPrompt(key.substringBefore(':').lowercase(), ++asked, questions, opts.map { it.s.name })) ?: 0
+                val pick = if (scanOnly) 0 else chooser?.choose(PartitionPrompt(key.substringBefore(':').lowercase(), ++asked, questions, opts.map { it.s.name })) ?: 0
                 if (pick == PartitionChooser.CANCEL || cancelled) throw IOException("cancelled")
                 best = opts.getOrElse(pick) { opts[0] }
             }
@@ -426,6 +497,13 @@ class Importer(
 
     private fun applyPick(p: Pick) {
         val s = p.s
+        val key = p.part.mount ?: p.part.kind.name.lowercase()
+        if (scanOnly) {
+            scanRecord(key, s.name, s.size, required = p.part.kind == PartKind.SYSTEM,
+                mount = p.part.mount, fromSuper = s.origin == 1)
+            return
+        }
+        if (!wanted(key)) { log("skipped ${s.name}: $key is not selected"); return }
         onProgress(lt(R.string.imp_extracting, p.base), -1f)
         log("import: ${p.part.kind.name.lowercase()}${p.part.mount?.let { " -> /$it" } ?: ""} <- ${s.name}")
         keepStockImage = s.keepStock && p.part.kind == PartKind.SYSTEM
@@ -647,7 +725,7 @@ class Importer(
             // Partitions of a payload.bin / fastboot package that hold no filesystem and that the guest never needs:
             // AVB metadata (vbmeta*), device-tree overlays (dtbo, dtb) and SoC firmware blobs (abl, xbl, tz, modem ...).
             // Inside an archive they are skipped instead of failing the whole import.
-            depth > 0 && isSkippablePartition(name, h) -> log("skipped $name: partition the guest does not use")
+            depth > 0 && isSkippablePartition(name, h) -> skipOrImportBlob(src, name, depth)
             // raw NAND partition dump (mtd0.img ... mtdN.img): nothing in the name says which partition it is
             NandDump.isMtdName(name.replace('\\', '/').substringAfterLast('/')) -> importMtdDump(src, name)
             name.endsWith(".ofp", true) && h.size > 4 && h[0] == 'P'.code.toByte() && h[1] == 'K'.code.toByte() && h[2].toInt() == 3 && h[3].toInt() == 4 ->
@@ -753,7 +831,8 @@ class Importer(
 
     /** Which partitions of a multi-partition container (DZ / KDZ slices ...) are worth unpacking: the ones the pipeline would use. */
     private val wantedPartition = java.util.function.Predicate<String> { n ->
-        PartKinds.classify("$n.img", ByteArray(0), true, null).kind.let {
+        // Added for AEmulator Plus (2026-12-16): a scan lists every partition of the container, also the ones never imported.
+        if (scanOnly) true else PartKinds.classify("$n.img", ByteArray(0), true, null).kind.let {
             it != PartKind.SKIP && it != PartKind.OTHER
         }
     }
@@ -927,6 +1006,22 @@ class Importer(
         "toolsfv", "cpucp", "qweslicstore", "vm-bootsys", "tee", "splash",
     )
 
+    /**
+     * Added for AEmulator Plus (2026-12-16): a partition the importer never needed (a SoC firmware blob, the modem, AVB
+     * metadata ...). It is listed by a scan so the wizard shows everything the package holds, and it is read only when the
+     * person ticks it. Most of these hold no file system: [importExtraAt] then says so in the log and leaves it out, which
+     * is what happened to all of them before.
+     */
+    private fun skipOrImportBlob(src: RandomSource, name: String, depth: Int) {
+        val stem = name.replace('\\', '/').substringAfterLast('/').lowercase()
+            .substringBefore('.').removeSuffix("_a").removeSuffix("_b")
+        val mount = PartitionNames.logicalMount(stem)
+        if (mount == null) { log("skipped $name: partition the guest does not use"); return }
+        if (scanOnly) { scanRecord(mount, name, src.size, optional = true, mount = mount); return }
+        if (!wanted(mount)) { log("skipped $name: $mount is not selected"); return }
+        importExtraAt(src, mount)
+    }
+
     private fun isOemName(base: String, bare: Boolean = false) = PartitionNames.isOem(base, bare)
 
     private fun isVendorName(base: String, bare: Boolean = false) = PartitionNames.isVendor(base, bare)
@@ -969,6 +1064,7 @@ class Importer(
 
     /** Keeps a CSC package aside (first one wins); it is read only once the system partition shows Samsung. */
     private fun takeCsc(s: InputStream, name: String) {
+        if (scanOnly) { drain(s); return }
         if (pendingCsc != null) { drain(s); return }
         pendingCsc = spill(s, name)
     }
@@ -1185,6 +1281,7 @@ class Importer(
      * Without an init.rc the image is not a root file system and is ignored.
      */
     private fun takeYaffs2Ramdisk(src: RandomSource, label: String) {
+        if (scanOnly) { scanRecord("boot", label, src.size); return }
         if (ramdisk != null) return
         try {
             val fs = Yaffs2Reader(src) { if (cancelled) throw IOException("cancelled") }
@@ -1382,6 +1479,8 @@ class Importer(
 
     /** Recovery is optional: remember the first one found, and never let a bad one abort the import. */
     private fun takeRecovery(i: InputStream, base: String) {
+        if (scanOnly) { drain(i); scanRecord("recovery", base, -1); return }
+        if (!wanted("recovery")) { drain(i); return }
         runCatching {
             val data = BootImage.stripHtcSignature((if (base.endsWith(".lz4", true))
                 ArcStreams.lz4Any(i) else i).readBytes())
@@ -1762,7 +1861,7 @@ class Importer(
                 val options = plan.keep.map { c ->
                     PartitionChoice.line(c.label, c.identity, { lt(R.string.imp_choice_api, it) }, { lt(R.string.imp_choice_build, it) })
                 }
-                val pick = chooser?.choose(PartitionPrompt(plan.group, ++asked, questions, options)) ?: 0
+                val pick = if (scanOnly) 0 else chooser?.choose(PartitionPrompt(plan.group, ++asked, questions, options)) ?: 0
                 if (pick == PartitionChooser.CANCEL || cancelled) throw IOException("cancelled")
                 plan.keep.getOrElse(pick) { plan.keep[0] }.also {
                     log("${plan.group}: ${plan.keep.size} candidates (${plan.keep.joinToString { k -> k.label }}), taking ${it.label}")
@@ -1790,10 +1889,14 @@ class Importer(
      * Runs one of the planners. The choice between several images is a convenience: an archive that cannot be listed (a "tar"
      * that is no tar, a damaged entry) goes on to the ordinary import, which says what is wrong. Cancelling stays cancelling.
      */
-    private fun <T> planSafely(block: () -> T?): T? = try { block() } catch (t: Throwable) {
-        if (cancelled || t.message == "cancelled") throw t
-        log("choice between several images skipped: ${t.message ?: t.javaClass.simpleName}")
-        null
+    private fun <T> planSafely(block: () -> T?): T? {
+        // Added for AEmulator Plus (2026-12-16): a scan lists every image of a partition, so it must not narrow them down.
+        if (scanOnly) return null
+        return try { block() } catch (t: Throwable) {
+            if (cancelled || t.message == "cancelled") throw t
+            log("choice between several images skipped: ${t.message ?: t.javaClass.simpleName}")
+            null
+        }
     }
 
     private fun readUpTo(s: InputStream, n: Int): ByteArray {
@@ -3344,8 +3447,12 @@ class Importer(
      * under a plain name): unpacked to a temp file first, then read as usual. Applies to every partition (system, vendor,
      * product, system_ext, odm, oem, ...) and to every container that hands the image over.
      */
-    private fun importImage(source: RandomSource, mount: String) = withDecoded(source) { s ->
-        importImageRaw(if (SparseSource.probe(s)) SparseSource(listOf(s)) else s, mount)
+    private fun importImage(source: RandomSource, mount: String) {
+        if (scanOnly) { scanRecord(mount, mount, source.size, required = mount == "system", mount = mount); return }
+        if (!wanted(mount)) { log("$mount: not selected, skipped"); return }
+        withDecoded(source) { s ->
+            importImageRaw(if (SparseSource.probe(s)) SparseSource(listOf(s)) else s, mount)
+        }
     }
 
     private fun <T> withDecoded(src: RandomSource, level: Int = 0, block: (RandomSource) -> T): T {
@@ -3785,12 +3892,15 @@ class Importer(
     }
 
     private fun takeBareRamdisk(rd: List<BootImage.CpioEntry>, name: String) {
+        if (scanOnly) { scanRecord("boot", name, -1); return }
+        if (!wanted("boot")) return
         if (ramdisk != null) { log("boot: $name ignored (a ramdisk was already taken)"); return }
         ramdisk = rd
         log("boot: bare ramdisk ${name.substringAfterLast('/')}, ${rd.size} files")
     }
 
     private fun takeLooseRamdisk(zip: ZipFile, entries: List<ZipArchiveEntry>, wrap: String, sysRoot: String?) {
+        if (scanOnly || !wanted("boot")) return
         fun rel(e: ZipArchiveEntry) = e.name.replace('\\', '/').removePrefix(wrap)
         val usable = entries.filter { e ->
             val n = rel(e)
@@ -3860,6 +3970,8 @@ class Importer(
 
     /** vendor_boot (header v3/v4): only its ramdisk matters; it is laid over boot's ramdisk in [useDeferredBoot]. */
     private fun takeVendorBoot(src: RandomSource) {
+        if (scanOnly) { scanRecord("vendor_boot", "vendor_boot", src.size); return }
+        if (!wanted("vendor_boot")) return
         val vb = VendorBoot.read(src)
         if (vb == null) { log("vendor_boot: not readable, skipped"); return }
         if (vb.ramdisk.isEmpty()) { log("vendor_boot: no vendor ramdisk"); return }
@@ -3929,6 +4041,8 @@ class Importer(
     }
 
     private fun takeBoot(raw: ByteArray) {
+        if (scanOnly) { scanRecord("boot", "boot.img", raw.size.toLong()); return }
+        if (!wanted("boot")) return
         if (ramdisk != null) return
         val data = BootImage.stripHtcSignature(raw)
         val rd = runCatching { BootImage.ramdisk(data) }.getOrNull()?.takeIf { it.isNotEmpty() } ?: squashRamdisk(data)
@@ -3993,6 +4107,9 @@ class Importer(
 
     private fun writeFile(rel: String, i: InputStream, mode: Int?) {
         if (rel.startsWith("system/") && isCareMapMetadata(rel.removePrefix("system/"))) return
+        // Added for AEmulator Plus (2026-12-16): a scan only counts the partition this file belongs to; nothing is unpacked.
+        if (scanOnly) { scanRecord(mountOfRel(rel), mountOfRel(rel), -1, required = mountOfRel(rel) == "system", mount = mountOfRel(rel)); return }
+        if (!wanted(mountOfRel(rel))) return
         val f = FirmwareContainers.destination(root, rel)
         f.parentFile?.mkdirs()
         if (runCatching { android.system.OsConstants.S_ISLNK(Os.lstat(f.path).st_mode) }.getOrDefault(false)) f.delete()

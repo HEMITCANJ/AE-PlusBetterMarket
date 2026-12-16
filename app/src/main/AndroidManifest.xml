@@ -78,6 +78,10 @@
         <activity android:name=".ui.RomMarketActivity" android:exported="false"
             android:parentActivityName=".ui.MainActivity" />
 
+        <!-- Added for AEmulator Plus, 2026-12-16: the merged "Add ROM package" wizard -->
+        <activity android:name=".ui.RomImportActivity" android:exported="false"
+            android:parentActivityName=".ui.MainActivity" />
+
         <activity
             android:name=".ui.VmActivity"
             android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|smallestScreenSize|density|uiMode|navigation"

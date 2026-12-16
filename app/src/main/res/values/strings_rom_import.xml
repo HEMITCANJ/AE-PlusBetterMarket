@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AEmulator-PlusMarket: the "Add ROM package" wizard (RomImportActivity.kt). Translated copies live in the values-xx folders. -->
+<resources>
+    <string name="ri_title">Add ROM package</string>
+    <string name="ri_step_file">Choose file</string>
+    <string name="ri_step_partitions">Choose partitions</string>
+    <string name="ri_step_import">Import</string>
+    <string name="ri_step_of">Step %1$d of %2$d</string>
+
+    <string name="ri_pick_title">Choose a system file</string>
+    <string name="ri_pick_sub">Import a ROM or a GSI image to create your virtual machine</string>
+    <string name="ri_pick_file">Choose a file</string>
+    <string name="ri_pick_change">Change</string>
+    <string name="ri_pick_none">No file chosen yet</string>
+    <string name="ri_pick_kinds">ZIP / IMG / TAR.MD5 — any official or third-party ROM</string>
+    <string name="ri_vm_name">Virtual machine name</string>
+    <string name="ri_installed_title">Installed ROMs</string>
+    <string name="ri_installed_empty">No firmware yet: import a firmware file to create the first machine.</string>
+    <string name="ri_installed_sub">Create another machine from a ROM you already imported</string>
+
+    <string name="ri_parts_title">Choose partitions to import</string>
+    <string name="ri_parts_sub">Every partition in the package is listed. Ticked ones are imported; you are free to change that.</string>
+    <string name="ri_parts_search">Search partitions</string>
+    <string name="ri_parts_all">Select all</string>
+    <string name="ri_parts_none">Clear</string>
+    <string name="ri_parts_default">Restore defaults</string>
+    <string name="ri_parts_count">%1$d / %2$d</string>
+    <string name="ri_parts_required">Required</string>
+    <string name="ri_parts_required_note">Needed to start Android · always ticked</string>
+    <string name="ri_parts_boot_note">Start-up compatibility information</string>
+    <string name="ri_parts_recovery_note">Recovery menu</string>
+    <string name="ri_parts_optional">Optional</string>
+    <string name="ri_parts_mount">Planned mount point: /%1$s</string>
+    <string name="ri_parts_from_super">From the super partition</string>
+    <string name="ri_parts_duplicate">Several images of this partition</string>
+    <string name="ri_parts_scanning">Reading the package…</string>
+    <string name="ri_parts_scan_failed">The package could not be read: %1$s</string>
+    <string name="ri_parts_empty">No partition was found in this package.</string>
+    <string name="ri_parts_hint">The next step lists every partition in the package; you can freely change the selection.</string>
+
+    <string name="ri_import_title">Importing</string>
+    <string name="ri_import_sub">Keep this screen open until the import is done.</string>
+    <string name="ri_import_done">Import finished</string>
+    <string name="ri_import_failed">Import failed</string>
+    <string name="ri_import_start">Start import</string>
+    <string name="ri_import_cancel">Cancel import</string>
+    <string name="ri_import_open">Open the machine</string>
+    <string name="ri_import_summary">%1$s · %2$s · %3$s</string>
+
+    <string name="ri_next">Next</string>
+    <string name="ri_back">Back</string>
+    <string name="ri_close">Close</string>
+</resources>

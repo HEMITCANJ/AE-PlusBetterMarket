@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ri_title">加入 ROM 包</string>
+    <string name="ri_step_file">选择文件</string>
+    <string name="ri_step_partitions">选择分区</string>
+    <string name="ri_step_import">导入</string>
+    <string name="ri_step_of">第 %1$d 步 / 共 %2$d 步</string>
+
+    <string name="ri_pick_title">选择系统文件</string>
+    <string name="ri_pick_sub">导入 ROM 或 GSI 镜像，创建你的虚拟机</string>
+    <string name="ri_pick_file">选择文件</string>
+    <string name="ri_pick_change">更换</string>
+    <string name="ri_pick_none">还没有选择文件</string>
+    <string name="ri_pick_kinds">ZIP / IMG / TAR.MD5 — 任意官方或第三方 ROM</string>
+    <string name="ri_vm_name">虚拟机名称</string>
+    <string name="ri_installed_title">已安装的 ROM</string>
+    <string name="ri_installed_empty">还没有固件：导入一个固件文件来创建第一台机器。</string>
+    <string name="ri_installed_sub">用已导入的 ROM 再创建一台机器</string>
+
+    <string name="ri_parts_title">选择导入分区</string>
+    <string name="ri_parts_sub">列出包内全部分区。已勾选预选分区，你可以自由调整。</string>
+    <string name="ri_parts_search">搜索分区</string>
+    <string name="ri_parts_all">全选</string>
+    <string name="ri_parts_none">清空</string>
+    <string name="ri_parts_default">恢复默认</string>
+    <string name="ri_parts_count">%1$d / %2$d</string>
+    <string name="ri_parts_required">必需</string>
+    <string name="ri_parts_required_note">启动 Android 所需 · 始终勾选</string>
+    <string name="ri_parts_boot_note">启动兼容信息</string>
+    <string name="ri_parts_recovery_note">Recovery 菜单</string>
+    <string name="ri_parts_optional">可选</string>
+    <string name="ri_parts_mount">计划挂载到 /%1$s</string>
+    <string name="ri_parts_from_super">来自动态分区 super</string>
+    <string name="ri_parts_duplicate">该分区有多个镜像</string>
+    <string name="ri_parts_scanning">正在读取包内分区…</string>
+    <string name="ri_parts_scan_failed">无法读取该包：%1$s</string>
+    <string name="ri_parts_empty">这个包里没有找到任何分区。</string>
+    <string name="ri_parts_hint">下一步会列出包内全部分区，可以自由增减。</string>
+
+    <string name="ri_import_title">正在导入</string>
+    <string name="ri_import_sub">导入完成前请保持此页面打开。</string>
+    <string name="ri_import_done">导入完成</string>
+    <string name="ri_import_failed">导入失败</string>
+    <string name="ri_import_start">开始导入</string>
+    <string name="ri_import_cancel">取消导入</string>
+    <string name="ri_import_open">打开机器</string>
+    <string name="ri_import_summary">%1$s · %2$s · %3$s</string>
+
+    <string name="ri_next">下一步</string>
+    <string name="ri_back">上一步</string>
+    <string name="ri_close">关闭</string>
+</resources>

@@ -230,14 +230,12 @@ fun Library(model: LibraryModel) {
         }
     }
     // built-in browser by default: sorting by date / size, and several files (system + boot, ...) become one machine
-    val pick = rememberFilePicker(multiple = true) { uris -> if (uris.isNotEmpty()) model.import(uris) }
     var settingsFor by remember { mutableStateOf<GuestImage?>(null) }
     var deleteFor by remember { mutableStateOf<GuestImage?>(null) }
     var resetFor by remember { mutableStateOf<GuestImage?>(null) }
     var renameFor by remember { mutableStateOf<GuestImage?>(null) }
     var help by remember { mutableStateOf(false) }
     var addMenu by remember { mutableStateOf(false) }
-    var library by remember { mutableStateOf(false) }
     var containerFrom by remember { mutableStateOf<GuestImage?>(null) }
     // 3D library is an opt-in app setting; re-read it when returning from Settings
     var view3d by remember { mutableStateOf(AppPrefs.library3d(ctx)) }
@@ -325,13 +323,13 @@ fun Library(model: LibraryModel) {
         },
         floatingActionButton = {
             if (newHome) HomeFab(expanded = addMenu, onToggle = { addMenu = it },
-                onImport = { pick.launch(arrayOf("*/*")) },
+                onAddRom = { RomImportActivity.start(ctx) },
                 onMarket = { ctx.startActivity(Intent(ctx, RomMarketActivity::class.java)) },
-                onLibrary = { library = true }, onNewFolder = { openNewFolder() })
+                onNewFolder = { openNewFolder() })
             else ExtendedFloatingActionButton(
-                onClick = { if (images.isEmpty()) pick.launch(arrayOf("*/*")) else addMenu = true },
+                onClick = { if (images.isEmpty()) RomImportActivity.start(ctx) else addMenu = true },
                 icon = { Icon(Icons.Rounded.Add, null) },
-                text = { Text(stringResource(R.string.add_firmware)) },
+                text = { Text(stringResource(R.string.ri_title)) },
                 expanded = images.isEmpty() || !scroll.state.collapsedFraction.let { it > 0.5f },
             )
         },
@@ -560,15 +558,13 @@ fun Library(model: LibraryModel) {
             onNew = { openNewFolder(img.id); moveFor = null })
     }
     if (help) HelpDialog(onDismiss = { help = false })
+    // Modified for AEmulator Plus (2026-12-16): "Import firmware file" and "Firmware library" merged into the
+    // "Add ROM package" wizard (RomImportActivity); the firmware folder on the home screen keeps its own import card.
     if (!newHome && addMenu) AddSheet(images, onDismiss = { addMenu = false },
-        onImport = { addMenu = false; pick.launch(arrayOf("*/*")) },
+        onImport = { addMenu = false; RomImportActivity.start(ctx) },
         onMarket = { addMenu = false; ctx.startActivity(Intent(ctx, RomMarketActivity::class.java)) },
         onContainer = { addMenu = false; containerFrom = it },
         onNewFolder = { addMenu = false; openNewFolder() })
-    if (newHome && library) LibrarySheet(images.filter { it.baseId.isEmpty() }, onDismiss = { library = false },
-        onImportFile = { library = false; pick.launch(arrayOf("*/*")) },
-        onImportFolder = { f -> library = false; model.import(android.net.Uri.fromFile(f)) },
-        onNewMachine = { library = false; containerFrom = it })
     containerFrom?.let { src -> ContainerDialog(src, images, onDismiss = { containerFrom = null },
         onCreate = { from, name, copy, settings -> containerFrom = null; model.clone(from, name, copy, settings) }) }
 
@@ -609,8 +605,8 @@ private fun AddSheet(images: List<GuestImage>, onDismiss: () -> Unit, onImport: 
                 }
             }
         } else Column(Modifier.padding(start = 16.dp, end = 16.dp, bottom = 32.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            ListItem(headlineContent = { Text(stringResource(R.string.add_import)) },
-                supportingContent = { Text(stringResource(R.string.add_import_sub)) },
+            ListItem(headlineContent = { Text(stringResource(R.string.ri_title)) },
+                supportingContent = { Text(stringResource(R.string.ri_pick_sub)) },
                 leadingContent = { Icon(Icons.Rounded.FileOpen, null) },
                 modifier = Modifier.clip(MaterialTheme.shapes.large).clickable(onClick = onImport))
             ListItem(headlineContent = { Text(stringResource(R.string.market_title)) },
@@ -630,7 +626,7 @@ private fun AddSheet(images: List<GuestImage>, onDismiss: () -> Unit, onImport: 
 }
 
 @Composable
-private fun ContainerDialog(
+internal fun ContainerDialog(
     src: GuestImage,
     images: List<GuestImage>,
     onDismiss: () -> Unit,

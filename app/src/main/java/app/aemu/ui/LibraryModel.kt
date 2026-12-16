@@ -18,6 +18,7 @@ import app.aemu.core.WifiEmu
 import app.aemu.importer.Importer
 import app.aemu.importer.PartitionChooser
 import app.aemu.importer.PartitionPrompt
+import app.aemu.importer.ScannedPartition
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -36,11 +37,21 @@ data class ImportState(
     val choice: PartitionPrompt? = null,
 )
 
+/** Added for AEmulator Plus (2026-12-16): what the wizard's second step shows while it reads a package. */
+data class ScanState(
+    val scanning: Boolean = false,
+    val file: String = "",
+    val partitions: List<ScannedPartition> = emptyList(),
+    val error: String? = null,
+)
+
 class LibraryModel(app: Application) : AndroidViewModel(app) {
     private val _images = MutableStateFlow<List<GuestImage>>(emptyList())
     val images: StateFlow<List<GuestImage>> = _images
     private val _import = MutableStateFlow(ImportState())
     val import: StateFlow<ImportState> = _import
+    private val _scan = MutableStateFlow(ScanState())
+    val scan: StateFlow<ScanState> = _scan
     private var importer: Importer? = null
     /** The question the import thread is waiting on, if any (see [ask]). */
     @Volatile private var pendingChoice: java.util.concurrent.CompletableFuture<Int>? = null
@@ -51,6 +62,7 @@ class LibraryModel(app: Application) : AndroidViewModel(app) {
         if (t.message == "cancelled") lctx.getString(R.string.import_cancelled) else t.userMessage(lctx)
 
     @Volatile private var cloneCancelled = false
+    @Volatile private var scanCancelled = false
 
     init { refresh() }
 
@@ -63,8 +75,38 @@ class LibraryModel(app: Application) : AndroidViewModel(app) {
     /** [deleteWhenDone]: the file is a temporary download; it is removed once it was imported. */
     fun import(uri: Uri, deleteWhenDone: Boolean = false): Unit = import(listOf(uri), deleteWhenDone)
 
-    /** Several files make ONE machine: a system image together with its boot image, say. */
-    fun import(uris: List<Uri>, deleteWhenDone: Boolean = false) {
+    /**
+     * Added for AEmulator Plus (2026-12-16): reads what [uris] hold without writing a machine. The wizard lists the
+     * partitions and the person ticks the ones to import; [import] then gets them as [selection].
+     */
+    fun scan(uris: List<Uri>) {
+        if (uris.isEmpty()) return
+        val ctx = getApplication<Application>()
+        val names = uris.map { displayName(it) }
+        scanCancelled = false
+        _scan.value = ScanState(scanning = true, file = names.joinToString(", "))
+        viewModelScope.launch(Dispatchers.IO) {
+            val imp = Importer(ctx, onProgress = { _, _ -> }, log = { })
+            try {
+                _scan.value = ScanState(file = names.joinToString(", "),
+                    partitions = imp.scan(uris.zip(names) { u, n -> Importer.Source(u, n) }))
+            } catch (t: Throwable) {
+                if (scanCancelled || t.message == "cancelled") _scan.value = ScanState()
+                else _scan.value = ScanState(file = names.joinToString(", "), error = failureText(t))
+            }
+        }
+    }
+
+    fun cancelScan() { scanCancelled = true; _scan.value = ScanState() }
+
+    fun clearScan() { _scan.value = ScanState() }
+
+    /**
+     * Several files make ONE machine: a system image together with its boot image, say.
+     * [selection]: the keys of the partitions to import (see [ScannedPartition.key]); null imports everything.
+     * [name]: the machine name the person typed; null or blank keeps the name the package suggests.
+     */
+    fun import(uris: List<Uri>, deleteWhenDone: Boolean = false, selection: Set<String>? = null, name: String? = null) {
         if (uris.isEmpty() || _import.value.active) return
         val ctx = getApplication<Application>()
         val names = uris.map { displayName(it) }
@@ -75,6 +117,7 @@ class LibraryModel(app: Application) : AndroidViewModel(app) {
                 onProgress = { step, p -> _import.value = _import.value.copy(step = step, progress = if (p >= 0) p else _import.value.progress.takeIf { it >= 0 } ?: -1f) },
                 log = { s -> log.add(s); _import.value = _import.value.copy(log = log.takeLast(50)) })
             imp.chooser = PartitionChooser { prompt -> ask(prompt) }
+            imp.selection = selection
             importer = imp
             try {
                 // умолчания из настроек приложения поверх того, что подобрал анализатор (экран, частоты)
@@ -86,8 +129,9 @@ class LibraryModel(app: Application) : AndroidViewModel(app) {
                     trackballDpad = d.trackballDpad, trackballStepDp = d.trackballStepDp,
                     mouse = d.mouse, keyboard = d.keyboard, keypad = d.keypad, spen = d.spen, gamepad = d.gamepad,
                     keepScreenOn = d.keepScreenOn, showLed = d.showLed))
-                if (img != raw) ImageStore.save(ctx, img)
-                _import.value = _import.value.copy(active = false, done = img, step = lctx.getString(R.string.import_ready), progress = 1f)
+                val named = name?.trim()?.takeIf { it.isNotEmpty() }?.let { img.copy(name = it) } ?: img
+                if (named != img || img != raw) ImageStore.save(ctx, named)
+                _import.value = _import.value.copy(active = false, done = named, step = lctx.getString(R.string.import_ready), progress = 1f)
                 if (deleteWhenDone) uris.forEach { u -> if (u.scheme == "file") u.path?.let { java.io.File(it).delete() } }
             } catch (t: Throwable) {
                 _import.value = _import.value.copy(active = false, error = failureText(t))

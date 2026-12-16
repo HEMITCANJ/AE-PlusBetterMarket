@@ -193,24 +193,24 @@ fun MachineCard(
     }
 }
 
-/** "+": an M3 Expressive FAB menu — import a firmware file, open the firmware library, or make a folder. */
+/** "+": an M3 Expressive FAB menu — add a ROM package (the wizard), open the market, or make a folder. */
 @Composable
-fun HomeFab(expanded: Boolean, onToggle: (Boolean) -> Unit, onImport: () -> Unit, onMarket: () -> Unit, onLibrary: () -> Unit, onNewFolder: () -> Unit) {
+fun HomeFab(expanded: Boolean, onToggle: (Boolean) -> Unit, onAddRom: () -> Unit, onMarket: () -> Unit, onNewFolder: () -> Unit) {
     FloatingActionButtonMenu(
         expanded = expanded,
         button = {
             ToggleFloatingActionButton(checked = expanded, onCheckedChange = onToggle) {
                 val icon by remember { derivedStateOf { if (checkedProgress > 0.5f) Icons.Rounded.Close else Icons.Rounded.Add } }
-                Icon(rememberVectorPainter(icon), stringResource(R.string.add_firmware), Modifier.animateIcon({ checkedProgress }))
+                Icon(rememberVectorPainter(icon), stringResource(R.string.ri_title), Modifier.animateIcon({ checkedProgress }))
             }
         },
     ) {
-        FloatingActionButtonMenuItem(onClick = { onToggle(false); onImport() }, icon = { Icon(Icons.Rounded.FileOpen, null) },
-            text = { Text(stringResource(R.string.add_import)) })
+        // Modified for AEmulator Plus (2026-12-16): "Import firmware file" and "Firmware library" merged into one
+        // "Add ROM package" wizard entry (RomImportActivity).
+        FloatingActionButtonMenuItem(onClick = { onToggle(false); onAddRom() }, icon = { Icon(Icons.Rounded.FileOpen, null) },
+            text = { Text(stringResource(R.string.ri_title)) })
         FloatingActionButtonMenuItem(onClick = { onToggle(false); onMarket() }, icon = { Icon(Icons.Rounded.Storefront, null) },
             text = { Text(stringResource(R.string.market_title)) })
-        FloatingActionButtonMenuItem(onClick = { onToggle(false); onLibrary() }, icon = { Icon(Icons.Rounded.Inventory2, null) },
-            text = { Text(stringResource(R.string.lib_title)) })
         FloatingActionButtonMenuItem(onClick = { onToggle(false); onNewFolder() }, icon = { Icon(Icons.Rounded.CreateNewFolder, null) },
             text = { Text(stringResource(R.string.folder_new)) })
     }
